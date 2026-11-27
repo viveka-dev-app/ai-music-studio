@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import yaml
 
 from .exceptions import ConfigurationError, StudioError
+from .media import existing_media
 from .metadata import atomic_json
 
 
@@ -113,7 +114,7 @@ def plan_uploads(manifest: Path, start_date: date, days_gap: int = 2) -> list[Yo
         if not song_id:
             raise ConfigurationError("Selected song is missing id/number")
         folder = manifest.parent / str(song.get("folder", song_id))
-        video = folder / "output" / str(config.get("video", "video.mp4"))
+        video = existing_media(folder / "output" / str(config.get("video", "video.mp4")))
         song_title = str(config.get("title", song.get("title", song_id))).strip()
         try:
             description = str(config.get(
@@ -127,7 +128,7 @@ def plan_uploads(manifest: Path, start_date: date, days_gap: int = 2) -> list[Yo
             raise ConfigurationError(f"Song {song_id} has an empty/long title or description")
         if any(not tag.strip() for tag in tags):
             raise ConfigurationError(f"Song {song_id} has an empty YouTube tag")
-        thumbnail = folder / str(config.get("thumbnail", "thumbnail.png"))
+        thumbnail = existing_media(folder / str(config.get("thumbnail", "thumbnail.png")))
         caption_name = config.get("caption")
         captions = list((folder / "output").glob("*.srt")) if caption_name is None else []
         if caption_name is None and len(captions) > 1:

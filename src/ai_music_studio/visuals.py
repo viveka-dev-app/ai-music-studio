@@ -15,6 +15,8 @@ from pathlib import Path
 
 import requests
 
+from .media import existing_media, media_path
+
 COUNT = 24
 IMAGE_URL = "https://api.openai.com/v1/images/generations"
 TEXT_URL = "https://api.openai.com/v1/responses"
@@ -30,9 +32,11 @@ def read_json(path: Path) -> dict:
 
 def song_inputs(song: Path) -> dict:
     lyrics = (song / "lyrics.txt").read_text(encoding="utf-8-sig")
-    audio = song / "approved.wav"
+    audio = existing_media(song / "approved.wav")
     if not audio.exists():
-        candidates = sorted((song / "output").glob("*.wav")) + sorted(song.glob("*.wav"))
+        candidates = (sorted((song / "output").glob("*.wav"))
+                      + sorted(media_path(song / "output").glob("*.wav"))
+                      + sorted(song.glob("*.wav")))
         if len(candidates) != 1:
             raise ValueError("Expected exactly one WAV in the song folder or output folder")
         audio = candidates[0]
@@ -115,7 +119,9 @@ def plan(song: Path, model: str, *, planning_budget: float, planning_estimate: f
            for a, b in pairwise(scenes)):
         raise ValueError("Storyboard timing must be continuous")
     write_json(song / "visual-concept.json", planned["concept"])
-    write_json(song / "storyboard.json", {"audio": str(data["audio"].relative_to(song)),
+    write_json(song / "storyboard.json", {"audio": str(data["audio"].relative_to(media_path(song))
+                                                  if data["audio"].is_relative_to(media_path(song))
+                                                  else data["audio"].relative_to(song)),
                                          "duration_seconds": data["duration"],
                                          "timing_source": "LRC and director estimate" if data["timed_lyrics"] else "director estimate",
                                          "scenes": scenes})
@@ -150,7 +156,7 @@ def inspect_image(path: Path) -> dict:
 def review(song: Path) -> dict:
     rows, hashes = [], {}
     for i in range(1, COUNT + 1):
-        path = song / "images" / f"scene-{i:02}.png"
+        path = existing_media(song / "images" / f"scene-{i:02}.png")
         row = inspect_image(path) if path.exists() else {"file": str(path), "passed": False,
                                                         "issues": ["missing"]}
         if row.get("sha256"):
@@ -172,14 +178,16 @@ def review(song: Path) -> dict:
     sheet = Image.new("RGB", (4 * 400, 6 * 255), "#161a22")
     draw = ImageDraw.Draw(sheet)
     for i, row in enumerate(rows):
-        path = song / "images" / f"scene-{i+1:02}.png"
+        path = existing_media(song / "images" / f"scene-{i+1:02}.png")
         if path.exists() and row.get("size"):
             with Image.open(path) as original:
                 thumb = ImageOps.fit(original.convert("RGB"), (384, 216))
                 x, y = (i % 4) * 400 + 8, (i // 4) * 255 + 8
                 sheet.paste(thumb, (x, y))
                 draw.text((x, y + 220), f"{i+1:02}  {'OK' if row['passed'] else 'CHECK'}", fill="white")
-    sheet.save(song / "contact-sheet.jpg", quality=90)
+    contact_sheet = media_path(song / "contact-sheet.jpg")
+    contact_sheet.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(contact_sheet, quality=90)
     return report
 
 
@@ -200,8 +208,8 @@ def generate(song: Path, *, model: str, quality: str, size: str,
     if scene_number is not None and not 1 <= scene_number <= COUNT:
         raise ValueError("--scene must be in 1..24")
     selected = [scenes[scene_number - 1]] if scene_number else scenes
-    images = song / "images"
-    images.mkdir(exist_ok=True)
+    images = media_path(song / "images")
+    images.mkdir(parents=True, exist_ok=True)
     manifest_path = song / "generation-manifest.json"
     manifest = read_json(manifest_path) if manifest_path.exists() else {"scenes": {}, "estimated_spend_usd": 0.0}
     pending = [s for s in selected if not (images / f"scene-{s['number']:02}.png").exists()

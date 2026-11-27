@@ -6,9 +6,11 @@ import json
 import wave
 from pathlib import Path
 
+from ai_music_studio.media import existing_media
+
 
 SONG = Path(__file__).resolve().parents[1] / "albums/small-revolutions/10-small-revolutions"
-AUDIO = SONG / "output/Small Revolutions.wav"
+AUDIO = existing_media(SONG / "output/Small Revolutions.wav")
 
 WOMAN = ("Woman narrator, 31, medium-brown skin, oval face, dark almond eyes, "
          "small mole below left eye, shoulder-length dark wavy hair tucked behind one ear; "

@@ -9,6 +9,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from ai_music_studio.media import existing_media
+
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_PROMPT = PROJECT_ROOT / "image-generation-prompt.md"
@@ -46,7 +48,8 @@ def main() -> int:
         parser.error(f"Album has no direct song subfolders: {album}")
 
     for index, song in enumerate(songs, start=1):
-        if all((song / "images" / f"scene-{number:02}.png").is_file() for number in range(1, 25)):
+        if all(existing_media(song / "images" / f"scene-{number:02}.png").is_file()
+               for number in range(1, 25)):
             print(f"[{index}/{len(songs)}] Skipping {song.name}: all 24 images exist", flush=True)
             continue
         prompt = template.replace(PLACEHOLDER, str(song))

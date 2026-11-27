@@ -5,9 +5,11 @@ import json
 import wave
 from pathlib import Path
 
+from ai_music_studio.media import existing_media
+
 
 SONG = Path(__file__).resolve().parents[1] / "albums/small-revolutions/07-one-day-offline"
-AUDIO = SONG / "output/One Day Offline.wav"
+AUDIO = existing_media(SONG / "output/One Day Offline.wav")
 
 
 def save(name: str, value: dict) -> None:

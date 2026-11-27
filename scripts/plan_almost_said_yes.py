@@ -7,9 +7,11 @@ import wave
 from array import array
 from pathlib import Path
 
+from ai_music_studio.media import existing_media
+
 ROOT = Path(__file__).resolve().parents[1]
 SONG = ROOT / "albums/small-revolutions/01-almost-said-yes"
-AUDIO = SONG / "output/Almost Said Yes.wav"
+AUDIO = existing_media(SONG / "output/Almost Said Yes.wav")
 with wave.open(str(AUDIO), "rb") as wav:
     duration = wav.getnframes() / wav.getframerate()
 

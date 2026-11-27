@@ -1,8 +1,8 @@
 param(
     [string]$Features = "features.json.gz",
-    [string]$Background = "D:\Viveka\ai-music-studio\albums\tholi-vaanalo\nee-navve-na-lokam\output\video_01.mp4",
-    [string]$Audio = "D:\Viveka\ai-music-studio\albums\tholi-vaanalo\nee-navve-na-lokam\output\song_01.wav",
-    [string]$OutputDir = "output/visualizer-patterns",
+    [string]$Background = "media/albums/tholi-vaanalo/nee-navve-na-lokam/output/video_01.mp4",
+    [string]$Audio = "media/albums/tholi-vaanalo/nee-navve-na-lokam/output/song_01.wav",
+    [string]$OutputDir = "media/output/visualizer-patterns",
     [double]$Start = 0,
     [Nullable[double]]$Duration = $null,
     [int]$Width = 1920,

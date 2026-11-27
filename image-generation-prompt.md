@@ -17,6 +17,12 @@ The user will provide a song folder containing some or all of:
 
 Song directory: `[INSERT SONG DIRECTORY]`
 
+Audio, video, and image files are stored in the ignored `media/` mirror of the
+project. Look for a song's large files under `media/<song directory relative to
+the project root>/`. Write generated scene PNGs there under `images/`, and write
+the contact sheet there as `contact-sheet.jpg`. Keep JSON plans, manifests, and
+quality reports in the original song directory.
+
 Read the available files and identify the song's language, theme, emotional characteristics, and narrative.
 
 Support Telugu and English lyrics, including Unicode text.

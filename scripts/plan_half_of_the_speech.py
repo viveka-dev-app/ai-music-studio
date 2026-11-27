@@ -5,9 +5,11 @@ import json
 import wave
 from pathlib import Path
 
+from ai_music_studio.media import existing_media
+
 ROOT = Path(__file__).resolve().parents[1]
 SONG = ROOT / "albums/small-revolutions/06-half-of-the-speech"
-AUDIO = SONG / "output/Half of the Speech.wav"
+AUDIO = existing_media(SONG / "output/Half of the Speech.wav")
 with wave.open(str(AUDIO), "rb") as wav:
     duration = wav.getnframes() / wav.getframerate()
 

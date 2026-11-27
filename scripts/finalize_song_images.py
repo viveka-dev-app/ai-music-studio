@@ -7,13 +7,15 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageOps
 
+from ai_music_studio.media import media_path
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("song", type=Path)
     args = parser.parse_args()
     song = args.song.resolve()
-    images = song / "images"
+    images = media_path(song / "images")
     storyboard = json.loads((song / "storyboard.json").read_text(encoding="utf-8"))
     expected = [images / f"scene-{i:02}.png" for i in range(1, 25)]
     if len(storyboard["scenes"]) != 24:
@@ -23,7 +25,7 @@ def main():
     draw = ImageDraw.Draw(sheet)
     results = []
     for i, path in enumerate(expected):
-        result = {"scene": i + 1, "file": str(path.relative_to(song)).replace("\\", "/"), "issues": []}
+        result = {"scene": i + 1, "file": f"images/scene-{i + 1:02}.png", "issues": []}
         if not path.is_file():
             result["issues"].append("missing")
         else:
@@ -53,7 +55,9 @@ def main():
         result["technical_status"] = "pass" if not result["issues"] else "flagged"
         results.append(result)
 
-    sheet.save(song / "contact-sheet.jpg", quality=88)
+    contact_sheet = media_path(song / "contact-sheet.jpg")
+    contact_sheet.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(contact_sheet, quality=88)
     report = {
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "method": "Pillow file, dimensions, aspect and storyboard checks; contact-sheet visual review is separate",

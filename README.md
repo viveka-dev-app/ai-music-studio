@@ -1,5 +1,16 @@
 # AI Music Studio
 
+## Local media layout
+
+Large audio, video, and image files live in the ignored `media/` folder. Their
+original project paths are preserved beneath it. For example,
+`albums/my-album/my-song/output/song.wav` is stored at
+`media/albums/my-album/my-song/output/song.wav`. Album generation, video rendering,
+visual planning, and YouTube uploads resolve these assets from `media/` automatically.
+Manifests, lyrics, storyboards, subtitles, and other small text files remain in
+their original album folders. Back up `media/` separately; it is not pushed to Git.
+
+
 A reproducible, sequential production pipeline for the ACE-Step 1.5 REST API. It submits asynchronous `/release_task` jobs, polls `/query_result`, downloads every generated variation from `/v1/audio`, saves atomic audio outputs and metadata/quality sidecars, and supports resumable albums.
 
 The checked-in legacy scripts no longer contain credentials. If the exposed password was real, rotate it on RunPod immediately.

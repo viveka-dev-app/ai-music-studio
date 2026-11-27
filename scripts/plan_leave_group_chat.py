@@ -8,8 +8,10 @@ import wave
 from array import array
 from pathlib import Path
 
+from ai_music_studio.media import existing_media
+
 SONG = Path(__file__).resolve().parents[1] / "albums/small-revolutions/04-leave-the-group-chat"
-AUDIO = SONG / "output/Leave the Group Chat.wav"
+AUDIO = existing_media(SONG / "output/Leave the Group Chat.wav")
 LRC = SONG / "output/Leave the Group Chat.lrc"
 
 

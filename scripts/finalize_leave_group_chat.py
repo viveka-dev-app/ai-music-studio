@@ -7,6 +7,7 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
+from ai_music_studio.media import media_path
 from ai_music_studio.visuals import review, song_inputs, write_json
 
 
@@ -17,7 +18,7 @@ assert abs(board["duration_seconds"] - song_inputs(song)["duration"]) < 0.001
 
 native_sizes = {}
 for number in range(1, 25):
-    path = song / "images" / f"scene-{number:02}.png"
+    path = media_path(song / "images" / f"scene-{number:02}.png")
     with Image.open(path) as original:
         native_sizes[number] = list(original.size)
         if original.size != (1920, 1080):

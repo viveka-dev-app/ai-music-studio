@@ -27,6 +27,7 @@ class SongGenerator:
         overwrite: bool = False,
         base_name: str = "variation",
         consolidated_record: bool = False,
+        record_dir: Path | None = None,
     ) -> list[Path]:
         song.validate()
         target = output_dir or self.settings.output_dir / safe_slug(song.title)
@@ -39,7 +40,9 @@ class SongGenerator:
         if not overwrite and any(p.exists() for p in expected):
             raise GenerationError(f"Output exists; use --force to overwrite: {target}")
         request_id, started = str(uuid.uuid4()), time.monotonic()
-        state_path = target / ("generation.json" if consolidated_record else "generation_state.json")
+        state_path = (record_dir or target) / (
+            "generation.json" if consolidated_record else "generation_state.json"
+        )
         state: dict[str, Any] = {"request_id": request_id, "state": "running", "started_at": utc_now(), "title": song.title}
         atomic_json(state_path, state)
         temporary_dir: str | None = None

@@ -5,8 +5,10 @@ import json
 import wave
 from pathlib import Path
 
+from ai_music_studio.media import existing_media
+
 SONG = Path(__file__).resolve().parents[1] / "albums/small-revolutions/08-the-empty-shopfront"
-AUDIO = SONG / "output/The Empty Shopfront.wav"
+AUDIO = existing_media(SONG / "output/The Empty Shopfront.wav")
 with wave.open(str(AUDIO), "rb") as wav:
     duration = wav.getnframes() / wav.getframerate()
 

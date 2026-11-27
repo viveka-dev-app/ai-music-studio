@@ -7,11 +7,12 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
+from ai_music_studio.media import media_path
 from ai_music_studio.visuals import COUNT, review, song_inputs, write_json
 
 ROOT = Path(__file__).resolve().parents[1]
 SONG = ROOT / "albums/small-revolutions/01-almost-said-yes"
-IMAGES = SONG / "images"
+IMAGES = media_path(SONG / "images")
 
 board = json.loads((SONG / "storyboard.json").read_text(encoding="utf-8"))
 assert len(board["scenes"]) == COUNT

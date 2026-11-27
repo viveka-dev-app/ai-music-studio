@@ -10,6 +10,7 @@ import yaml
 from .config import Settings, SongConfig
 from .exceptions import ConfigurationError
 from .generator import SongGenerator
+from .media import existing_media, media_path
 from .metadata import atomic_json, safe_slug, utc_now
 
 
@@ -103,10 +104,10 @@ class AlbumGenerator:
         report: dict[str, Any] = {"album": manifest.title, "started_at": utc_now(), "songs": []}
         for item in manifest.songs:
             song_dir = item.directory or root / safe_slug(item.title, "song")
-            output_dir = song_dir / "output"
-            (song_dir / "images").mkdir(parents=True, exist_ok=True)
+            output_dir = media_path(song_dir / "output")
+            media_path(song_dir / "images").mkdir(parents=True, exist_ok=True)
             output_dir.mkdir(parents=True, exist_ok=True)
-            state_path = output_dir / "generation.json"
+            state_path = existing_media(song_dir / "output" / "generation.json")
             if resume and state_path.exists():
                 try:
                     state = json.loads(state_path.read_text(encoding="utf-8"))
@@ -130,6 +131,7 @@ class AlbumGenerator:
             try:
                 outputs = self.song_generator.generate(
                     song, output_dir, overwrite=force, base_name="song", consolidated_record=True,
+                    record_dir=song_dir / "output",
                 )
                 report["songs"].append({"id": item.id, "title": item.title, "state": "completed", "outputs": [p.name for p in outputs]})
             except KeyboardInterrupt:

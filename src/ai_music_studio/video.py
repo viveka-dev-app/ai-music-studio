@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .exceptions import VideoGenerationError
+from .media import existing_media, media_path
 
 IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp"}
 VIDEO_EXTENSIONS = {".mp4", ".mov", ".mkv", ".webm"}
@@ -146,7 +147,9 @@ def _filter_graph(
 
 
 def _scene_assets(song_dir: Path, audio_duration: float) -> list[SceneAsset]:
-    images_dir = song_dir / "images"
+    images_dir = media_path(song_dir / "images")
+    if not images_dir.is_dir():
+        images_dir = song_dir / "images"
     if not images_dir.is_dir():
         raise VideoGenerationError(f"Scene assets directory not found: {images_dir}")
     files = [p for p in images_dir.iterdir() if p.is_file()]
@@ -155,10 +158,10 @@ def _scene_assets(song_dir: Path, audio_duration: float) -> list[SceneAsset]:
         files.extend(p for p in clips_dir.iterdir() if p.is_file())
     assets: dict[str, Path] = {}
     for path in sorted(files):
-        if path.suffix.lower() in IMAGE_EXTENSIONS | VIDEO_EXTENSIONS:
-            # A scene video takes precedence over its still image.
-            if path.stem not in assets or path.suffix.lower() in VIDEO_EXTENSIONS:
-                assets[path.stem] = path
+        # A scene video takes precedence over its still image.
+        if (path.suffix.lower() in IMAGE_EXTENSIONS | VIDEO_EXTENSIONS
+                and (path.stem not in assets or path.suffix.lower() in VIDEO_EXTENSIONS)):
+            assets[path.stem] = path
     if not assets:
         raise VideoGenerationError(f"No scene images or videos found in: {images_dir}")
 
@@ -206,14 +209,15 @@ def _ass_for_audio(song_dir: Path, audio: Path) -> Path | None:
 
 
 def _audio_files(song_dir: Path) -> list[Path]:
-    approved = [song_dir / f"approved{suffix}" for suffix in AUDIO_EXTENSIONS]
+    approved = [existing_media(song_dir / f"approved{suffix}") for suffix in AUDIO_EXTENSIONS]
     approved = [path for path in approved if path.is_file()]
     if approved:
-        return [sorted(approved, key=lambda p: p.suffix != ".wav")[0]]
-    audio_dir = song_dir / "output"
-    if not audio_dir.is_dir():
+        return [min(approved, key=lambda p: p.suffix != ".wav")]
+    audio_dirs = [song_dir / "output", media_path(song_dir / "output")]
+    if not any(directory.is_dir() for directory in audio_dirs):
         return []
-    files = sorted(path for path in audio_dir.iterdir()
+    files = sorted(path for directory in audio_dirs if directory.is_dir()
+                   for path in directory.iterdir()
                    if path.is_file() and path.suffix.lower() in AUDIO_EXTENSIONS)
     # Prefer lossless WAV/FLAC when the same track has multiple encodings.
     by_stem: dict[str, Path] = {}
@@ -246,8 +250,10 @@ def generate_video(
                 f"Expected one audio file for direct rendering in {song_dir}; found {len(available)}"
             )
         audio = available[0]
-    audio = audio.resolve()
-    output = (output or song_dir / "output" / "video.mp4").resolve()
+    audio = existing_media(audio.resolve())
+    if output is not None:
+        output = media_path(output)
+    output = (output or media_path(song_dir / "output" / "video.mp4")).resolve()
 
     if not audio.is_file():
         raise VideoGenerationError(f"Audio file not found: {audio}")
@@ -316,7 +322,7 @@ def generate_variation_videos(
 ) -> list[Path]:
     """Render each audio master, using scene clips, storyboard and ASS when present."""
     song_dir = song_dir.resolve()
-    audio_dir = song_dir / "output"
+    audio_dir = media_path(song_dir / "output")
     audio_files = _audio_files(song_dir)
     if not audio_files:
         raise VideoGenerationError(f"No audio files found in: {audio_dir}")
