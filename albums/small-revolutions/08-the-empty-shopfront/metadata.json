@@ -1,0 +1,27 @@
+{
+  "number": 8,
+  "title": "The Empty Shopfront",
+  "language": "en",
+  "vocal": "Female/Male duet",
+  "bpm_target": 110,
+  "key_suggestion": "F major",
+  "genre": "Indie folk-electronica / alt-pop",
+  "suno": {
+    "variant_a": "style_a.txt",
+    "variant_b": "style_b.txt",
+    "candidate_slots": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "selected_candidate": null,
+    "selected_suno_id": null,
+    "downloaded_master": null
+  },
+  "production_status": "video_rendered_review_pending",
+  "youtube": {
+    "selected": true,
+    "published": false
+  }
+}

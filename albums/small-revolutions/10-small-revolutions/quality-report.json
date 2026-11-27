@@ -1,0 +1,313 @@
+{
+  "checked_at_utc": "2026-11-21T16:17:51.843374+00:00",
+  "method": "Pillow file, dimensions, aspect and storyboard checks; contact-sheet visual review is separate",
+  "scene_count": 24,
+  "technical_pass_count": 24,
+  "scenes": [
+    {
+      "scene": 1,
+      "file": "images/scene-01.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2906558,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 2,
+      "file": "images/scene-02.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2490371,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 3,
+      "file": "images/scene-03.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2423459,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 4,
+      "file": "images/scene-04.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2572844,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 5,
+      "file": "images/scene-05.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3101910,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 6,
+      "file": "images/scene-06.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2891186,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 7,
+      "file": "images/scene-07.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3082762,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 8,
+      "file": "images/scene-08.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3127726,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 9,
+      "file": "images/scene-09.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3134128,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 10,
+      "file": "images/scene-10.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2588407,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 11,
+      "file": "images/scene-11.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2827436,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 12,
+      "file": "images/scene-12.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2598925,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 13,
+      "file": "images/scene-13.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2760972,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 14,
+      "file": "images/scene-14.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3167482,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 15,
+      "file": "images/scene-15.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3045788,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 16,
+      "file": "images/scene-16.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2515471,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 17,
+      "file": "images/scene-17.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3007843,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 18,
+      "file": "images/scene-18.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2826275,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 19,
+      "file": "images/scene-19.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 3334343,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 20,
+      "file": "images/scene-20.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2813594,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 21,
+      "file": "images/scene-21.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2829362,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 22,
+      "file": "images/scene-22.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2577781,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 23,
+      "file": "images/scene-23.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2873532,
+      "technical_status": "pass"
+    },
+    {
+      "scene": 24,
+      "file": "images/scene-24.png",
+      "issues": [],
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspect_ratio": 1.77778,
+      "bytes": 2414914,
+      "technical_status": "pass"
+    }
+  ],
+  "status": "complete",
+  "generated_image_count": 24,
+  "expected_image_count": 24,
+  "contact_sheet": "contact-sheet.jpg",
+  "contact_sheet_status": "generated and visually reviewed",
+  "visual_review": {
+    "lyric_alignment": "pass; recurring objects and locations follow the two narrators' small choices",
+    "character_consistency": "pass by contact-sheet review; exact facial identity across independent generations cannot be guaranteed",
+    "environment_continuity": "pass by contact-sheet review; corner shop, bus stop, upstairs room and waterfront recur",
+    "anatomy": "no obvious large-scale artifacts seen at contact-sheet scale",
+    "composition": "pass; wide, medium, detail, over-shoulder and overhead framings",
+    "clarity": "pass by contact-sheet review",
+    "text_and_watermarks": "no obvious readable text or watermark seen at contact-sheet scale",
+    "repetition": "scene 03 regenerated to avoid near-duplicate framing with scene 02",
+    "video_compatibility": "all 24 PNGs normalized to 1920x1080; storyboard spans WAV duration",
+    "limitations": "Small details may evade contact-sheet review; FFmpeg executable is unavailable in this environment."
+  }
+}

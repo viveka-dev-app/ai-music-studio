@@ -1,0 +1,119 @@
+{
+  "provider": "OpenAI built-in image generation",
+  "model": "built-in image_gen (model identifier not exposed)",
+  "parameters": {
+    "requested_aspect_ratio": "16:9",
+    "delivery_size": [
+      1920,
+      1080
+    ],
+    "format": "PNG",
+    "reference_conditioning": "scene 15 regenerated using scene 16 as reference"
+  },
+  "costs": {
+    "actual_usd": null,
+    "estimated_usd": null,
+    "note": "Built-in tool does not report cost"
+  },
+  "status": "complete",
+  "image_count": 24,
+  "generation_requests": 25,
+  "scenes": {
+    "1": {
+      "status": "generated_and_validated",
+      "file": "images/scene-01.png"
+    },
+    "2": {
+      "status": "generated_and_validated",
+      "file": "images/scene-02.png"
+    },
+    "3": {
+      "status": "generated_and_validated",
+      "file": "images/scene-03.png"
+    },
+    "4": {
+      "status": "generated_and_validated",
+      "file": "images/scene-04.png"
+    },
+    "5": {
+      "status": "generated_and_validated",
+      "file": "images/scene-05.png"
+    },
+    "6": {
+      "status": "generated_and_validated",
+      "file": "images/scene-06.png"
+    },
+    "7": {
+      "status": "generated_and_validated",
+      "file": "images/scene-07.png"
+    },
+    "8": {
+      "status": "generated_and_validated",
+      "file": "images/scene-08.png"
+    },
+    "9": {
+      "status": "generated_and_validated",
+      "file": "images/scene-09.png"
+    },
+    "10": {
+      "status": "generated_and_validated",
+      "file": "images/scene-10.png"
+    },
+    "11": {
+      "status": "generated_and_validated",
+      "file": "images/scene-11.png"
+    },
+    "12": {
+      "status": "generated_and_validated",
+      "file": "images/scene-12.png"
+    },
+    "13": {
+      "status": "generated_and_validated",
+      "file": "images/scene-13.png"
+    },
+    "14": {
+      "status": "generated_and_validated",
+      "file": "images/scene-14.png"
+    },
+    "15": {
+      "status": "generated_and_validated",
+      "file": "images/scene-15.png"
+    },
+    "16": {
+      "status": "generated_and_validated",
+      "file": "images/scene-16.png"
+    },
+    "17": {
+      "status": "generated_and_validated",
+      "file": "images/scene-17.png"
+    },
+    "18": {
+      "status": "generated_and_validated",
+      "file": "images/scene-18.png"
+    },
+    "19": {
+      "status": "generated_and_validated",
+      "file": "images/scene-19.png"
+    },
+    "20": {
+      "status": "generated_and_validated",
+      "file": "images/scene-20.png"
+    },
+    "21": {
+      "status": "generated_and_validated",
+      "file": "images/scene-21.png"
+    },
+    "22": {
+      "status": "generated_and_validated",
+      "file": "images/scene-22.png"
+    },
+    "23": {
+      "status": "generated_and_validated",
+      "file": "images/scene-23.png"
+    },
+    "24": {
+      "status": "generated_and_validated",
+      "file": "images/scene-24.png"
+    }
+  }
+}

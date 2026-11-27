@@ -1,0 +1,483 @@
+{
+  "audio": "output/The Smallest Stage.wav",
+  "duration_seconds": 209.96,
+  "timing_source": "Measured WAV duration and LRC vocal starts; instrumental and within-line cuts are director estimates",
+  "audio_analysis": {
+    "method": "16-bit PCM RMS by proposed lyrical section; broad energy only, not beat detection",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "section_normalized_rms": {
+      "intro": 0.0693,
+      "verse_1": 0.1041,
+      "pre_chorus": 0.1027,
+      "chorus_1": 0.139,
+      "instrumental_1": 0.1433,
+      "verse_2": 0.1352,
+      "chorus_2": 0.1589,
+      "instrumental_2": 0.1719,
+      "bridge": 0.1247,
+      "final_chorus": 0.1135,
+      "outro": 0.1834
+    },
+    "caveat": "RMS is influenced by arrangement and mastering; it does not prove emotion or exact musical downbeats."
+  },
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "acoustic guitar intro",
+      "narrative_purpose": "Establish the tiny venue before the singer enters",
+      "emotion": "anticipation",
+      "characters": [],
+      "environment": "bar",
+      "framing": "wide static from rear doorway",
+      "lighting_palette": "amber pendant in deep walnut shadow",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Six folding chairs in two loose rows, only three occupied; a leaning microphone and cable occupy an almost comically small playing corner, bartender far back stacking cups; negative space feels exposed. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: No identifiable foreground character. Camera: wide static from rear doorway; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: amber pendant in deep walnut shadow; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone anticipation. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "very slow inward drift",
+      "start_seconds": 0,
+      "end_seconds": 12.87,
+      "duration_seconds": 12.87,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "The microphone was leaning / The cable crossed my shoe",
+      "narrative_purpose": "Place nervousness in a physical obstacle",
+      "emotion": "fragile concentration",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "low close-up by boot and stand",
+      "lighting_palette": "warm circle of yellow on dark floor",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora's worn brown boot stops just short of the black microphone cable; the crooked stand cuts diagonally through frame, guitar body partly visible above, her hand hovering to steady it. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: low close-up by boot and stand; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: warm circle of yellow on dark floor; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone fragile concentration. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "gentle tilt from boot to stand",
+      "start_seconds": 12.87,
+      "end_seconds": 18.68,
+      "duration_seconds": 5.81,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "The man who called the names out / Got mine a little wrong",
+      "narrative_purpose": "Show a small public misrecognition without humiliation",
+      "emotion": "embarrassed resolve",
+      "characters": [
+        "Nora",
+        "host"
+      ],
+      "environment": "bar",
+      "framing": "medium over host's shoulder",
+      "lighting_palette": "pendant rim light, soft bar practical",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: The host lowers a blank index card after introducing Nora; she gives a small corrective half-smile while stepping into the light, audience blurred and sparse behind her. No legible text on card. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. The open-mic host, a middle-aged man with brown skin, short graying hair and a trimmed beard, wearing a plain burgundy sweater and dark apron; practical and kind, never a showman. Camera: medium over host's shoulder; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: pendant rim light, soft bar practical; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone embarrassed resolve. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "subtle push toward Nora",
+      "start_seconds": 18.68,
+      "end_seconds": 24.12,
+      "duration_seconds": 5.44,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "Six chairs in the corner / Three of them were filled",
+      "narrative_purpose": "Make the audience count emotionally precise",
+      "emotion": "exposure",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "high oblique wide from playing corner",
+      "lighting_palette": "yellow pool fading into green-brown shade",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: From Nora's vantage, exactly six folding chairs, three occupied by ordinary listeners and three empty; her guitar neck enters foreground, making the scale of the room unmistakable. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: high oblique wide from playing corner; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: yellow pool fading into green-brown shade; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone exposure. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow pan across chairs",
+      "start_seconds": 24.12,
+      "end_seconds": 29.9,
+      "duration_seconds": 5.78,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "The bartender kept stacking cups / And everything went still",
+      "narrative_purpose": "Show work continuing as her attention narrows",
+      "emotion": "hushed unease",
+      "characters": [],
+      "environment": "bar",
+      "framing": "tight still life at bar",
+      "lighting_palette": "cool fridge slit against amber cup edges",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Bartender's gray-apron torso and hands stack plain clear cups beside the softly luminous glass-front refrigerator; the distant microphone sits alone in shallow focus. No labels or logos. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: No identifiable foreground character. Camera: tight still life at bar; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: cool fridge slit against amber cup edges; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone hushed unease. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "rack focus from cups to microphone",
+      "start_seconds": 29.9,
+      "end_seconds": 35.8,
+      "duration_seconds": 5.9,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 6,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "I could hear the fridge behind me / I could hear my own breath",
+      "narrative_purpose": "Translate inward sound into image",
+      "emotion": "suspended breath",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "intimate profile close-up",
+      "lighting_palette": "half face in warm pendant light, cool fridge edge",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora waits at the microphone, one breath lifting her shoulders; the refrigerator is a pale rectangle behind her, audience reduced to soft shapes. She has not yet begun to sing. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: intimate profile close-up; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: half face in warm pendant light, cool fridge edge; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone suspended breath. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "nearly still, tiny push",
+      "start_seconds": 35.8,
+      "end_seconds": 41.8,
+      "duration_seconds": 6.0,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 7,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "Then someone by the doorway / Said, Whenever you're set",
+      "narrative_purpose": "Offer permission without a grand gesture",
+      "emotion": "tentative welcome",
+      "characters": [
+        "Nora",
+        "doorway_listener"
+      ],
+      "environment": "bar",
+      "framing": "long lens from singer toward rear doorway",
+      "lighting_palette": "warm doorway edge and dim room",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: The coat-wearing woman stands beside the doorway with canvas tote at her side and gives Nora a quiet, encouraging look; Nora is a soft silhouette at the near frame edge. The woman remains a stranger. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. The doorway listener, a woman around forty with light olive skin, a square soft-featured face, short salt-and-pepper hair, a moss-green wool coat still buttoned, and a canvas tote. She listens without performing enthusiasm. Camera: long lens from singer toward rear doorway; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: warm doorway edge and dim room; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone tentative welcome. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "gentle rack focus to doorway",
+      "start_seconds": 41.8,
+      "end_seconds": 47.37,
+      "duration_seconds": 5.57,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 8,
+      "section": "Chorus 1",
+      "lyric_anchor": "Six folding chairs / One yellow light",
+      "narrative_purpose": "Reframe the venue as a complete world",
+      "emotion": "smallness becoming warmth",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "symmetrical wide from back wall",
+      "lighting_palette": "single amber pendant, dark corners",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora stands beneath the one yellow pendant, strumming her worn acoustic guitar to exactly six folding chairs, only three filled; no stage riser, no dramatic spotlight, no crowd. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: symmetrical wide from back wall; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: single amber pendant, dark corners; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone smallness becoming warmth. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow centerward push",
+      "start_seconds": 47.37,
+      "end_seconds": 53.37,
+      "duration_seconds": 6.0,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 9,
+      "section": "Chorus 1",
+      "lyric_anchor": "A song that shook / For half the night",
+      "narrative_purpose": "Let the performance tremble, not collapse",
+      "emotion": "vulnerability",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "shoulder-level medium close-up from side",
+      "lighting_palette": "warm face with soft green shadow",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora sings into the leaning microphone, eyes on the middle distance, right hand visibly tentative on the guitar; expression focused and imperfect rather than tearful. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: shoulder-level medium close-up from side; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: warm face with soft green shadow; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone vulnerability. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slight handheld breathing",
+      "start_seconds": 53.37,
+      "end_seconds": 59.08,
+      "duration_seconds": 5.71,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 10,
+      "section": "Chorus 1",
+      "lyric_anchor": "I missed a chord / I sang it twice",
+      "narrative_purpose": "Show recovery as a human decision",
+      "emotion": "courage after error",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "tight close-up of guitar and hands",
+      "lighting_palette": "yellow light catching worn wood",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora's fingers reset on the acoustic guitar fretboard after a missed chord; silver ring and rolled indigo sleeve are clear, microphone cable arcs below. Make fretboard and fingers anatomically plausible. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: tight close-up of guitar and hands; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: yellow light catching worn wood; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone courage after error. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "short downward tilt then hold",
+      "start_seconds": 59.08,
+      "end_seconds": 65.07,
+      "duration_seconds": 5.99,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 11,
+      "section": "Chorus 1",
+      "lyric_anchor": "And someone knew the last line / That was enough tonight",
+      "narrative_purpose": "Reveal one listener's response",
+      "emotion": "unexpected connection",
+      "characters": [
+        "doorway_listener",
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "medium through empty chairs toward doorway",
+      "lighting_palette": "amber face light with quiet shadow",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: The doorway listener, coat still buttoned, mouths the last line softly while Nora remains small and partly out of focus under the pendant; empty chairs between them are visible, no applause or phone. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: The doorway listener, a woman around forty with light olive skin, a square soft-featured face, short salt-and-pepper hair, a moss-green wool coat still buttoned, and a canvas tote. She listens without performing enthusiasm. Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: medium through empty chairs toward doorway; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: amber face light with quiet shadow; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone unexpected connection. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "rack focus listener to Nora",
+      "start_seconds": 65.07,
+      "end_seconds": 74.0,
+      "duration_seconds": 8.93,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 12,
+      "section": "Instrumental",
+      "lyric_anchor": "post-chorus guitar passage",
+      "narrative_purpose": "Let the first connection settle",
+      "emotion": "uncertain relief",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "side-wide with reflective bar mirror",
+      "lighting_palette": "low amber, faint refrigerator cool",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: In a bar mirror, Nora's small playing figure and a few chairs appear beside stacked cups; in foreground her shoulder lowers a fraction as she keeps playing. Mirror reflection must obey room geography. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: side-wide with reflective bar mirror; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: low amber, faint refrigerator cool; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone uncertain relief. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow lateral track",
+      "start_seconds": 74.0,
+      "end_seconds": 85.4,
+      "duration_seconds": 11.4,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "I used to sing much louder / When nobody was near",
+      "narrative_purpose": "Enter a brief memory of solitary confidence",
+      "emotion": "private freedom",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "room_above_laundromat",
+      "framing": "wide from bedroom doorway",
+      "lighting_palette": "cool window blue and fluorescent spill",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Memory: Nora sings freely with the same guitar in her small room above the laundromat, feet bare beside the wooden chair, no visible audience; she is animated but unperformed, seen at a respectful distance. Location continuity: Nora's small room above a laundromat: pale green wall, narrow sash window overlooking the laundromat's anonymous light, unmade cream bed, upright laundry basket, single wooden chair, guitar case under the bed; modest and lived-in, with no readable signs. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: wide from bedroom doorway; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: cool window blue and fluorescent spill; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone private freedom. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "soft handheld drift",
+      "start_seconds": 85.4,
+      "end_seconds": 92.0,
+      "duration_seconds": 6.6,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    },
+    {
+      "number": 14,
+      "section": "Verse 2",
+      "lyric_anchor": "In my room above the laundromat / With no one there to hear",
+      "narrative_purpose": "Make absence tangible",
+      "emotion": "loneliness beneath freedom",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "room_above_laundromat",
+      "framing": "exterior view through sash window",
+      "lighting_palette": "laundromat light beneath blue night",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: From across the narrow street, Nora is a lone warm figure in the upstairs sash window, guitar in hand; the laundromat below glows without readable signage, ordinary night beyond. Location continuity: Nora's small room above a laundromat: pale green wall, narrow sash window overlooking the laundromat's anonymous light, unmade cream bed, upright laundry basket, single wooden chair, guitar case under the bed; modest and lived-in, with no readable signs. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: exterior view through sash window; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: laundromat light beneath blue night; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone loneliness beneath freedom. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "very slow rise",
+      "start_seconds": 92.0,
+      "end_seconds": 97.21,
+      "duration_seconds": 5.21,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    },
+    {
+      "number": 15,
+      "section": "Verse 2",
+      "lyric_anchor": "Now there was a woman / With her coat still on",
+      "narrative_purpose": "Return to present witness",
+      "emotion": "being seen",
+      "characters": [
+        "doorway_listener"
+      ],
+      "environment": "bar",
+      "framing": "medium close-up from across room",
+      "lighting_palette": "yellow side light on moss-green wool",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Present again: the same woman in the buttoned moss-green coat has stayed by the rear-right doorway, tote held loosely, attention fully on the performance; no glamour pose. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: The doorway listener, a woman around forty with light olive skin, a square soft-featured face, short salt-and-pepper hair, a moss-green wool coat still buttoned, and a canvas tote. She listens without performing enthusiasm. Camera: medium close-up from across room; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: yellow side light on moss-green wool; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone being seen. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "gentle sidestep",
+      "start_seconds": 97.21,
+      "end_seconds": 102.59,
+      "duration_seconds": 5.38,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 16,
+      "section": "Verse 2",
+      "lyric_anchor": "She stayed beside the doorway / Till I finished the last song",
+      "narrative_purpose": "Show the choice to stay",
+      "emotion": "steadfast attention",
+      "characters": [
+        "Nora",
+        "doorway_listener"
+      ],
+      "environment": "bar",
+      "framing": "deep-focus diagonal wide",
+      "lighting_palette": "pendant to doorway warm gradient",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora plays at front left and the woman remains at the rear-right doorway; a continuous sightline crosses the small, half-empty room. Their distance is honest, not romanticized. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. The doorway listener, a woman around forty with light olive skin, a square soft-featured face, short salt-and-pepper hair, a moss-green wool coat still buttoned, and a canvas tote. She listens without performing enthusiasm. Camera: deep-focus diagonal wide; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: pendant to doorway warm gradient; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone steadfast attention. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow pan along sightline",
+      "start_seconds": 102.59,
+      "end_seconds": 108.33,
+      "duration_seconds": 5.74,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 17,
+      "section": "Chorus 2",
+      "lyric_anchor": "Six folding chairs / One yellow light / A song that shook",
+      "narrative_purpose": "Repeat the motif with changed meaning",
+      "emotion": "growing steadiness",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "audience-eye medium frontal",
+      "lighting_palette": "amber pendant now gentler on face",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora sings in the same tiny corner, guitar held more naturally; the nearest occupied chair softly frames the foreground while empty ones no longer dominate. Her hands remain slightly unsteady. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: audience-eye medium frontal; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: amber pendant now gentler on face; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone growing steadiness. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow push from chair to Nora",
+      "start_seconds": 108.33,
+      "end_seconds": 120.08,
+      "duration_seconds": 11.75,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    },
+    {
+      "number": 18,
+      "section": "Chorus 2",
+      "lyric_anchor": "I missed a chord / And someone knew the last line",
+      "narrative_purpose": "Two imperfect voices share the refrain",
+      "emotion": "recognition",
+      "characters": [
+        "Nora",
+        "doorway_listener"
+      ],
+      "environment": "bar",
+      "framing": "low two-plane composition",
+      "lighting_palette": "warm pendant and doorway spill",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora at microphone in sharp foreground, doorway woman behind in the same frame quietly singing along; no invented duet stage blocking, just an ordinary listener joining from where she stands. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. The doorway listener, a woman around forty with light olive skin, a square soft-featured face, short salt-and-pepper hair, a moss-green wool coat still buttoned, and a canvas tote. She listens without performing enthusiasm. Camera: low two-plane composition; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: warm pendant and doorway spill; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone recognition. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "rack focus between two faces",
+      "start_seconds": 120.08,
+      "end_seconds": 130.96,
+      "duration_seconds": 10.88,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    },
+    {
+      "number": 19,
+      "section": "Instrumental",
+      "lyric_anchor": "after second chorus",
+      "narrative_purpose": "Hold the small room without inventing a new event",
+      "emotion": "afterglow",
+      "characters": [],
+      "environment": "bar",
+      "framing": "overhead still life of chair and floor",
+      "lighting_palette": "amber circle fading across walnut",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: One empty folding chair beside an occupied chair's coat sleeve at frame edge; the microphone cable traces a loose line toward Nora's out-of-frame playing corner. The bar's scale remains intimate. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: No identifiable foreground character. Camera: overhead still life of chair and floor; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: amber circle fading across walnut; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone afterglow. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow descending drift",
+      "start_seconds": 130.96,
+      "end_seconds": 146.02,
+      "duration_seconds": 15.06,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    },
+    {
+      "number": 20,
+      "section": "Bridge",
+      "lyric_anchor": "No one asked for an encore / No one held up a phone / somebody asked my name again",
+      "narrative_purpose": "Show recognition in an ordinary exchange",
+      "emotion": "quiet dignity",
+      "characters": [
+        "Nora",
+        "host"
+      ],
+      "environment": "bar",
+      "framing": "medium two-shot beside stage corner",
+      "lighting_palette": "pendant dimming into bar practical",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: After the song, Nora lowers her guitar while the same host leans in to ask her name again; his blank card is down, no phones raised, no ovation. Their expressions are attentive and modest. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. The open-mic host, a middle-aged man with brown skin, short graying hair and a trimmed beard, wearing a plain burgundy sweater and dark apron; practical and kind, never a showman. Camera: medium two-shot beside stage corner; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: pendant dimming into bar practical; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone quiet dignity. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "small lateral track",
+      "start_seconds": 146.02,
+      "end_seconds": 157.6,
+      "duration_seconds": 11.58,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 21,
+      "section": "Final Chorus",
+      "lyric_anchor": "Six folding chairs / One yellow light / My hands were shaking",
+      "narrative_purpose": "Return to the performance as remembered feeling",
+      "emotion": "vulnerability accepted",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "extreme close-up of hand at guitar body",
+      "lighting_palette": "honey light on skin and worn varnish",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora's right hand with narrow silver ring rests momentarily on the guitar's worn soundboard between strums, tremor suggested by posture rather than motion blur; the single yellow light reflects faintly in varnish. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: extreme close-up of hand at guitar body; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: honey light on skin and worn varnish; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone vulnerability accepted. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "tiny inward push",
+      "start_seconds": 157.6,
+      "end_seconds": 169.24,
+      "duration_seconds": 11.64,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 22,
+      "section": "Final Chorus",
+      "lyric_anchor": "But I played it right / Not every note / Just the part that's mine",
+      "narrative_purpose": "Show ownership rather than technical perfection",
+      "emotion": "earned ease",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "bar",
+      "framing": "low medium from side of microphone",
+      "lighting_palette": "warm amber with natural shadow",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora continues her song beneath the leaning microphone, shoulders settled, indigo sleeves rolled, an unforced almost-smile as she plays the phrase that belongs to her; no triumphant performance pose. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: low medium from side of microphone; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: warm amber with natural shadow; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone earned ease. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "gentle arc around microphone",
+      "start_seconds": 169.24,
+      "end_seconds": 180.15,
+      "duration_seconds": 10.91,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 23,
+      "section": "Final Chorus",
+      "lyric_anchor": "And someone sang the last line / That was enough tonight",
+      "narrative_purpose": "Climax: one shared line is enough",
+      "emotion": "quiet belonging",
+      "characters": [
+        "Nora",
+        "doorway_listener"
+      ],
+      "environment": "bar",
+      "framing": "wide from behind Nora toward doorway",
+      "lighting_palette": "single yellow pendant joins soft rear light",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Over Nora's shoulder and guitar, the coat-wearing woman near the doorway sings the final line with her; three occupied and three empty chairs remain visible. Their eyes meet briefly across the room, without romantic cue or crowd reaction. Location continuity: A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. The doorway listener, a woman around forty with light olive skin, a square soft-featured face, short salt-and-pepper hair, a moss-green wool coat still buttoned, and a canvas tote. She listens without performing enthusiasm. Camera: wide from behind Nora toward doorway; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: single yellow pendant joins soft rear light; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone quiet belonging. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow pull back to include chairs",
+      "start_seconds": 180.15,
+      "end_seconds": 190.0,
+      "duration_seconds": 9.85,
+      "timing_note": "LRC vocal boundary"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "acoustic harmonics",
+      "narrative_purpose": "Resolve with a modest walk home",
+      "emotion": "contentment",
+      "characters": [
+        "Nora"
+      ],
+      "environment": "street",
+      "framing": "wide street-level rear three-quarter view",
+      "lighting_palette": "wet pavement, bar window glow, cool night",
+      "image_prompt": "Use case: photorealistic-natural. A single still for an intimate indie-folk music video. Scene: Nora walks home on the ordinary damp block with her guitar in its worn case, small bar window glowing behind her and the laundromat farther along. Her posture is lighter, the street still quiet; no crowd, sign, sunrise or grand destination. Location continuity: The same ordinary block outside the neighborhood bar at night: damp pavement, low brick frontage, warm light through one small window, the laundromat farther down the block; quiet city life, no dramatic skyline or readable signs. Character continuity: Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable. Camera: wide street-level rear three-quarter view; horizontal cinematic 16:9 framing for 1920x1080 delivery. Lighting and grade: wet pavement, bar window glow, cool night; restrained 35mm film texture, natural skin and materials, credible hands and guitar geometry. Keep the emotional tone contentment. No text, captions, subtitles, signage, logos, watermark, split screen, extra fingers, crowd, raised stage, theatrical spotlight, recording phones or exaggerated tears.",
+      "camera_movement": "slow static hold as she walks away",
+      "start_seconds": 190.0,
+      "end_seconds": 209.96,
+      "duration_seconds": 19.96,
+      "timing_note": "director estimate aligned to LRC section and measured WAV duration"
+    }
+  ]
+}

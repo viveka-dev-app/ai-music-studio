@@ -1,0 +1,158 @@
+{
+  "request_id": "bf74d081-1e80-4a84-aba6-d6e9674f6d8f",
+  "state": "completed",
+  "started_at": "2026-11-14T10:27:08.195707+00:00",
+  "title": "నీ నవ్వే నా లోకం",
+  "completed_at": "2026-11-14T10:27:33.202671+00:00",
+  "outputs": [
+    "song_01.wav",
+    "song_02.wav"
+  ],
+  "generations": [
+    {
+      "schema_version": 1,
+      "request_id": "bf74d081-1e80-4a84-aba6-d6e9674f6d8f",
+      "variation": 1,
+      "generated_at": "2026-11-14T10:27:33.157197+00:00",
+      "generation_seconds": 24.962,
+      "requested": {
+        "title": "నీ నవ్వే నా లోకం",
+        "language": "te",
+        "lyrics": "[Verse 1]\nతొలి వాన చినుకుల్లో\nనీ జ్ఞాపకం తడిసిందే\n\n[Chorus]\nఓ ప్రియా నా ప్రియా\nనువ్వే నా ఊపిరియా\n\n",
+        "style": "Telugu cinematic romantic melody, warm expressive male vocals, gentle acoustic guitar, soft piano, lush strings, Indian flute, rainy evening mood, 76 BPM",
+        "duration": 240,
+        "bpm": 76.0,
+        "musical_key": "",
+        "time_signature": "4",
+        "instrumental": false,
+        "seed": null,
+        "variations": 2,
+        "audio_format": "wav",
+        "mp3_bitrate": "192k",
+        "sample_rate": 48000,
+        "inference_steps": 8,
+        "guidance_scale": 7.0,
+        "normalize": false
+      },
+      "server": {
+        "seed": "2685214172,3791151067",
+        "details": "**🎯 Average Time per Track: 3.97s** (2 track(s))\n\n**🤖 LM-Generated Metadata:**\n- **BPM:** 79\n- **Refined Caption:** Emotional Telugu romance with a cinematic feel,soft male vocals,gentle guitar,poetic drums,gentle orchestral strings & Indian flute,10s instrumental interplay,gentleful and heartfelt delivery.\n- **Duration:** 240 seconds\n- **Key Scale:** E minor\n- **Language:** te\n- **Time Signature:** 4\n\n**🧠 LM Time:**\n  - Phase 1 (CoT): 3.48s\n  - Total: 3.48s\n\n**🎵 DiT Time:**\n  - Encoder: 0.06s\n  - VAE Decode: 1.77s\n  - Total: 4.45s\n\n**🎵 Generation Complete**\n  - **Seeds:** 2685214172,3791151067\n  - **Steps:** 8\n  - **Audio Count:** 2 audio(s)\n\n**⏱️ Total Time: 7.94s**"
+      },
+      "model": {
+        "ace_step_version": "unknown",
+        "audio_checkpoint": "unknown",
+        "language_model_checkpoint": "unknown",
+        "revision": "unknown"
+      },
+      "endpoint": "https://n5gzcktfbsxsnv-8000.proxy.runpod.net/",
+      "audio": {
+        "path": "song_01.wav",
+        "valid": true,
+        "warnings": [
+          "ffprobe unavailable"
+        ],
+        "validation": "basic_only"
+      }
+    },
+    {
+      "schema_version": 1,
+      "request_id": "bf74d081-1e80-4a84-aba6-d6e9674f6d8f",
+      "variation": 2,
+      "generated_at": "2026-11-14T10:27:33.202629+00:00",
+      "generation_seconds": 25.007,
+      "requested": {
+        "title": "నీ నవ్వే నా లోకం",
+        "language": "te",
+        "lyrics": "[Verse 1]\nతొలి వాన చినుకుల్లో\nనీ జ్ఞాపకం తడిసిందే\n\n[Chorus]\nఓ ప్రియా నా ప్రియా\nనువ్వే నా ఊపిరియా\n\n",
+        "style": "Telugu cinematic romantic melody, warm expressive male vocals, gentle acoustic guitar, soft piano, lush strings, Indian flute, rainy evening mood, 76 BPM",
+        "duration": 240,
+        "bpm": 76.0,
+        "musical_key": "",
+        "time_signature": "4",
+        "instrumental": false,
+        "seed": null,
+        "variations": 2,
+        "audio_format": "wav",
+        "mp3_bitrate": "192k",
+        "sample_rate": 48000,
+        "inference_steps": 8,
+        "guidance_scale": 7.0,
+        "normalize": false
+      },
+      "server": {
+        "seed": "2685214172,3791151067",
+        "details": "**🎯 Average Time per Track: 3.97s** (2 track(s))\n\n**🤖 LM-Generated Metadata:**\n- **BPM:** 79\n- **Refined Caption:** Emotional Telugu romance with a cinematic feel,soft male vocals,gentle guitar,poetic drums,gentle orchestral strings & Indian flute,10s instrumental interplay,gentleful and heartfelt delivery.\n- **Duration:** 240 seconds\n- **Key Scale:** E minor\n- **Language:** te\n- **Time Signature:** 4\n\n**🧠 LM Time:**\n  - Phase 1 (CoT): 3.48s\n  - Total: 3.48s\n\n**🎵 DiT Time:**\n  - Encoder: 0.06s\n  - VAE Decode: 1.77s\n  - Total: 4.45s\n\n**🎵 Generation Complete**\n  - **Seeds:** 2685214172,3791151067\n  - **Steps:** 8\n  - **Audio Count:** 2 audio(s)\n\n**⏱️ Total Time: 7.94s**"
+      },
+      "model": {
+        "ace_step_version": "unknown",
+        "audio_checkpoint": "unknown",
+        "language_model_checkpoint": "unknown",
+        "revision": "unknown"
+      },
+      "endpoint": "https://n5gzcktfbsxsnv-8000.proxy.runpod.net/",
+      "audio": {
+        "path": "song_02.wav",
+        "valid": true,
+        "warnings": [
+          "ffprobe unavailable"
+        ],
+        "validation": "basic_only"
+      }
+    }
+  ],
+  "raw_response": {
+    "task_id": "c02d429f-bba0-4be9-ba92-cecef416205c",
+    "status": 1,
+    "outputs": [
+      {
+        "file": "/v1/audio?path=%2Fapp%2Foutputs%2Fapi_audio%2Fae8f81e5-028b-5ef8-bf65-198d0ea36d90.wav",
+        "wave": "",
+        "status": 1,
+        "create_time": 1794652029,
+        "env": "development",
+        "prompt": "Telugu cinematic romantic melody, warm expressive male vocals, gentle acoustic guitar, soft piano, lush strings, Indian flute, rainy evening mood, 76 BPM",
+        "lyrics": "[Verse 1]\nతొలి వాన చినుకుల్లో\nనీ జ్ఞాపకం తడిసిందే\n\n[Chorus]\nఓ ప్రియా నా ప్రియా\nనువ్వే నా ఊపిరియా\n\n",
+        "metas": {
+          "bpm": 79,
+          "duration": 240.0,
+          "genres": "N/A",
+          "keyscale": "E minor",
+          "timesignature": "4",
+          "prompt": "Telugu cinematic romantic melody, warm expressive male vocals, gentle acoustic guitar, soft piano, lush strings, Indian flute, rainy evening mood, 76 BPM",
+          "lyrics": "[Verse 1]\nతొలి వాన చినుకుల్లో\nనీ జ్ఞాపకం తడిసిందే\n\n[Chorus]\nఓ ప్రియా నా ప్రియా\nనువ్వే నా ఊపిరియా\n\n"
+        },
+        "generation_info": "**🎯 Average Time per Track: 3.97s** (2 track(s))\n\n**🤖 LM-Generated Metadata:**\n- **BPM:** 79\n- **Refined Caption:** Emotional Telugu romance with a cinematic feel,soft male vocals,gentle guitar,poetic drums,gentle orchestral strings & Indian flute,10s instrumental interplay,gentleful and heartfelt delivery.\n- **Duration:** 240 seconds\n- **Key Scale:** E minor\n- **Language:** te\n- **Time Signature:** 4\n\n**🧠 LM Time:**\n  - Phase 1 (CoT): 3.48s\n  - Total: 3.48s\n\n**🎵 DiT Time:**\n  - Encoder: 0.06s\n  - VAE Decode: 1.77s\n  - Total: 4.45s\n\n**🎵 Generation Complete**\n  - **Seeds:** 2685214172,3791151067\n  - **Steps:** 8\n  - **Audio Count:** 2 audio(s)\n\n**⏱️ Total Time: 7.94s**",
+        "seed_value": "2685214172,3791151067",
+        "lm_model": "/app/checkpoints/acestep-5Hz-lm-1.7B",
+        "dit_model": "acestep-v15-base"
+      },
+      {
+        "file": "/v1/audio?path=%2Fapp%2Foutputs%2Fapi_audio%2F633a2c86-6c83-6059-d3ab-d87b770d60cf.wav",
+        "wave": "",
+        "status": 1,
+        "create_time": 1794652029,
+        "env": "development",
+        "prompt": "Telugu cinematic romantic melody, warm expressive male vocals, gentle acoustic guitar, soft piano, lush strings, Indian flute, rainy evening mood, 76 BPM",
+        "lyrics": "[Verse 1]\nతొలి వాన చినుకుల్లో\nనీ జ్ఞాపకం తడిసిందే\n\n[Chorus]\nఓ ప్రియా నా ప్రియా\nనువ్వే నా ఊపిరియా\n\n",
+        "metas": {
+          "bpm": 79,
+          "duration": 240.0,
+          "genres": "N/A",
+          "keyscale": "E minor",
+          "timesignature": "4",
+          "prompt": "Telugu cinematic romantic melody, warm expressive male vocals, gentle acoustic guitar, soft piano, lush strings, Indian flute, rainy evening mood, 76 BPM",
+          "lyrics": "[Verse 1]\nతొలి వాన చినుకుల్లో\nనీ జ్ఞాపకం తడిసిందే\n\n[Chorus]\nఓ ప్రియా నా ప్రియా\nనువ్వే నా ఊపిరియా\n\n"
+        },
+        "generation_info": "**🎯 Average Time per Track: 3.97s** (2 track(s))\n\n**🤖 LM-Generated Metadata:**\n- **BPM:** 79\n- **Refined Caption:** Emotional Telugu romance with a cinematic feel,soft male vocals,gentle guitar,poetic drums,gentle orchestral strings & Indian flute,10s instrumental interplay,gentleful and heartfelt delivery.\n- **Duration:** 240 seconds\n- **Key Scale:** E minor\n- **Language:** te\n- **Time Signature:** 4\n\n**🧠 LM Time:**\n  - Phase 1 (CoT): 3.48s\n  - Total: 3.48s\n\n**🎵 DiT Time:**\n  - Encoder: 0.06s\n  - VAE Decode: 1.77s\n  - Total: 4.45s\n\n**🎵 Generation Complete**\n  - **Seeds:** 2685214172,3791151067\n  - **Steps:** 8\n  - **Audio Count:** 2 audio(s)\n\n**⏱️ Total Time: 7.94s**",
+        "seed_value": "2685214172,3791151067",
+        "lm_model": "/app/checkpoints/acestep-5Hz-lm-1.7B",
+        "dit_model": "acestep-v15-base"
+      }
+    ],
+    "local_files": [
+      "variation-1.wav",
+      "variation-2.wav"
+    ],
+    "temporary_dir": "ai-music-studio-1nnbht5m"
+  }
+}

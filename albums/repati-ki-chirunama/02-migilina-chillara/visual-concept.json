@@ -1,0 +1,44 @@
+{
+  "title": "మిగిలిన చిల్లర",
+  "language": "Telugu",
+  "theme": "An ordinary cup of tea makes room for a friendship that drifted apart without a quarrel.",
+  "central_narrative": "A man returns to the tea stall beside his old college, notices the replaced bench, remembers how his friend used to order two teas, and finally sends a message he has often erased. A quick reply promises Sunday; the closing images make their reunion gentle and believable.",
+  "narrator": "First-person male singer, shown as the returning friend. He is thoughtful and dryly amused rather than grief-stricken.",
+  "central_emotion": "Fondness and hesitation opening into modest relief.",
+  "relationships": "The narrator and the absent person are old college friends. Their distance grew through ordinary life, without a fight. Casting the friend as a man is a visual interpretation, not a fact stated by the lyric. The tea vendor recognizes a familiar order.",
+  "emotion_arc": ["playful recognition", "a small pang at changed routine", "quiet hesitation", "decision to reach out", "surprised relief", "easy companionship"],
+  "cultural_context": "Contemporary Telugu town or city, a modest college gate, roadside tea stall with steel vessels, small glasses or ceramic cups, plastic chair replacing a shared bench. Keep ordinary details specific and unexoticized.",
+  "visual_style": "Photorealistic poetic realism with candid street photography, restrained visual memory, and a gently rhythmic indie groove. Natural bodies and faces, no melodrama.",
+  "palette": "Dusty teal and faded cream around the college, amber late-afternoon tea light, muted blue in reflective moments, brighter honey morning light for the imagined Sunday reunion.",
+  "lighting": "Present-day visit begins in late afternoon and continues through soft dusk. Memories are subtly warmer and grainier; Sunday is clearly a later morning.",
+  "motifs": ["loose coins that remain in the pocket", "one cup becoming two", "an empty place where a bench stood", "phone set face down beside cooling tea", "the same tea stall counter across three time layers"],
+  "beginning": "Establish college gate and familiar stall, then reveal the bench has been replaced.",
+  "development": "Tea and loose change stir a memory of two friends. The narrator considers, composes, and keeps a message.",
+  "climax": "He presses send; the reply arrives before the tea cools.",
+  "resolution": "Sunday becomes possible, and the final moments suggest the friends sharing tea again.",
+  "characters": {
+    "narrator": {
+      "identity": "Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache",
+      "wardrobe": "faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit",
+      "performance": "Underplayed: alert eyes, restrained half-smile, small pauses; never crying or posing theatrically"
+    },
+    "friend": {
+      "identity": "Telugu man about 29, medium-brown skin, slightly broader build, round face, close-cropped curly black hair, clean-shaven, warm expressive eyes",
+      "wardrobe": "in college memory a muted rust checked shirt; at Sunday reunion a plain muted rust cotton shirt and dark jeans",
+      "relationship": "Narrator's old college friend; relaxed platonic familiarity, no romantic staging"
+    },
+    "tea_vendor": {
+      "identity": "Telugu man in his early 50s, deep-brown skin, salt-and-pepper hair, thick moustache, sturdy build",
+      "wardrobe": "washed pale green shirt, dark apron",
+      "relationship": "Longtime vendor who remembers the narrator's order"
+    }
+  },
+  "environments": {
+    "college_gate": "Modest contemporary Telugu college entrance, pale cement gate pillars, dusty roadside shade and a compact tea stall immediately to the left; omit legible signage.",
+    "tea_stall": "Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand.",
+    "memory_stall": "The same counter and cream wall three years earlier, with a worn wooden bench in the plastic chair's position; warmer grain distinguishes memory without fantasy effects.",
+    "sunday_stall": "The same stall on a later Sunday morning, blue plastic chair and teal counter intact; brighter morning sun and quieter street establish the time jump."
+  },
+  "continuity_rule": "Repeat the identity and location descriptions in every relevant image prompt. Use an approved generated frame as a visual reference where supported; otherwise consistency remains a manual review item.",
+  "image_constraints": "Landscape 16:9; intended 1920x1080 video; no visible text, subtitles, readable phone interface, logos, or watermarks. Treat phone messages as light and gesture rather than generated typography."
+}

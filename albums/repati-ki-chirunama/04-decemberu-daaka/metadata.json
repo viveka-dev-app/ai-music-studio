@@ -1,0 +1,13 @@
+{
+  "title": "డిసెంబరు దాకా",
+  "language": "te",
+  "duration": 240,
+  "bpm": 128,
+  "musical_key": "G Major",
+  "time_signature": "4",
+  "instrumental": false,
+  "variations": 2,
+  "audio_format": "wav",
+  "sample_rate": 48000,
+  "seed": null
+}

@@ -1,0 +1,38 @@
+{
+  "title": "డ్రాఫ్ట్‌లో మిగిలింది",
+  "language": "Telugu",
+  "theme": "An apology left in a phone draft becomes a private admission of fear.",
+  "central_narrative": "A woman finds an old unfinished message at night. A restrained memory of a parting reveals her defensive words. She writes the truth, chooses not to send it, and reads it herself.",
+  "narrator": "First-person female voice; the woman alone in the present.",
+  "relationship": "The addressee is someone close who said they would leave. The lyrics do not define the relationship or say where they went.",
+  "emotional_subtext": "She had blamed the other person instead of saying she was hurt; self-honesty matters more than a reply.",
+  "emotion_arc": [
+    "stillness and discovery",
+    "defensiveness recalled",
+    "fear named",
+    "quiet self-acceptance"
+  ],
+  "characters": {
+    "narrator": "Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes",
+    "addressee": "Telugu person about 30, medium-brown skin, short wavy black hair, narrow face, olive cotton shirt; seen only in a brief memory, never appearing in the present-night room"
+  },
+  "environments": {
+    "present_room": "modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props",
+    "memory_room": "the same apartment on the earlier afternoon: teak desk and barred window in the same positions, soft cloudy daylight, curtain open"
+  },
+  "visual_style": "restrained contemporary Telugu chamber drama, naturalistic photography with a few intimate symbolic inserts",
+  "palette": "night: muted blue-green shadow and warm brass lamp; memory: low-contrast grey daylight; ending: gentle pre-dawn blue, without a triumphant sunrise",
+  "motifs": [
+    "unsent phone draft with illegible screen",
+    "blank space below a name",
+    "barred window",
+    "curtain movement",
+    "hand poised then withdrawing"
+  ],
+  "beginning": "An ordinary room at night; a buried draft resurfaces.",
+  "development": "The old defensive exchange and the hurt she never expressed come into focus.",
+  "climax": "She types a single truthful sentence beside the send button.",
+  "resolution": "The message stays unsent; she reads the admission herself.",
+  "continuity_policy": "No implied reconciliation, reply, sending, or new encounter. Keep phone writing unreadable in generated stills; subtitles may carry the lyric later.",
+  "reference_images": "None established. Prompt identity descriptions aid continuity but cannot guarantee the same face."
+}

@@ -1,0 +1,172 @@
+{
+  "song": "Small Revolutions",
+  "provider": "OpenAI built-in image generation tool",
+  "model": "not exposed by built-in tool",
+  "source_audio": "output/Small Revolutions.wav",
+  "audio_duration_seconds": 237.76,
+  "parameters": {
+    "prompt_source": "storyboard.json image_prompt; scene 03 targeted revision; scene 24 lighting edit",
+    "aspect_ratio_intent": "16:9",
+    "delivery_size": [
+      1920,
+      1080
+    ],
+    "delivery_transform": "aspect-preserving center crop and resize by Pillow; no stretching",
+    "reference_conditioning": "scene 02 woman and scene 06 man used for relevant later frames where supported",
+    "transparent_background": false
+  },
+  "generation_requests": 26,
+  "image_count": 24,
+  "status": "complete; 24 final images technically validated and visually reviewed",
+  "costs": {
+    "actual_usd": null,
+    "estimated_usd": null,
+    "reason": "built-in tool does not expose billing or per-image prices"
+  },
+  "scenes": {
+    "01": {
+      "file": "images/scene-01.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "02": {
+      "file": "images/scene-02.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "03": {
+      "file": "images/scene-03.png",
+      "status": "approved",
+      "attempts": 2,
+      "revision": "new counter-level composition"
+    },
+    "04": {
+      "file": "images/scene-04.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "05": {
+      "file": "images/scene-05.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "06": {
+      "file": "images/scene-06.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "07": {
+      "file": "images/scene-07.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "08": {
+      "file": "images/scene-08.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "09": {
+      "file": "images/scene-09.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "10": {
+      "file": "images/scene-10.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "11": {
+      "file": "images/scene-11.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "12": {
+      "file": "images/scene-12.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "13": {
+      "file": "images/scene-13.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "14": {
+      "file": "images/scene-14.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "15": {
+      "file": "images/scene-15.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "16": {
+      "file": "images/scene-16.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "17": {
+      "file": "images/scene-17.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "18": {
+      "file": "images/scene-18.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "19": {
+      "file": "images/scene-19.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "20": {
+      "file": "images/scene-20.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "21": {
+      "file": "images/scene-21.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "22": {
+      "file": "images/scene-22.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "23": {
+      "file": "images/scene-23.png",
+      "status": "approved",
+      "attempts": 1,
+      "revision": null
+    },
+    "24": {
+      "file": "images/scene-24.png",
+      "status": "approved",
+      "attempts": 2,
+      "revision": "night lighting edit"
+    }
+  }
+}

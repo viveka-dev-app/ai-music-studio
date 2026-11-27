@@ -1,0 +1,216 @@
+{
+  "provider": "codex_builtin_image_gen",
+  "status": "24 final images generated and reviewed",
+  "scenes": {
+    "1": {
+      "status": "approved_for_video",
+      "file": "images/scene-01.png",
+      "sha256": "26dc10dc87ac4932d3349fb60a269c72fd479205a3593a3ec960a92a0bd8e198",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator enters from frame right beneath unlit streetlamp; familiar route continues straight, narrow left lane only faintly visible. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: honey late afternoon. Framing: wide high three-quarter view. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "2": {
+      "status": "approved_for_video",
+      "file": "images/scene-02.png",
+      "sha256": "20a9605c49aa535bad0807c137837228023ad4420eaed571052f3ce990cd8587",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Fresh white paint flakes on old plaster wall; three faint ridges remain under paint, soft shape of passing narrator in background. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: warm side light. Framing: extreme close detail, shallow depth.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "3": {
+      "status": "approved_for_video",
+      "file": "images/scene-03.png",
+      "sha256": "5c131fae052e95d2bf478c66a53c4436e32b915a12ad8118e766a45299a2338d",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator brushes fingertips near newly whitewashed wall; faint old cricket stripes just perceptible beneath paint; her expression attentive, no tears. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: soft reflective white bounce. Framing: medium side profile. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "4": {
+      "status": "approved_for_video",
+      "file": "images/scene-04.png",
+      "sha256": "fc7a5e0357caf7d051eb32f5d8e027077d78b3b8bc2099ed793ed0cc1a2a4f8f",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. At the same corner, former bakery doorway now displays phone cases and chargers; narrator pauses, remembered bakery suggested by an old flour-stained tile at threshold. Environment: At the bend, a small shop now fitted with phone accessories; no legible branding.. Lighting: warm sun against cool shop interior. Framing: wide corner composition. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "5": {
+      "status": "approved_for_video",
+      "file": "images/scene-05.png",
+      "sha256": "cf542afbc194163f8d82d287251a09a5f82eaede9892fa87d9cc4239629b9a04",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Empty concrete ledge beneath old neem tree; crushed dry leaves and an abandoned chalk circle evoke past gatherings, no people posed. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: dappled neem shade. Framing: low wide under tree.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "6": {
+      "status": "approved_for_video",
+      "file": "images/scene-06.png",
+      "sha256": "5d99012744008ffe291d56b5ce60c324546cc95d8ae517a3ea3a17f131031554",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator sees a small blank pale notice board at tree, gives a private crooked smile; keep board turned away or unreadable. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: warm green shade. Framing: intimate medium close-up from tree side. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "7": {
+      "status": "approved_for_video",
+      "file": "images/scene-07.png",
+      "sha256": "e73034cac291d91a4dd5e627d02f3e85399eb1bf15ec01fc660a603656b93d51",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Same bend framed with tree and repainted wall; narrator?s shadow crosses the old childhood play space while she remains present and calm. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: sun lowering behind roofs. Framing: rear three-quarter medium. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "8": {
+      "status": "approved_for_video",
+      "file": "images/scene-08.png",
+      "sha256": "8b942873fe12a0972a7eb4a6b5ab1d47da85ab06b842685d9eb0cee88319224f",
+      "prompt": "Low street-level cinematic view from inside the narrow left lane looking diagonally back at the fork; the narrator is a small figure choosing the lane. Broad neem tree and unlit streetlamp stand across the original road. Warm late afternoon, strong diagonal geometry, natural Telugu neighborhood, photorealistic 16:9, no text or watermark.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported",
+      "selection_note": "Replaced initial frame after contact-sheet review found repetitive composition; original preserved in images/rejected."
+    },
+    "9": {
+      "status": "approved_for_video",
+      "file": "images/scene-09.png",
+      "sha256": "51e07dc275c1db1a85770659173f0750569c0ee55bcddcc30db9e78c1325152e",
+      "prompt": "Intimate over-the-shoulder view from directly behind the narrator right shoulder, loose shoulder-length dark wavy hair and plain dark indigo kurta in soft foreground. Focus down the stone-paved narrow left lane with old walls and potted plants; familiar straight street only a sliver. Warm sun and cool shade, poetic realism, 16:9, no text or watermark.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported",
+      "selection_note": "Replaced initial frame after contact-sheet review found repetitive composition; original preserved in images/rejected. First alternate rejected for hairstyle and clothing mismatch."
+    },
+    "10": {
+      "status": "approved_for_video",
+      "file": "images/scene-10.png",
+      "sha256": "efefe0f6e7694ed50203c8633c30e23e816b30158558f19ef8f0f50f1b24a0cc",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Brown sandals take deliberate step left over uneven stone threshold; familiar road soft behind. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: late sun at pavement edge. Framing: low close-up on feet. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "11": {
+      "status": "approved_for_video",
+      "file": "images/scene-11.png",
+      "sha256": "2c171270e88b02a880ccfdcc19c1d4c500f737aff6e2b218050c9c77f2854630",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Soft moving tree shadows and a warm patch of sunlight on irregular lane stones, no characters, rhythmic geometry. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: sun patches through leaves. Framing: graphic overhead detail.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "12": {
+      "status": "approved_for_video",
+      "file": "images/scene-12.png",
+      "sha256": "bd65ac15a1fa9482bb919ef821bf89c5f9041a1b474be593d7c3fc14b36084cf",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Brief natural memory: mother in muted maroon cotton sari near simple home doorway, practical affectionate gesture toward the evening sky, no scolding. Environment: Simple lived-in family home along the original straight route; warm interior glow, visible only modestly.. Lighting: soft warm window light. Framing: medium interior memory vignette. Telugu mother in her late 50s, medium-brown skin, dark hair with silver strands tied back, muted maroon cotton sari.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "13": {
+      "status": "approved_for_video",
+      "file": "images/scene-13.png",
+      "sha256": "d7cf4345b0b7bf63955a24791fd1374efa70f1b4bb619f810fe3d70c6e504967",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator checks phone held with screen angled away, smiles at herself; believable glance and hand anatomy, tan bag visible. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: sun near roofline. Framing: close-up face and hand. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "14": {
+      "status": "approved_for_video",
+      "file": "images/scene-14.png",
+      "sha256": "0af41feb9fc934d3e45d74b1b84ae1d415f4ecc6106081e62c876ac52eeb0682",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. The straight road leads toward a modest warmly lit home in distance, left narrow lane opens beside white wall; narrator stands at exact junction. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: light cooling in shade. Framing: wide symmetrical fork. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "15": {
+      "status": "approved_for_video",
+      "file": "images/scene-15.png",
+      "sha256": "9219c8d3024332e31761637bd1d6cf687228206cb863c76c8a0f702bed896c11",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator rounds left corner, half smile as familiar wall falls behind; keep bag, kurta and hair identical. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: cooler open shade. Framing: medium front three-quarter. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "16": {
+      "status": "approved_for_video",
+      "file": "images/scene-16.png",
+      "sha256": "d0908a9c75ebe81c5b636434e94e22d9ee71f1e0dd1f6ed09a878d322c639c60",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator walks past ordinary potted plants and low compound wall, shoulders visibly relax, no grand revelation. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: soft blue shade with warm edge light. Framing: medium profile through gate. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "17": {
+      "status": "approved_for_video",
+      "file": "images/scene-17.png",
+      "sha256": "786a86bb5366cd38bc4f0624ca89174c430e86f528ee41a3b24b8f5863b28470",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator small in frame moving through connected residential lane; rooftops and wires make a coherent local geography. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: balanced blue and amber dusk. Framing: high wide from balcony. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "18": {
+      "status": "approved_for_video",
+      "file": "images/scene-18.png",
+      "sha256": "7ff1922ac4e7c798736af3001947fb0bd9ce86bb0b65e26ba2114db4e70e9653",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator adjusts tan shoulder bag while passing familiar house plants; she glances toward visible cross street ahead. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: warm reflected window light. Framing: close-up of hand and bag strap. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "19": {
+      "status": "approved_for_video",
+      "file": "images/scene-19.png",
+      "sha256": "a39f2b7b8b78c01ecfe76e206329b1046b4829e5dc02edf97550d5c3107541ac",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Whitewashed wall with three nearly invisible ridges; round shadow briefly resembles a bouncing cricket ball but no actual ball or child appears. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: muted quiet blue hour. Framing: static close detail at child eye height.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "20": {
+      "status": "approved_for_video",
+      "file": "images/scene-20.png",
+      "sha256": "cf8ae5662a31332ac5ed8b7a6f870e2386e920fd55cd032b83e82e092f647e29",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator reaches end of lane; another lived-in street opens beyond, with modest homes and movement in soft distance. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: cool blue foreground, luminous warm far street. Framing: long lens through lane. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "21": {
+      "status": "approved_for_video",
+      "file": "images/scene-21.png",
+      "sha256": "4d1d663618657a4ee7f3f0124ca4883d8ff371f8778f225f0ba0322665fd901d",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator emerges onto second street, posture open, genuine small smile, still dressed identically. Environment: Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.. Lighting: late blue hour with gold horizon. Framing: wide frontal at opening. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "22": {
+      "status": "approved_for_video",
+      "file": "images/scene-22.png",
+      "sha256": "6f05e59c073782c0b480dc82b78be346fbd8983e31531a2997e06b83a983a776",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Connected streets visible in one believable neighborhood view; narrator turns toward home through familiar corner. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: first streetlight amber mixing with blue. Framing: overhead maplike real street angle. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "23": {
+      "status": "approved_for_video",
+      "file": "images/scene-23.png",
+      "sha256": "65987ee20ace7f6217cf8979f7e42648bdd9325770b8253c87b0ffbfc0e8840c",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. Narrator passes beneath now-lit streetlamp on her known homeward road, tan bag and indigo kurta identifiable, no dramatic pose. Environment: Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.. Lighting: streetlamp now softly lit, blue hour. Framing: medium rear silhouette. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    },
+    "24": {
+      "status": "approved_for_video",
+      "file": "images/scene-24.png",
+      "sha256": "1497af07eac90d80eee44b3802c1b544a48698cd064dfb4f21075ecb4d11bc32",
+      "prompt": "Poetic-realist cinematic still in a contemporary Telugu neighborhood, natural anatomy, tangible textures, subtle indie-pop warmth, widescreen 16:9, no visible writing, logo, subtitle or watermark. From modest home doorway, narrator approaches along familiar road; mother only a subtle warm presence inside, the new lane remains visible farther back. Environment: Simple lived-in family home along the original straight route; warm interior glow, visible only modestly.. Lighting: warm interior against gentle blue exterior. Framing: wide doorway frame. Same narrator in every appearance: Telugu woman about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals.",
+      "provider": "codex_builtin_image_gen",
+      "provider_cost": "not reported"
+    }
+  },
+  "estimated_spend_usd": 0.0,
+  "image_count": 24,
+  "model": "built-in model (not exposed by tool)",
+  "api_key_required": false,
+  "api_usage": "not exposed by built-in tool",
+  "generation_calls": 27,
+  "selected_outputs": 24,
+  "aspect_ratio": "16:9",
+  "intended_video_size": [
+    1920,
+    1080
+  ],
+  "source": "Built-in image generation; final images copied into song images directory",
+  "reviewed_at_utc": "2026-11-20T04:43:18.238011+00:00",
+  "estimated_spend_scope": "Python Images API calls only; built-in tool usage and cost not exposed",
+  "built_in_cost_usd": "unknown"
+}

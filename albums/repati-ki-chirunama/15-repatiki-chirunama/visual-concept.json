@@ -1,0 +1,41 @@
+{
+  "title": "రేపటికి చిరునామా",
+  "language": "Telugu",
+  "theme": "Finding a path before knowing tomorrow's address",
+  "central_narrative": "Two familiar correspondents face change: she begins work before finding a new address; he revisits old addresses and makes room for a visitor. Their separate routes converge briefly at his veranda and again as a quiet visit, then remain open as she continues on her own path. The lyrics leave their relationship unnamed, so the film keeps it warm and understated.",
+  "narrators": [
+    "female",
+    "male"
+  ],
+  "emotion_arc": [
+    "uncertainty",
+    "nostalgic reflection",
+    "first step",
+    "welcome",
+    "quiet hope"
+  ],
+  "characters": {
+    "woman": "27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta",
+    "man": "32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt"
+  },
+  "environments": {
+    "rental_room": "pale mint plaster, barred window, moving box, wooden table",
+    "old_home": "pale ochre room, diary, wooden window",
+    "street": "ordinary contemporary Telugu town lanes and bus stop",
+    "veranda": "open gate, two chairs, low table, two cups"
+  },
+  "visual_style": "photorealistic poetic realism with restrained indie film performance",
+  "palette": "teal morning and blue dusk resolving into amber practical light and gold dawn",
+  "motifs": [
+    "incomplete address form",
+    "old diary and slipped photograph",
+    "changing paths",
+    "streetlamp",
+    "second tea cup"
+  ],
+  "beginning": "Unfinished form in an unsettled room",
+  "development": "Old addresses and first steps lead to a quiet reconnection at dusk",
+  "climax": "The streetlamp and second cup make the new neighborhood feel welcoming",
+  "resolution": "The route can be remembered even before the address is known",
+  "continuity_note": "A shared reference image informed prompts, but generated character identity remains subject to visual variation."
+}

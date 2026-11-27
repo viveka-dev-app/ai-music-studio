@@ -1,0 +1,17 @@
+.env
+client_secret.json
+client_secrets.json
+.youtube-token*.json
+youtube_uploads*.json
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+media/
+logs/*.log
+logs/api_schema_*.json
+output/*
+!output/.gitkeep
+

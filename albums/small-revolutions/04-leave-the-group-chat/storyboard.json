@@ -1,0 +1,507 @@
+{
+  "audio": "output/Leave the Group Chat.wav",
+  "duration_seconds": 206.0,
+  "timing_source": "Measured WAV duration and LRC vocal starts; cuts within lines and instrumental passages are director estimates",
+  "audio_analysis": {
+    "method": "One-second normalized RMS over 16-bit stereo PCM for broad energy only; section boundaries from LRC and lyrical structure, not beat detection",
+    "sections": [
+      {
+        "section": "intro",
+        "start_seconds": 0,
+        "end_seconds": 20.72,
+        "mean_normalized_rms": 0.0709
+      },
+      {
+        "section": "verse_1",
+        "start_seconds": 20.72,
+        "end_seconds": 41.91,
+        "mean_normalized_rms": 0.1027
+      },
+      {
+        "section": "refrain_1_and_instrumental",
+        "start_seconds": 41.91,
+        "end_seconds": 85.82,
+        "mean_normalized_rms": 0.1554
+      },
+      {
+        "section": "verse_2",
+        "start_seconds": 85.82,
+        "end_seconds": 107.28,
+        "mean_normalized_rms": 0.1628
+      },
+      {
+        "section": "refrain_2",
+        "start_seconds": 107.28,
+        "end_seconds": 128.62,
+        "mean_normalized_rms": 0.1883
+      },
+      {
+        "section": "near_silent_bridge",
+        "start_seconds": 128.62,
+        "end_seconds": 151.74,
+        "mean_normalized_rms": 0.1573
+      },
+      {
+        "section": "final_refrain",
+        "start_seconds": 151.74,
+        "end_seconds": 169.18,
+        "mean_normalized_rms": 0.2043
+      },
+      {
+        "section": "outro",
+        "start_seconds": 169.18,
+        "end_seconds": 206.0,
+        "mean_normalized_rms": 0.1676
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "phone vibration / soft synth",
+      "narrative_purpose": "Establish her own room before interruption",
+      "emotion": "unoccupied calm",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "wide from living-room corner",
+      "lighting_palette": "cool evening window, one warm kitchen practical",
+      "image_prompt": "Mara crosses the small apartment toward the kitchen, unaware of the phone resting on the low table. Let her be small within a familiar, comfortable room. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: wide from living-room corner. Lighting and grade: cool evening window, one warm kitchen practical. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow lateral track",
+      "start_seconds": 0,
+      "end_seconds": 10,
+      "duration_seconds": 10,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 2,
+      "section": "Intro",
+      "lyric_anchor": "phone vibration",
+      "narrative_purpose": "Let a small signal disturb the ordinary",
+      "emotion": "subtle apprehension",
+      "characters": [],
+      "environment": "apartment",
+      "framing": "low still life close-up",
+      "lighting_palette": "blue phone spill on oak, dim room beyond",
+      "image_prompt": "A face-down phone vibrates on the low oak table beside the empty cobalt-blue mug; the dark green sofa and balcony door stay soft in the background. No visible screen content. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity:  Camera and composition: low still life close-up. Lighting and grade: blue phone spill on oak, dim room beyond. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "tiny inward push",
+      "start_seconds": 10,
+      "end_seconds": 20.72,
+      "duration_seconds": 10.72,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "a picture came / someone cropped right out",
+      "narrative_purpose": "Reveal the exclusion without inventing its target",
+      "emotion": "quiet shock",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "over-shoulder close-up",
+      "lighting_palette": "cold screen glow across hands",
+      "image_prompt": "Mara holds a phone showing an indistinct group photograph whose abrupt edge cuts away a person's shoulder; the excluded person's identity is impossible to read. Her natural fingers frame the phone, no readable interface or lettering. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: over-shoulder close-up. Lighting and grade: cold screen glow across hands. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "subtle rack focus to cropped edge",
+      "start_seconds": 20.72,
+      "end_seconds": 25.89,
+      "duration_seconds": 5.17,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "twenty laughing faces / nobody asking why",
+      "narrative_purpose": "Show collective indifference",
+      "emotion": "alienation",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "medium profile with phone in foreground",
+      "lighting_palette": "blue-violet foreground, muted tungsten back wall",
+      "image_prompt": "Mara studies the phone while its tiny bright reflection repeats in the dark window behind her; the room is present but she has momentarily disappeared into the screen. No crowd materializes in the apartment. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: medium profile with phone in foreground. Lighting and grade: blue-violet foreground, muted tungsten back wall. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow sidestep",
+      "start_seconds": 25.89,
+      "end_seconds": 31.17,
+      "duration_seconds": 5.28,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "I typed, that's not so funny / watched the little dots",
+      "narrative_purpose": "Give her objection a physical act",
+      "emotion": "cautious courage",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "extreme close-up on hands and edge of face",
+      "lighting_palette": "isolated phone light, deep charcoal shadows",
+      "image_prompt": "Mara's thumb hovers after sending a message; do not depict legible words. Her jaw and one eye appear beyond the phone, focused and still. Three soft, unreadable points of light are reflected on the tabletop. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: extreme close-up on hands and edge of face. Lighting and grade: isolated phone light, deep charcoal shadows. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "micro push toward eye",
+      "start_seconds": 31.17,
+      "end_seconds": 36.38,
+      "duration_seconds": 5.21,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 6,
+      "section": "Verse 1",
+      "lyric_anchor": "somebody sent a sticker / conversation moved along",
+      "narrative_purpose": "Show the objection being buried",
+      "emotion": "dismissal",
+      "characters": [],
+      "environment": "apartment",
+      "framing": "top-down detail",
+      "lighting_palette": "cool rectangular glow on worn oak",
+      "image_prompt": "The phone lies among everyday objects on the table; its screen is an abstract wash of colorful reaction shapes and unreadable lines, visually swallowing one small plain message. The empty mug waits beside it; no legible text or icons. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity:  Camera and composition: top-down detail. Lighting and grade: cool rectangular glow on worn oak. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow pull out",
+      "start_seconds": 36.38,
+      "end_seconds": 41.91,
+      "duration_seconds": 5.53,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 7,
+      "section": "Refrain 1",
+      "lyric_anchor": "three little dots / words that never came",
+      "narrative_purpose": "Stretch the unanswered wait",
+      "emotion": "suspended hope",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "wide with doorway as frame",
+      "lighting_palette": "phone light within a mostly dark room",
+      "image_prompt": "Mara sits at the far end of the green sofa holding the phone loosely; the warm kitchen is visible through the doorway but she has not moved. Leave generous dark negative space on the opposite half of frame. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: wide with doorway as frame. Lighting and grade: phone light within a mostly dark room. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "locked hold with slight push",
+      "start_seconds": 41.91,
+      "end_seconds": 52.39,
+      "duration_seconds": 10.48,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 8,
+      "section": "Refrain 1",
+      "lyric_anchor": "I don't have to wait / make myself some tea",
+      "narrative_purpose": "Introduce a possible boundary",
+      "emotion": "tentative self-kindness",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "medium from kitchen threshold",
+      "lighting_palette": "warm stove practical entering cool blue room",
+      "image_prompt": "Mara looks from the phone toward the brushed-steel kettle, a small choice forming rather than a sudden triumph. The blue mug is still empty on the low table. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: medium from kitchen threshold. Lighting and grade: warm stove practical entering cool blue room. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "gentle pan toward kettle",
+      "start_seconds": 52.39,
+      "end_seconds": 60.5,
+      "duration_seconds": 8.11,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 9,
+      "section": "Instrumental passage",
+      "lyric_anchor": "synth and room sound",
+      "narrative_purpose": "Let the decision remain unfinished",
+      "emotion": "hesitation",
+      "characters": [],
+      "environment": "apartment",
+      "framing": "close-up through glass reflection",
+      "lighting_palette": "soft steel and muted amber",
+      "image_prompt": "The still empty cobalt mug is reflected faintly in the dark balcony glass while the phone glows out of focus behind it. Three tiny bokeh points hang in the reflection, then dissolve into ordinary room light. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity:  Camera and composition: close-up through glass reflection. Lighting and grade: soft steel and muted amber. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow focus drift",
+      "start_seconds": 60.5,
+      "end_seconds": 73,
+      "duration_seconds": 12.5,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 10,
+      "section": "Instrumental passage",
+      "lyric_anchor": "lead-in to verse two",
+      "narrative_purpose": "Make room for memory",
+      "emotion": "nostalgia approaching",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "high angle over table",
+      "lighting_palette": "phone blue mixed with warmer lamp",
+      "image_prompt": "Mara scrolls back through old, blurred photographs on the phone; one candid image briefly brings a genuine half-smile. The room's same table, sofa and balcony door remain legible. No readable dates or message text. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: high angle over table. Lighting and grade: phone blue mixed with warmer lamp. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow downward tilt",
+      "start_seconds": 73,
+      "end_seconds": 85.82,
+      "duration_seconds": 12.82,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "photos from the summer / a joke I used to like",
+      "narrative_purpose": "Prove the past had warmth",
+      "emotion": "real affection",
+      "characters": [
+        "Mara",
+        "Nina"
+      ],
+      "environment": "summer_memory",
+      "framing": "loose wide at picnic-table height",
+      "lighting_palette": "leaf-filtered summer afternoon",
+      "image_prompt": "At the ordinary courtyard picnic table, Mara and Nina laugh together over a small private joke while two other friends sit softly out of focus. The laughter is spontaneous and believable; no exaggerated party staging. Location continuity: A remembered, ordinary summer gathering: a borrowed picnic table under leafy shade in a neighborhood courtyard, mismatched plain cups, late afternoon light, a few friends in casual clothes. No party spectacle or identifiable city. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Nina, a longtime friend only in warm memory and the saved photograph, around 30, warm olive skin, round face, short dark curly hair, small gap between front teeth; rust-colored linen shirt and dark trousers. Their friendship is affectionate and ordinary; no claim that Nina sent the cruel joke. Camera and composition: loose wide at picnic-table height. Lighting and grade: leaf-filtered summer afternoon. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "gentle handheld-feeling drift",
+      "start_seconds": 85.82,
+      "end_seconds": 91.26,
+      "duration_seconds": 5.44,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "birthdays / nights we talked till five",
+      "narrative_purpose": "Show depth and duration of friendship",
+      "emotion": "warmth edged with loss",
+      "characters": [
+        "Mara",
+        "Nina"
+      ],
+      "environment": "birthday_memory",
+      "framing": "intimate two-shot across table",
+      "lighting_palette": "small candle glow and blue pre-dawn window",
+      "image_prompt": "In a remembered late birthday evening, Mara and Nina sit close at the oak table after the others have gone, talking beside a modest cake with extinguished candles. The dark green sofa and balcony door confirm this is the same apartment. Location continuity: A remembered birthday in Mara's same apartment before the current evening: modest homemade cake on the low oak table, small unmarked candles, friends sitting close on the dark green sofa; the same kitchen and balcony door remain in place. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Nina, a longtime friend only in warm memory and the saved photograph, around 30, warm olive skin, round face, short dark curly hair, small gap between front teeth; rust-colored linen shirt and dark trousers. Their friendship is affectionate and ordinary; no claim that Nina sent the cruel joke. Camera and composition: intimate two-shot across table. Lighting and grade: small candle glow and blue pre-dawn window. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "small arc around table",
+      "start_seconds": 91.26,
+      "end_seconds": 96.57,
+      "duration_seconds": 5.31,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "it wasn't all pretending / hard to leave",
+      "narrative_purpose": "Allow contradictory truths to coexist",
+      "emotion": "grief without spectacle",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "close-up three-quarter face",
+      "lighting_palette": "cool present with soft warm photo reflection",
+      "image_prompt": "Back in the present, Mara's face is lit by a faint warm memory on the phone, then by the cooler room; she neither smiles fully nor cries. Give the unsaid conflict time in her eyes. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: close-up three-quarter face. Lighting and grade: cool present with soft warm photo reflection. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow restrained push",
+      "start_seconds": 96.57,
+      "end_seconds": 101.32,
+      "duration_seconds": 4.75,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 14,
+      "section": "Verse 2",
+      "lyric_anchor": "saved the photo of us laughing / shut off the screen",
+      "narrative_purpose": "Keep a good memory while ending the exchange",
+      "emotion": "gentle resolve",
+      "characters": [
+        "Mara",
+        "Nina"
+      ],
+      "environment": "apartment",
+      "framing": "overhead on phone and palm",
+      "lighting_palette": "last blue phone glow against warm table",
+      "image_prompt": "An indistinct candid photograph of Mara and Nina laughing fills the phone briefly; Mara's hand presses the side button and the screen goes dark. The photograph carries no text and their faces remain naturally formed. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Nina, a longtime friend only in warm memory and the saved photograph, around 30, warm olive skin, round face, short dark curly hair, small gap between front teeth; rust-colored linen shirt and dark trousers. Their friendship is affectionate and ordinary; no claim that Nina sent the cruel joke. Camera and composition: overhead on phone and palm. Lighting and grade: last blue phone glow against warm table. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "tilt to darkening screen",
+      "start_seconds": 101.32,
+      "end_seconds": 107.28,
+      "duration_seconds": 5.96,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 15,
+      "section": "Refrain 2",
+      "lyric_anchor": "three little dots / words that never came",
+      "narrative_purpose": "Revisit the refrain with changed awareness",
+      "emotion": "sad acceptance",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "reverse wide from kitchen",
+      "lighting_palette": "phone now dark, warm kettle practical",
+      "image_prompt": "Mara stands at the kitchen counter while the dark phone remains on the distant low table. She has not yet moved it or destroyed it; its visual power is reduced by the wider view of her room. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: reverse wide from kitchen. Lighting and grade: phone now dark, warm kettle practical. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow pull back",
+      "start_seconds": 107.28,
+      "end_seconds": 117.76,
+      "duration_seconds": 10.48,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 16,
+      "section": "Refrain 2",
+      "lyric_anchor": "put this down / make myself some tea",
+      "narrative_purpose": "Turn permission into an action",
+      "emotion": "steadier care",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "low medium at stove",
+      "lighting_palette": "warm under-cabinet light, cool balcony edge",
+      "image_prompt": "Mara pours water into the brushed-steel kettle with one hand, the same cobalt mug waiting on the counter. Natural hand anatomy; the phone is no longer in frame. The action is ordinary and precise. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: low medium at stove. Lighting and grade: warm under-cabinet light, cool balcony edge. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "gentle side track",
+      "start_seconds": 117.76,
+      "end_seconds": 128.62,
+      "duration_seconds": 10.86,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 17,
+      "section": "Bridge",
+      "lyric_anchor": "no goodbye paragraph",
+      "narrative_purpose": "Reject the performance of a final statement",
+      "emotion": "release",
+      "characters": [],
+      "environment": "apartment",
+      "framing": "tight still life of sofa and phone",
+      "lighting_palette": "near-silent dim blue with one warm edge",
+      "image_prompt": "The phone rests face down at the edge of the low table beside an empty sofa cushion; there is no farewell note, typed paragraph or visible app screen. Let the negative space feel peaceful rather than punitive. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity:  Camera and composition: tight still life of sofa and phone. Lighting and grade: near-silent dim blue with one warm edge. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "locked frame",
+      "start_seconds": 128.62,
+      "end_seconds": 139,
+      "duration_seconds": 10.38,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 18,
+      "section": "Bridge",
+      "lyric_anchor": "no final clever line / kettle clicked",
+      "narrative_purpose": "Mark the quiet climax with a domestic sound",
+      "emotion": "relief arriving",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "close-up from counter level",
+      "lighting_palette": "single amber kitchen practical",
+      "image_prompt": "The brushed-steel kettle has just clicked off; Mara's hand reaches toward its handle, with her charcoal shirt and familiar hoop earring softly visible behind. Tiny steam against the dark kitchen, no dramatic flare. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: close-up from counter level. Lighting and grade: single amber kitchen practical. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "rack focus from switch to hand",
+      "start_seconds": 139,
+      "end_seconds": 149.28,
+      "duration_seconds": 10.28,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 19,
+      "section": "Bridge to final refrain",
+      "lyric_anchor": "the room was finally mine / three little dots",
+      "narrative_purpose": "Return ownership of the room",
+      "emotion": "spacious calm",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "very wide from balcony doorway",
+      "lighting_palette": "balanced amber room and cool courtyard",
+      "image_prompt": "Mara stands alone in her familiar apartment holding the filled cobalt mug. The phone is a small dark object on the far table; her space is full of ordinary life, not abandonment. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: very wide from balcony doorway. Lighting and grade: balanced amber room and cool courtyard. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow pull through doorway",
+      "start_seconds": 149.28,
+      "end_seconds": 156.43,
+      "duration_seconds": 7.15,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 20,
+      "section": "Final refrain",
+      "lyric_anchor": "they can carry on without me / that's okay",
+      "narrative_purpose": "Accept that the group continues elsewhere",
+      "emotion": "non-defensive freedom",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "apartment",
+      "framing": "medium rear three-quarter",
+      "lighting_palette": "soft interior warmth, blue doorway",
+      "image_prompt": "Mara turns away from the sofa and walks toward the balcony with the mug, leaving the phone behind. Her posture is loose and unforced; no victorious look back. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: medium rear three-quarter. Lighting and grade: soft interior warmth, blue doorway. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "follow toward door",
+      "start_seconds": 156.43,
+      "end_seconds": 162.21,
+      "duration_seconds": 5.78,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 21,
+      "section": "Final refrain",
+      "lyric_anchor": "three little dots / fading from my day",
+      "narrative_purpose": "Let the digital motif lose force",
+      "emotion": "detachment",
+      "characters": [],
+      "environment": "apartment",
+      "framing": "macro on dark tabletop",
+      "lighting_palette": "natural room light replacing screen glow",
+      "image_prompt": "Three small bokeh points from outside are faintly reflected in the dark phone glass, then become just ordinary lights in the room. The same low oak table and green sofa establish place; no visible interface. Location continuity: Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding. Character continuity:  Camera and composition: macro on dark tabletop. Lighting and grade: natural room light replacing screen glow. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow focus pull to room",
+      "start_seconds": 162.21,
+      "end_seconds": 167.2,
+      "duration_seconds": 4.99,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 22,
+      "section": "Final refrain",
+      "lyric_anchor": "I took my cup outside / let the evening stay",
+      "narrative_purpose": "Cross the threshold physically",
+      "emotion": "quiet agency",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "balcony",
+      "framing": "medium from inside through open door",
+      "lighting_palette": "blue-hour courtyard and warm interior spill",
+      "image_prompt": "Mara steps onto the narrow balcony carrying the cobalt mug, her hand briefly touching the black rail. The two potted herbs and neighboring windows are ordinary and close; no scenic vista. Location continuity: The same apartment's small balcony beyond the frame-right door: weathered concrete floor, waist-high black metal rail, two potted herbs, anonymous neighboring windows and a quiet urban courtyard. Never a scenic overlook. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: medium from inside through open door. Lighting and grade: blue-hour courtyard and warm interior spill. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "slow track through doorway",
+      "start_seconds": 167.2,
+      "end_seconds": 175,
+      "duration_seconds": 7.8,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 23,
+      "section": "Outro",
+      "lyric_anchor": "ambient room tone",
+      "narrative_purpose": "Allow unhurried time to return",
+      "emotion": "settled openness",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "balcony",
+      "framing": "wide profile with negative space",
+      "lighting_palette": "gentle blue hour, warm rectangle behind",
+      "image_prompt": "Mara sits on a simple balcony chair with the mug in both hands; neighboring windows glow softly across the small courtyard. She watches the evening, neither posing nor staring dramatically into distance. Location continuity: The same apartment's small balcony beyond the frame-right door: weathered concrete floor, waist-high black metal rail, two potted herbs, anonymous neighboring windows and a quiet urban courtyard. Never a scenic overlook. Character continuity: Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears. Camera and composition: wide profile with negative space. Lighting and grade: gentle blue hour, warm rectangle behind. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "very slow lateral drift",
+      "start_seconds": 175,
+      "end_seconds": 190,
+      "duration_seconds": 15,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "ambient room tone",
+      "narrative_purpose": "End on presence rather than a phone decision",
+      "emotion": "peace without erasure",
+      "characters": [],
+      "environment": "balcony",
+      "framing": "still life wide from courtyard side",
+      "lighting_palette": "deepening ordinary dusk, soft apartment practical",
+      "image_prompt": "The cobalt mug rests on the balcony rail beside two potted herbs; through the open door, Mara moves naturally inside her warmly lit room, and the dark phone is barely discernible on the far table. Hold the modest continuity of life. Location continuity: The same apartment's small balcony beyond the frame-right door: weathered concrete floor, waist-high black metal rail, two potted herbs, anonymous neighboring windows and a quiet urban courtyard. Never a scenic overlook. Character continuity:  Camera and composition: still life wide from courtyard side. Lighting and grade: deepening ordinary dusk, soft apartment practical. Intimate poetic realism for minimal electronic dream pop, tactile contemporary photography, restrained 35mm grain, believable human anatomy and hands, lived-in surfaces, horizontal cinematic 16:9 composition intended for 1920x1080. Phone interfaces and photographs must contain no readable words, numbers, logos or synthetic lettering. No captions, subtitles, watermarks, collage or split screen. Avoid melodrama, glamour lighting and generic sunset imagery.",
+      "camera_movement": "locked hold and gentle pull out",
+      "start_seconds": 190,
+      "end_seconds": 206.0,
+      "duration_seconds": 16.0,
+      "timing_note": "director estimate between LRC anchors"
+    }
+  ]
+}

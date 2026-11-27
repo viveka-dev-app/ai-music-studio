@@ -1,0 +1,151 @@
+{
+  "provider": "OpenAI built-in image_gen",
+  "model": "not exposed by built-in tool",
+  "parameters": {
+    "aspect_ratio_target": "16:9",
+    "delivery_size": [
+      1920,
+      1080
+    ],
+    "prompt_source": "storyboard.json",
+    "reference_conditioning": "none; identity descriptions repeated in prompts and visually reviewed",
+    "sizing_method": "aspect-preserving fit with minimal crop; no distortion"
+  },
+  "costs": {
+    "actual_usd": null,
+    "note": "Built-in tool does not expose per-image charges"
+  },
+  "status": "complete",
+  "image_count": 24,
+  "scenes": {
+    "1": {
+      "file": "images/scene-01.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 2
+    },
+    "2": {
+      "file": "images/scene-02.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "3": {
+      "file": "images/scene-03.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "4": {
+      "file": "images/scene-04.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "5": {
+      "file": "images/scene-05.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "6": {
+      "file": "images/scene-06.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "7": {
+      "file": "images/scene-07.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "8": {
+      "file": "images/scene-08.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "9": {
+      "file": "images/scene-09.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "10": {
+      "file": "images/scene-10.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "11": {
+      "file": "images/scene-11.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "12": {
+      "file": "images/scene-12.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "13": {
+      "file": "images/scene-13.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "14": {
+      "file": "images/scene-14.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "15": {
+      "file": "images/scene-15.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "16": {
+      "file": "images/scene-16.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "17": {
+      "file": "images/scene-17.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "18": {
+      "file": "images/scene-18.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "19": {
+      "file": "images/scene-19.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "20": {
+      "file": "images/scene-20.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "21": {
+      "file": "images/scene-21.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "22": {
+      "file": "images/scene-22.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "23": {
+      "file": "images/scene-23.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    },
+    "24": {
+      "file": "images/scene-24.png",
+      "status": "generated_and_technically_validated",
+      "attempts": 1
+    }
+  },
+  "generation_error_history": {
+    "type": "usage_limit_reached",
+    "http_status": 429,
+    "failed_scene": 1,
+    "resets_at_utc": "2026-11-21T02:30:41+00:00",
+    "attempted_requests": 1,
+    "billable_cost_usd": null
+  },
+  "completed_at_utc": "2026-11-21T15:09:19.241316+00:00"
+}

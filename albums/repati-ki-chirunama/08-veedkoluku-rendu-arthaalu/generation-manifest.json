@@ -1,0 +1,259 @@
+﻿{
+    "parameters":  {
+                       "final_format":  "PNG",
+                       "transparent_background":  false,
+                       "aspect_ratio":  "16:9 requested",
+                       "reference_image":  "scene-01 for continuity; targeted male and motif references for replacements"
+                   },
+    "estimated_spend_usd":  null,
+    "cost_note":  "Built-in tool did not expose per-image pricing or usage",
+    "actual_cost_usd":  null,
+    "scenes":  {
+                   "16":  {
+                              "status":  "generated",
+                              "sha256":  "10978384e31385bf09d3bdfaea213bbd2ba466d398060d99f3706b36b5114bba",
+                              "attempts":  3,
+                              "file":  "images/scene-16.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "3":  {
+                             "status":  "generated",
+                             "sha256":  "4ac204fc3c10de4a9c349c1bb2c58cd26f16c717676b4a0ae0670af46ad14c98",
+                             "attempts":  1,
+                             "file":  "images/scene-03.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "5":  {
+                             "status":  "generated",
+                             "sha256":  "d361cc3b10d4e464a4e003ecd86ab6e9496c2a6fc9094fd94f71b5c68b521c96",
+                             "attempts":  1,
+                             "file":  "images/scene-05.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "21":  {
+                              "status":  "generated",
+                              "sha256":  "d1e59b9ecf161d565af20aeadfb3e8cc2c6acaa90b550eed1d0227a569bf53c3",
+                              "attempts":  1,
+                              "file":  "images/scene-21.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "18":  {
+                              "status":  "generated",
+                              "sha256":  "8ceeddc852857020c165a9849109a5aa412f3e2414605bfee65bee01a1028fdc",
+                              "attempts":  1,
+                              "file":  "images/scene-18.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "12":  {
+                              "status":  "generated",
+                              "sha256":  "877ad8c7c2dfeaf06a919f2adfe3df91e997685b3dfe36fe79f771c698b15c88",
+                              "attempts":  1,
+                              "file":  "images/scene-12.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "10":  {
+                              "status":  "generated",
+                              "sha256":  "1ee7934567126a26906b98fabf26dd85166f96fd86cda27447808f42c9253252",
+                              "attempts":  1,
+                              "file":  "images/scene-10.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "2":  {
+                             "status":  "generated",
+                             "sha256":  "2469804beeeaf1c0d88ac2d1c5db24386d949532bc0115f4f24896ef274304ba",
+                             "attempts":  1,
+                             "file":  "images/scene-02.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "22":  {
+                              "status":  "generated",
+                              "sha256":  "fdba27a8c5f2360cc01c6aec9c0aa5a01ceefa21041284fa7eeb1043ce28eb76",
+                              "attempts":  2,
+                              "file":  "images/scene-22.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "8":  {
+                             "status":  "generated",
+                             "sha256":  "29ca2556656d05c724a082b92580aba98d5190466cb2c07dd09232ab3b9f0da0",
+                             "attempts":  1,
+                             "file":  "images/scene-08.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "17":  {
+                              "status":  "generated",
+                              "sha256":  "5b6120321d0e59acedeb8c932e6a0c25c8506be5fdd07c11a38a80a0b6b299b6",
+                              "attempts":  2,
+                              "file":  "images/scene-17.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "11":  {
+                              "status":  "generated",
+                              "sha256":  "82880327801eceacb911b838f2230fac9005187fe591adfe2bec05ae5ce080ea",
+                              "attempts":  2,
+                              "file":  "images/scene-11.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "1":  {
+                             "status":  "generated",
+                             "sha256":  "d2a1d01fc26704a66a8cdd85f63a07e5bc34588790191813a2160b5964bca163",
+                             "attempts":  1,
+                             "file":  "images/scene-01.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "9":  {
+                             "status":  "generated",
+                             "sha256":  "b10f4f6dee02797eb0feef3a108f00df7ef9c6be7c7af1dfcd477bec5eefddd5",
+                             "attempts":  1,
+                             "file":  "images/scene-09.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "24":  {
+                              "status":  "generated",
+                              "sha256":  "93225616b0f15c3badf7a9c1cddc59ba1fd0ccdfaa7b6b42fe782e5613c9a969",
+                              "attempts":  1,
+                              "file":  "images/scene-24.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "14":  {
+                              "status":  "generated",
+                              "sha256":  "ed35bec11f9305bac4dc9eb4d27a96473c73c3462b82c9942216ac1821921026",
+                              "attempts":  1,
+                              "file":  "images/scene-14.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "7":  {
+                             "status":  "generated",
+                             "sha256":  "5effd8743eafa22cd94d16b9f4146c59d896f983e23b05ec2f4419655e5672b7",
+                             "attempts":  1,
+                             "file":  "images/scene-07.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "15":  {
+                              "status":  "generated",
+                              "sha256":  "73a692a1a5e81f9851b6238fec040fbc173718f61debb8d3c5a5ffe1493c8e31",
+                              "attempts":  2,
+                              "file":  "images/scene-15.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "20":  {
+                              "status":  "generated",
+                              "sha256":  "b41f0903f2aa09668f06960032746bb325dd02fdd90477e152bb3f3e9ce24fd0",
+                              "attempts":  1,
+                              "file":  "images/scene-20.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "23":  {
+                              "status":  "generated",
+                              "sha256":  "5e595b0fba6b48d495353c7e7b46df687bfdc2926428df93d6e20e4adebbccc5",
+                              "attempts":  2,
+                              "file":  "images/scene-23.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "6":  {
+                             "status":  "generated",
+                             "sha256":  "cd52e861b27766b9544c461d1b6e75f9e346e097ce64682b8b048f3a9722e254",
+                             "attempts":  2,
+                             "file":  "images/scene-06.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "4":  {
+                             "status":  "generated",
+                             "sha256":  "77c9c839374c60400a11cff844d44a4895912b4d73fa5f6f2d61b609139f4dbb",
+                             "attempts":  1,
+                             "file":  "images/scene-04.png",
+                             "size":  [
+                                          1672,
+                                          941
+                                      ]
+                         },
+                   "19":  {
+                              "status":  "generated",
+                              "sha256":  "28e3e9967b4b88dc88b6fe05aa1ef9a2db0049b898170b06a7ec5f4b29dd59e2",
+                              "attempts":  3,
+                              "file":  "images/scene-19.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          },
+                   "13":  {
+                              "status":  "generated",
+                              "sha256":  "364dde1d1456272caed0cb5eea81877eee352cadfb3c2f2101bc46364828f123",
+                              "attempts":  1,
+                              "file":  "images/scene-13.png",
+                              "size":  [
+                                           1672,
+                                           941
+                                       ]
+                          }
+               },
+    "provider":  "OpenAI built-in image_gen",
+    "review_note":  "Original versions of rejected frames retained in images/rejected/",
+    "image_count":  24,
+    "model":  "not exposed by built-in tool",
+    "status":  "generated; contact-sheet reviewed",
+    "generation_requests":  34
+}

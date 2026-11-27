@@ -1,0 +1,66 @@
+{
+  "input": "albums\\tholi-vaanalo\\nee-navve-na-lokam\\output\\song.wav",
+  "duration_seconds": 240.0,
+  "analysis_s": 14.916578400006983,
+  "analysis_peak_mib": 1125.3665962219238,
+  "original_json_bytes": 10162241,
+  "rows": [
+    {
+      "format": "json",
+      "dtype": "float32",
+      "main_bytes": 4754103,
+      "total_bytes": 4754103,
+      "save_s": 2.4565862999879755,
+      "load_s": 0.9051352000096813,
+      "save_peak_mib": 20.215118408203125,
+      "load_peak_mib": 21.891657829284668,
+      "max_feature_error": 4.999990463327997e-07
+    },
+    {
+      "format": "compact",
+      "dtype": "float32",
+      "main_bytes": 3707712,
+      "total_bytes": 3707712,
+      "save_s": 2.454305100021884,
+      "load_s": 0.8274672999978065,
+      "save_peak_mib": 20.21240997314453,
+      "load_peak_mib": 20.893747329711914,
+      "max_feature_error": 4.9999952316304164e-05
+    },
+    {
+      "format": "gzip",
+      "dtype": "float32",
+      "main_bytes": 1800494,
+      "total_bytes": 1800494,
+      "save_s": 3.016067499993369,
+      "load_s": 0.7947863999870606,
+      "save_peak_mib": 20.21070384979248,
+      "load_peak_mib": 22.058664321899414,
+      "max_feature_error": 4.999990463327997e-07
+    },
+    {
+      "format": "hybrid",
+      "dtype": "float32",
+      "main_bytes": 35990,
+      "npz_bytes": 1861509,
+      "total_bytes": 1897499,
+      "save_s": 0.2467484000371769,
+      "load_s": 1.0804144999710843,
+      "save_peak_mib": 11.11768627166748,
+      "load_peak_mib": 19.12517738342285,
+      "max_feature_error": 0.0
+    },
+    {
+      "format": "hybrid",
+      "dtype": "float16",
+      "main_bytes": 35990,
+      "npz_bytes": 850327,
+      "total_bytes": 886317,
+      "save_s": 0.20964410004671663,
+      "load_s": 1.115946299978532,
+      "save_peak_mib": 4.401218414306641,
+      "load_peak_mib": 18.210932731628418,
+      "max_feature_error": 0.000244140625
+    }
+  ]
+}

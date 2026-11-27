@@ -1,0 +1,284 @@
+{
+  "status": "24 generated; technical checks passed; contact sheet visually reviewed",
+  "provider": "OpenAI built-in image_gen",
+  "model": "not exposed by built-in tool",
+  "image_count": 24,
+  "estimated_spend_usd": 0.0,
+  "scenes": {
+    "1": {
+      "status": "generated",
+      "file": "images/scene-01.png",
+      "sha256": "5372a287ec4788eee8a4db6a75f7ee5387bb8d76b6f628df19c3cde5bba88f8b",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "2": {
+      "status": "generated",
+      "file": "images/scene-02.png",
+      "sha256": "fceb1b5bc5c7344476d2e5571c0762755539e21288a105548ef88e2d3fe9fb25",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "3": {
+      "status": "generated",
+      "file": "images/scene-03.png",
+      "sha256": "d7b2a5f6f46b99b354bdab76427e33e122726938f37cfa133f36bb1c4ddc85d3",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "4": {
+      "status": "generated",
+      "file": "images/scene-04.png",
+      "sha256": "ef9037c675d97ba306b7fd380fb3da70583fc3efad7b8a1a86d970d20dd43753",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "5": {
+      "status": "generated",
+      "file": "images/scene-05.png",
+      "sha256": "842b45de019edefbb96dbcef3ad0b380f88626ac5f72d221c0f83306ab56e973",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "6": {
+      "status": "generated",
+      "file": "images/scene-06.png",
+      "sha256": "577d53ab2178394c54dd784a427802b08b5a3d3bebe52233f072def80ac57dc9",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "7": {
+      "status": "generated",
+      "file": "images/scene-07.png",
+      "sha256": "d2a9cf1ce02a17356ebf7b2801c7653f8d0741ab03e01f5a530cce502ebce256",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "8": {
+      "status": "generated",
+      "file": "images/scene-08.png",
+      "sha256": "9dde759e5939ffc03b3069cb75d8bee166aaa71e0f7fb3f67779ca49a2a0abd1",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "9": {
+      "status": "generated",
+      "file": "images/scene-09.png",
+      "sha256": "eb6871ae3c1b6767a2db8c9621c1e869cea6e10b7d4ce50b76b86f40382fdfaf",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "10": {
+      "status": "generated",
+      "file": "images/scene-10.png",
+      "sha256": "674d1c8390f4c16baea1c70602c6314ca99cc89194c36beb51836d3b6ce41dd4",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "11": {
+      "status": "generated",
+      "file": "images/scene-11.png",
+      "sha256": "4f6278bb9ee9a9aaa979be7d7c022d8be4af38855a57f3afcb0e215e9f028468",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "12": {
+      "status": "generated",
+      "file": "images/scene-12.png",
+      "sha256": "13f956a153561ddb5550b71ab1d9a4971b13d299c019a80834c2cccbaf759111",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "13": {
+      "status": "generated",
+      "file": "images/scene-13.png",
+      "sha256": "79cbb31cebe058eaea7edc236c70cbb648eaed31d9456e573a2a03217b9d47c6",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 2,
+      "estimated_cost_usd": null
+    },
+    "14": {
+      "status": "generated",
+      "file": "images/scene-14.png",
+      "sha256": "671e01e54fa01f16ca014cf40456f29e3241242e6ef3a347dfde9d955f77f01f",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "15": {
+      "status": "generated",
+      "file": "images/scene-15.png",
+      "sha256": "b7ad71f42d76147f87136b758b2df571e05a02343a22b51dc382380d66c0f0bb",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "16": {
+      "status": "generated",
+      "file": "images/scene-16.png",
+      "sha256": "0a2a9e3e776acfe132f2d77cd0f84da13812fa64c46f84a51c9cc401b21900bc",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "17": {
+      "status": "generated",
+      "file": "images/scene-17.png",
+      "sha256": "6977bc63c09691169057e3db57beef83ae995b078c570f19ee0367da772ce360",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "18": {
+      "status": "generated",
+      "file": "images/scene-18.png",
+      "sha256": "bd2dc4c0aad10997a30261ac8f1ea78c9c1d2c1af57048e11e2af071aa75a430",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "19": {
+      "status": "generated",
+      "file": "images/scene-19.png",
+      "sha256": "fe981587a80547b16af03ea1872b81350f2e99c1ae18cb77bb1928e2028a9426",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "20": {
+      "status": "generated",
+      "file": "images/scene-20.png",
+      "sha256": "159064f3776a9e13cec5bc67c401d3cf1c1b0f7eff793a42f680eb81956b5eeb",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "21": {
+      "status": "generated",
+      "file": "images/scene-21.png",
+      "sha256": "fbc3c98942788a63ec94349cd9640d808521dd3a38ac57a2b50f3916d82b99aa",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "22": {
+      "status": "generated",
+      "file": "images/scene-22.png",
+      "sha256": "63a3a0e38ddba70b777fd4054829ffb3f75b0b165b77566776df3363c65ab611",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "23": {
+      "status": "generated",
+      "file": "images/scene-23.png",
+      "sha256": "539d1609a3b8f6d29125ef4541f3c8080400871b1546899979d8d8dda29e5826",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    },
+    "24": {
+      "status": "generated",
+      "file": "images/scene-24.png",
+      "sha256": "b07e571333aafa367499ea7718322931e13f1586b186c3070ddf846806deca71",
+      "size": [
+        1672,
+        941
+      ],
+      "attempts": 1,
+      "estimated_cost_usd": null
+    }
+  },
+  "notes": [
+    "No Images API or OPENAI_API_KEY was used.",
+    "Original scene 13 was rejected for a split-frame defect and retained under images/rejected/.",
+    "Prompt-based and image-reference continuity cannot guarantee exact facial identity."
+  ],
+  "cost_status": "Provider cost and usage not reported by built-in tool",
+  "parameters": {
+    "aspect_ratio_requested": "16:9",
+    "transparent_background": false,
+    "reference_image": "scene-01.png for identity and room; scene-10.png also used for scene-11 memory continuity"
+  }
+}

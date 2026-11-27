@@ -1,0 +1,58 @@
+{
+  "title": "The Empty Shopfront",
+  "language": "English",
+  "genre": "indie folk-electronica / alt-pop duet",
+  "song_interpretation": {
+    "theme": "Two siblings reopen a dormant family shop as a place where neighbors can make things together.",
+    "narrators": "The sister sings verses one and three; her brother answers in verses two and four; they share the choruses and bridge.",
+    "central_emotion": "Tentative hope becoming quiet communal belonging.",
+    "relationships": "Leah and Sam are siblings and co-caretakers of the former family shop. The older woman and boy are visitors, not relatives.",
+    "implied_history": "The family shop has been shut since an unspecified winter; its retained calendar and buttons suggest a lived history without depicting death or inventing a cause for closure.",
+    "indirect_emotions": "Hesitation lives in the key and the unrepaired sign; generosity lives in a working light and an always movable extra chair.",
+    "emotional_arc": "Closed and hesitant; tentative practical work; hope without guarantees; first visitors; acceptance of empty days; realization that an open door matters more than renovation; a room filled with voices; unhurried afterglow.",
+    "structure": "Rolling-shutter and guitar intro, alternating sibling verses, shared choruses, a quieter reflective bridge, fuller final chorus, and long bell-and-guitar outro."
+  },
+  "central_narrative": "Over ordinary days the siblings unlock, clean, and reopen their family shop, then make room for a sewing neighbor and a young musician. The last image holds on the open room after the crowd has settled.",
+  "visual_style": "Observational 35mm-style cinematic realism with poetic attention to hands, objects, thresholds, and practical labor; restrained expressions and natural anatomy.",
+  "art_direction": "No polished makeover. Keep worn timber, dust, small paint repairs, unmatched chairs, real craft materials, and a slightly imperfect facade.",
+  "lighting": "Cool winter daylight and shadow at the beginning; amber working bulbs and blue dusk for the first opening; mixed daylight and practical warmth with visitors; soft late afternoon for the ending.",
+  "palette": "Faded cream, dusty blue, honey-brown wood, rust, indigo, and muted plum; warmth grows while cool street tones remain.",
+  "motifs": [
+    "brass key",
+    "missing patch on faded signboard",
+    "blue paint tin",
+    "old buttons",
+    "tiny door bell",
+    "working ceiling bulb",
+    "one spare chair",
+    "open blue door"
+  ],
+  "characters": {
+    "Leah": {
+      "description": "Leah, a 34-year-old woman with olive skin, softly angular face, dark brown eyes, shoulder-length dark curly hair tied low, wearing a faded rust cardigan over a cream shirt, dark jeans, and a small brass key on a cord",
+      "continuity": "Same face, low-tied dark curls, rust cardigan, cream shirt, jeans, brass key cord throughout."
+    },
+    "Sam": {
+      "description": "Sam, her 31-year-old brother, with olive skin, broad nose, short dark wavy hair, light stubble, wearing a worn indigo work shirt with rolled sleeves and charcoal trousers",
+      "continuity": "Same face, short wavy hair, stubble, indigo work shirt, charcoal trousers throughout."
+    },
+    "Sewing visitor": {
+      "description": "an older woman in her sixties with warm brown skin, silver hair in a loose bun, and a plum wool coat, carrying a well-used wooden sewing box",
+      "continuity": "Same silver bun, plum coat and wooden sewing box whenever visible."
+    },
+    "Young musician": {
+      "description": "a shy boy about thirteen with medium brown skin, close dark curls, a moss-green raincoat, and a battered acoustic guitar case",
+      "continuity": "Same close curls, moss raincoat and guitar case whenever visible."
+    }
+  },
+  "environments": {
+    "shop exterior": "The same modest former family shop on an ordinary small-town high street: faded cream facade, blue painted wooden door, one blank faded signboard with a missing final-letter-shaped patch but no readable lettering, tiny brass bell above the door, front window, scuffed honey-brown floor, long worn counter, shallow back sink, narrow drawer of buttons. Pavement, neighboring storefront silhouettes and overcast ordinary street; no legible signage.",
+    "shop interior": "The same modest former family shop on an ordinary small-town high street: faded cream facade, blue painted wooden door, one blank faded signboard with a missing final-letter-shaped patch but no readable lettering, tiny brass bell above the door, front window, scuffed honey-brown floor, long worn counter, shallow back sink, narrow drawer of buttons. Light from the front window to camera left, counter at back right, two mismatched tables, movable chairs.",
+    "threshold": "The same modest former family shop on an ordinary small-town high street: faded cream facade, blue painted wooden door, one blank faded signboard with a missing final-letter-shaped patch but no readable lettering, tiny brass bell above the door, front window, scuffed honey-brown floor, long worn counter, shallow back sink, narrow drawer of buttons. Always show the same blue door, brass bell and front window relationship."
+  },
+  "beginning": "The locked shop and its unfinished sign preserve a quiet family history.",
+  "development": "The siblings choose use over perfection and welcome the first visitors.",
+  "climax": "The bell rings as people finally enter during the final chorus.",
+  "resolution": "An occupied room still leaves one chair open for whoever comes next.",
+  "identity_method": "Repeat exact descriptions in every relevant prompt. Built-in image generations are independent unless a reference image is explicitly supplied; visual continuity is reviewed but cannot be guaranteed."
+}

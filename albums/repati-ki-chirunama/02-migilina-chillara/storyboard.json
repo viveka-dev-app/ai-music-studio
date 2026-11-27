@@ -1,0 +1,447 @@
+{
+  "audio": "output/మిగిలిన చిల్లర.wav",
+  "duration_seconds": 164.8,
+  "timing_source": "measured WAV duration and LRC lyric starts; cuts within sections and instrumental passages are editorial estimates",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "instrumental bass hook",
+      "narrative_purpose": "Establish the geography and the returning narrator",
+      "emotion": "curious nostalgia",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "college_gate",
+      "framing": "wide street-level establishing shot",
+      "lighting_palette": "late afternoon dusty honey",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. The narrator walks toward the small tea stall left of the pale college gate; the blue chair is a tiny visual clue; ordinary students pass without posing. Location continuity: Modest contemporary Telugu college entrance, pale cement gate pillars, dusty roadside shade and a compact tea stall immediately to the left; omit legible signage. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: wide street-level establishing shot. Lighting and palette: late afternoon dusty honey. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 0,
+      "end_seconds": 18.89,
+      "duration_seconds": 18.89,
+      "camera_movement": "slow lateral track"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "కాలేజీ గేటు పక్కన / టీ కొట్టు అలాగే ఉంది",
+      "narrative_purpose": "Recognize the stall as a durable landmark",
+      "emotion": "affectionate recognition",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "medium over-shoulder view through kettle steam",
+      "lighting_palette": "soft warm side light",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. From behind the narrator, reveal the unchanged dented kettle and teal stall counter beside the college gate; his posture pauses in recognition. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: medium over-shoulder view through kettle steam. Lighting and palette: soft warm side light. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 18.89,
+      "end_seconds": 23.25,
+      "duration_seconds": 4.36,
+      "camera_movement": "gentle push through steam"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "మన బెంచీ పోయి అక్కడ / ప్లాస్టిక్ కుర్చీ వచ్చింది",
+      "narrative_purpose": "Show the missing shared place",
+      "emotion": "small pang with dry humor",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "low close foreground chair, narrator soft in background",
+      "lighting_palette": "cream and dusty teal",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. One scuffed blue plastic chair occupies the exact footprint of an old bench; narrator notices it and gives the smallest rueful smile. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: low close foreground chair, narrator soft in background. Lighting and palette: cream and dusty teal. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 23.25,
+      "end_seconds": 28.17,
+      "duration_seconds": 4.92,
+      "camera_movement": "low sideways slide"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "“చక్కెర తక్కువ” అన్నా / టీ వాడు తల ఊపాడు",
+      "narrative_purpose": "Make recognition mutual",
+      "emotion": "comfortable familiarity",
+      "characters": [
+        "narrator",
+        "tea_vendor"
+      ],
+      "environment": "tea_stall",
+      "framing": "medium two-shot across counter",
+      "lighting_palette": "warm stove glow, cool street fill",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Narrator casually raises one finger while ordering less sugar; vendor nods before reaching for the steel kettle, a practiced exchange. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit; Same tea vendor: Telugu man in his early 50s, deep-brown skin, salt-and-pepper hair, thick moustache, sturdy build; washed pale green shirt, dark apron. Framing: medium two-shot across counter. Lighting and palette: warm stove glow, cool street fill. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 28.17,
+      "end_seconds": 32.53,
+      "duration_seconds": 4.36,
+      "camera_movement": "locked-off candid frame"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "నువ్వు ఉంటే అడగకుండానే / రెండు టీలు చెప్పేవాడివి",
+      "narrative_purpose": "Introduce the friend through a grounded memory",
+      "emotion": "fondness",
+      "characters": [
+        "narrator",
+        "friend",
+        "tea_vendor"
+      ],
+      "environment": "memory_stall",
+      "framing": "three-quarter medium memory shot",
+      "lighting_palette": "grainy honey memory",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Three years earlier, the friend in rust checks cheerfully signals two teas before the narrator can speak; the old wooden bench and same counter establish the time layer. Location continuity: The same counter and cream wall three years earlier, with a worn wooden bench in the plastic chair's position; warmer grain distinguishes memory without fantasy effects. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit; Same friend: Telugu man about 29, medium-brown skin, slightly broader build, round face, close-cropped curly black hair, clean-shaven, warm expressive eyes; in college memory a muted rust checked shirt; at Sunday reunion a plain muted rust cotton shirt and dark jeans; Same tea vendor: Telugu man in his early 50s, deep-brown skin, salt-and-pepper hair, thick moustache, sturdy build; washed pale green shirt, dark apron. Framing: three-quarter medium memory shot. Lighting and palette: grainy honey memory. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 32.53,
+      "end_seconds": 37.42,
+      "duration_seconds": 4.89,
+      "camera_movement": "brief pan from friend to narrator"
+    },
+    {
+      "number": 6,
+      "section": "Chorus 1",
+      "lyric_anchor": "మిగిలిన చిల్లర / జేబులో మోగింది",
+      "narrative_purpose": "Introduce the coin motif",
+      "emotion": "wistful playfulness",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "extreme close-up of hand and coins",
+      "lighting_palette": "amber glints against charcoal fabric",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Narrator fingers a few ordinary metal coins inside his trouser pocket; the counter and kettle are defocused behind, no oversized or magical coins. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: extreme close-up of hand and coins. Lighting and palette: amber glints against charcoal fabric. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 37.42,
+      "end_seconds": 42.14,
+      "duration_seconds": 4.72,
+      "camera_movement": "minute handheld drift"
+    },
+    {
+      "number": 7,
+      "section": "Chorus 1",
+      "lyric_anchor": "“టీకి వస్తావా?” అని / నీకు రాయాలనిపించింది",
+      "narrative_purpose": "Show impulse to reconnect without rendered phone text",
+      "emotion": "hesitant hope",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "intimate side profile with phone in lower frame",
+      "lighting_palette": "muted blue and warm tea light",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Narrator holds an unlocked phone with its screen angled away and glances toward the empty chair; he has not sent anything yet. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: intimate side profile with phone in lower frame. Lighting and palette: muted blue and warm tea light. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 42.14,
+      "end_seconds": 46.49,
+      "duration_seconds": 4.35,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 8,
+      "section": "Chorus 1",
+      "lyric_anchor": "ఒక కప్పు నాకే / ఇంకొకటి నీకే",
+      "narrative_purpose": "Create a visual space for the friend",
+      "emotion": "tender absence",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "overhead still life, asymmetric composition",
+      "lighting_palette": "soft amber pool",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. One filled ceramic tea cup sits before the narrator; beside it an unoccupied clean saucer on the counter suggests a second place, no phantom person. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: overhead still life, asymmetric composition. Lighting and palette: soft amber pool. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 46.49,
+      "end_seconds": 51.35,
+      "duration_seconds": 4.86,
+      "camera_movement": "top-down drift"
+    },
+    {
+      "number": 9,
+      "section": "Chorus 1",
+      "lyric_anchor": "మాటలు తక్కువైనా / పర్లేదులే",
+      "narrative_purpose": "Express ease rather than dramatic loss",
+      "emotion": "acceptance",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "medium profile with generous negative space",
+      "lighting_palette": "gentle late afternoon",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Narrator takes a quiet sip, looking at the street rather than into camera; the empty blue chair stays at the frame edge. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: medium profile with generous negative space. Lighting and palette: gentle late afternoon. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 51.35,
+      "end_seconds": 55.5,
+      "duration_seconds": 4.15,
+      "camera_movement": "subtle pull back"
+    },
+    {
+      "number": 10,
+      "section": "Instrumental",
+      "lyric_anchor": "bass hook between chorus and verse",
+      "narrative_purpose": "Let memories and present breathe",
+      "emotion": "unforced nostalgia",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "wide view from across the road",
+      "lighting_palette": "cooling dusk",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Roadside traffic passes between lens and the small stall; the narrator is a still figure at the counter, surrounded by ordinary motion. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: wide view from across the road. Lighting and palette: cooling dusk. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 55.5,
+      "end_seconds": 65.4,
+      "duration_seconds": 9.9,
+      "camera_movement": "slow tracking pass"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "గొడవేమీ కాలేదు / దూరం మాత్రం పెరిగింది / మూడేళ్లు గడిచాయి",
+      "narrative_purpose": "Suggest years of drift without inventing conflict",
+      "emotion": "quiet regret",
+      "characters": [
+        "narrator",
+        "friend"
+      ],
+      "environment": "memory_stall",
+      "framing": "wide two-plane composition",
+      "lighting_palette": "warm memory with restrained grain",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Past and present suggested in one grounded view: two friends once sat on the old bench, now the narrator stands alone at the same counter; use a photographic double exposure only very subtly, no fantasy. Location continuity: The same counter and cream wall three years earlier, with a worn wooden bench in the plastic chair's position; warmer grain distinguishes memory without fantasy effects. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit; Same friend: Telugu man about 29, medium-brown skin, slightly broader build, round face, close-cropped curly black hair, clean-shaven, warm expressive eyes; in college memory a muted rust checked shirt; at Sunday reunion a plain muted rust cotton shirt and dark jeans. Framing: wide two-plane composition. Lighting and palette: warm memory with restrained grain. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 65.4,
+      "end_seconds": 74.52,
+      "duration_seconds": 9.12,
+      "camera_movement": "gentle dissolve in edit"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "నీ పేరు ఫోన్లో ఉంది / పాత ఫొటో అలాగే ఉంది",
+      "narrative_purpose": "Make the connection tangible",
+      "emotion": "recognition",
+      "characters": [
+        "narrator",
+        "friend"
+      ],
+      "environment": "tea_stall",
+      "framing": "close over-shoulder of phone and face",
+      "lighting_palette": "cool phone glow, warm background",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Narrator looks at an old photo on his phone showing both friends at this stall; screen content is only a tiny recognizable photo, no readable interface or letters. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit; Same friend: Telugu man about 29, medium-brown skin, slightly broader build, round face, close-cropped curly black hair, clean-shaven, warm expressive eyes; in college memory a muted rust checked shirt; at Sunday reunion a plain muted rust cotton shirt and dark jeans. Framing: close over-shoulder of phone and face. Lighting and palette: cool phone glow, warm background. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 74.52,
+      "end_seconds": 78.95,
+      "duration_seconds": 4.43,
+      "camera_movement": "rack focus from phone to face"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "“ఎలా ఉన్నావ్?” అని రాశా / ఈసారి చెరపలేదు",
+      "narrative_purpose": "Show the decision to keep the message",
+      "emotion": "resolve",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "tight hands-and-face diagonal",
+      "lighting_palette": "last warm strip of daylight",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. His thumb stops above a phone screen turned away from lens; his expression settles from doubt into calm; no visible words. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: tight hands-and-face diagonal. Lighting and palette: last warm strip of daylight. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 78.95,
+      "end_seconds": 83.99,
+      "duration_seconds": 5.04,
+      "camera_movement": "small push"
+    },
+    {
+      "number": 14,
+      "section": "Chorus 2",
+      "lyric_anchor": "మిగిలిన చిల్లర / జేబులో మోగింది",
+      "narrative_purpose": "Repeat the motif with new purpose",
+      "emotion": "anticipation",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "low macro on coins at pocket seam",
+      "lighting_palette": "copper highlights, dusk blue",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. A few coins press against his palm as his other hand steadies the phone; same charcoal trousers and wristwatch. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: low macro on coins at pocket seam. Lighting and palette: copper highlights, dusk blue. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 83.99,
+      "end_seconds": 88.71,
+      "duration_seconds": 4.72,
+      "camera_movement": "tiny arc"
+    },
+    {
+      "number": 15,
+      "section": "Chorus 2",
+      "lyric_anchor": "“టీకి వస్తావా?” అని / నీకు రాయాలనిపించింది",
+      "narrative_purpose": "Sustain the unsent invitation",
+      "emotion": "tentative courage",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "medium view from inside stall",
+      "lighting_palette": "vendor stove glow against blue dusk",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Vendor works in the near foreground while narrator studies the phone at the counter beyond; the empty chair remains visible. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: medium view from inside stall. Lighting and palette: vendor stove glow against blue dusk. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 88.71,
+      "end_seconds": 92.97,
+      "duration_seconds": 4.26,
+      "camera_movement": "foreground reveal"
+    },
+    {
+      "number": 16,
+      "section": "Chorus 2",
+      "lyric_anchor": "ఒక కప్పు నాకే / ఇంకొకటి నీకే",
+      "narrative_purpose": "Turn imagined companionship into a concrete gesture",
+      "emotion": "hope",
+      "characters": [
+        "narrator",
+        "tea_vendor"
+      ],
+      "environment": "tea_stall",
+      "framing": "close three-quarter view of kettle and cups",
+      "lighting_palette": "rich amber tea reflections",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Vendor pours one tea while a second clean cup waits at the edge of frame; narrator watches, not yet ordering the second. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit; Same tea vendor: Telugu man in his early 50s, deep-brown skin, salt-and-pepper hair, thick moustache, sturdy build; washed pale green shirt, dark apron. Framing: close three-quarter view of kettle and cups. Lighting and palette: rich amber tea reflections. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 92.97,
+      "end_seconds": 97.97,
+      "duration_seconds": 5.0,
+      "camera_movement": "slow tilt with pour"
+    },
+    {
+      "number": 17,
+      "section": "Chorus 2",
+      "lyric_anchor": "మాటలు తక్కువైనా / పర్లేదులే",
+      "narrative_purpose": "Prepare for an easy conversation",
+      "emotion": "softening",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "intimate frontal close-up, eyes off-camera",
+      "lighting_palette": "balanced tungsten and dusk blue",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Narrator exhales into a barely visible smile, comfortable with the idea that the reunion may be quiet. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: intimate frontal close-up, eyes off-camera. Lighting and palette: balanced tungsten and dusk blue. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 97.97,
+      "end_seconds": 102.52,
+      "duration_seconds": 4.55,
+      "camera_movement": "gentle pull back"
+    },
+    {
+      "number": 18,
+      "section": "Bridge",
+      "lyric_anchor": "సెండ్ నొక్కా / ఫోన్ పక్కన పెట్టా",
+      "narrative_purpose": "Mark the irreversible small action",
+      "emotion": "nervous relief",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "close side view of hand placing phone by cup",
+      "lighting_palette": "warm counter light",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. His thumb has just pressed send, shown through the decisive hand motion; he places phone face down beside the tea, with no legible screen. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: close side view of hand placing phone by cup. Lighting and palette: warm counter light. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 102.52,
+      "end_seconds": 107.03,
+      "duration_seconds": 4.51,
+      "camera_movement": "short downward tilt"
+    },
+    {
+      "number": 19,
+      "section": "Bridge",
+      "lyric_anchor": "టీ చల్లారేలోపు",
+      "narrative_purpose": "Let the wait feel real and brief",
+      "emotion": "suspended attention",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "macro of steam thinning over tea",
+      "lighting_palette": "dim amber and soft indigo",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Steam curls above a cooling cup while his hands stay still beyond it; phone lies face down, no notification graphics. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: macro of steam thinning over tea. Lighting and palette: dim amber and soft indigo. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 107.03,
+      "end_seconds": 111.89,
+      "duration_seconds": 4.86,
+      "camera_movement": "locked macro"
+    },
+    {
+      "number": 20,
+      "section": "Bridge / Final chorus",
+      "lyric_anchor": "నీ జవాబు వచ్చింది / మిగిలిన చిల్లర",
+      "narrative_purpose": "Show the reply landing as a physical beat",
+      "emotion": "surprised relief",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "medium reaction seen through stall opening",
+      "lighting_palette": "a small warm highlight on face",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. A soft phone vibration makes narrator turn; he lifts it and smiles with contained surprise, screen invisible to camera. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: medium reaction seen through stall opening. Lighting and palette: a small warm highlight on face. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 111.89,
+      "end_seconds": 120.7,
+      "duration_seconds": 8.81,
+      "camera_movement": "quick restrained push"
+    },
+    {
+      "number": 21,
+      "section": "Final chorus",
+      "lyric_anchor": "ఇంకా జేబులోనే",
+      "narrative_purpose": "Show that change remained while the decision changed",
+      "emotion": "release",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "close detail of hand leaving coins in pocket",
+      "lighting_palette": "dusk blue with amber edge",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. He lets the coins fall back into his pocket instead of spending them; the other hand lightly holds the phone. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: close detail of hand leaving coins in pocket. Lighting and palette: dusk blue with amber edge. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 120.7,
+      "end_seconds": 130.3,
+      "duration_seconds": 9.6,
+      "camera_movement": "short downward slide"
+    },
+    {
+      "number": 22,
+      "section": "Final chorus",
+      "lyric_anchor": "“ఆదివారం కలుద్దాం” / అని నువ్వు రాశావే",
+      "narrative_purpose": "Make Sunday tangible without rendering text",
+      "emotion": "clear joy",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "tea_stall",
+      "framing": "wide medium shot with gate in background",
+      "lighting_palette": "last amber of evening",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Narrator reads an unseen message, glances toward the blue chair, and allows a genuine understated grin; the vendor continues working nearby. Location continuity: Same small stall at the college gate: teal-painted lower counter, dented steel kettle, glass jars without labels, two-burner stove, cream plaster wall, one blue plastic chair where the old wooden bench used to stand. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit. Framing: wide medium shot with gate in background. Lighting and palette: last amber of evening. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 130.3,
+      "end_seconds": 137.59,
+      "duration_seconds": 7.29,
+      "camera_movement": "slow widening move"
+    },
+    {
+      "number": 23,
+      "section": "Final chorus / Outro",
+      "lyric_anchor": "ఒక కప్పు నాకే / ఇంకొకటి నీకే / ఇద్దరం కలిసే",
+      "narrative_purpose": "Visualize the promised later meeting",
+      "emotion": "warm recognition",
+      "characters": [
+        "narrator",
+        "friend"
+      ],
+      "environment": "sunday_stall",
+      "framing": "wide two-shot from across counter",
+      "lighting_palette": "distinct bright Sunday morning",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. At the same stall on a later quiet morning, both friends arrive in frame and exchange an easy familiar greeting; old bench remains gone and blue chair stays. Location continuity: The same stall on a later Sunday morning, blue plastic chair and teal counter intact; brighter morning sun and quieter street establish the time jump. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit; Same friend: Telugu man about 29, medium-brown skin, slightly broader build, round face, close-cropped curly black hair, clean-shaven, warm expressive eyes; in college memory a muted rust checked shirt; at Sunday reunion a plain muted rust cotton shirt and dark jeans. Framing: wide two-shot from across counter. Lighting and palette: distinct bright Sunday morning. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 137.59,
+      "end_seconds": 148,
+      "duration_seconds": 10.41,
+      "camera_movement": "gentle lateral track"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "instrumental bass hook after ఇద్దరం కలిసే",
+      "narrative_purpose": "Close on shared tea and modest continuity",
+      "emotion": "companionable ease",
+      "characters": [
+        "narrator",
+        "friend"
+      ],
+      "environment": "sunday_stall",
+      "framing": "intimate hands-and-cups close-up with faces soft behind",
+      "lighting_palette": "warm clear morning",
+      "image_prompt": "Photorealistic poetic-realist cinematic still for a Telugu indie-groove music video. Two filled tea cups sit side by side on the same teal counter; friends converse casually out of focus behind them, coins still visible in narrator pocket seam, no theatrical embrace. Location continuity: The same stall on a later Sunday morning, blue plastic chair and teal counter intact; brighter morning sun and quieter street establish the time jump. Same narrator: Telugu man about 29, medium-brown skin, lean build, long oval face, dark brown eyes, short wavy black hair with a slight left part, neat short beard and moustache; faded indigo cotton overshirt over an off-white crewneck T-shirt, charcoal trousers, dark brown wristwatch, worn canvas shoulder bag; same outfit during the present-day visit; Same friend: Telugu man about 29, medium-brown skin, slightly broader build, round face, close-cropped curly black hair, clean-shaven, warm expressive eyes; in college memory a muted rust checked shirt; at Sunday reunion a plain muted rust cotton shirt and dark jeans. Framing: intimate hands-and-cups close-up with faces soft behind. Lighting and palette: warm clear morning. Candid natural anatomy and understated emotion; landscape 16:9 composition for 1920x1080 video; no visible text, captions, readable phone words, logos or watermarks; no romance or melodrama.",
+      "start_seconds": 148,
+      "end_seconds": 164.8,
+      "duration_seconds": 16.8,
+      "camera_movement": "slow pull back"
+    }
+  ]
+}

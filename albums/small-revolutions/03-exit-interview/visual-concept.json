@@ -1,0 +1,52 @@
+{
+  "title": "Exit Interview",
+  "language": "English",
+  "genre_and_atmosphere": "Angular, dry alternative rock / post-punk indie; conversational verses, blunt rhythmic choruses, half-time bridge and resolving bass outro. 126 BPM is a target in metadata, not a measured tempo.",
+  "song_interpretation": {
+    "story": "A departing employee arrives with a polished explanation. An interviewer asks what the company could do better. He names the invisible work, cut hours and people who stay late; she briefly stops writing and listens. He leaves without demanding an instant promise, while the people still there remain the moral center.",
+    "narrator": "A first-person departing employee, represented by Daniel; his lyrics are direct speech in the exit interview, with memories of the work floor and reception.",
+    "central_emotion": "Contained frustration becoming plainspoken courage and sober release.",
+    "relationships": "Daniel and Ruth are coworkers whose shared care for the workplace is implied. Leah is the interviewer and listener. No romantic or family relationship is suggested.",
+    "indirect_emotions": "A prepared blank page and poised pen show institutional habit; abandoned coffee, a clock and unfinished desks show labor and lost time. The stopped pen marks the moment of actual listening.",
+    "cultural_context": "The song gives no city or ethnic setting. The office is a believable, unspecified contemporary workplace, with no borrowed cultural markers or national symbols.",
+    "emotional_arc": "Wry composure in the intro and verse; hesitation at the pre-chorus; specific, firm honesty in the chorus; affectionate but painful recollection of Ruth and the work floor; a quieter risk when the interviewer looks up; a half-time appeal for those remaining; a final chorus that asks for time to belong to the workers; departure without a tidy victory."
+  },
+  "central_narrative": "One exit interview is intercut with ordinary workplace memories; the camera gradually gives more space and agency to the workers still there.",
+  "characters": {
+    "Daniel": {
+      "role": "narrator / departing employee",
+      "reference_description": "Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical."
+    },
+    "Leah": {
+      "role": "interviewer",
+      "reference_description": "Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain."
+    },
+    "Ruth": {
+      "role": "receptionist / coworker",
+      "reference_description": "Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow."
+    }
+  },
+  "environments": {
+    "interview_room": "Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return.",
+    "reception": "Same company's lived-in reception area: worn teal counter, practical lamps, scuffed floor, small pinboard with all writing too soft to read, corridor to the work floor. Never a luxury lobby.",
+    "work_floor": "Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene.",
+    "street": "Unspecified contemporary city outside the same office, bus stop and crosswalk under utilitarian streetlights; no recognizable branding or location claims."
+  },
+  "visual_style": "Poetic workplace realism: direct compositions in the interview, tactile observational flashbacks, restrained symbolism through clocks, cups, chairs, hands and doorways.",
+  "art_direction": "Ordinary office wear, used furniture, practical tools and small signs of repair. No cinematic destruction, protests or imagined corporate confrontation.",
+  "palette_and_lighting": "Meeting room: cool daylight, desaturated blue-grey. Work memories: tired fluorescent cyan, warm desk lamps and sodium street amber. Final images retain cool reality while allowing human warmth in skin tones.",
+  "motifs": [
+    "poised then stopped pen",
+    "paper coffee cups and broken coffee machine",
+    "analog clock and reflected time",
+    "work chairs left at night",
+    "threshold between office and outside"
+  ],
+  "narrative_structure": {
+    "beginning": "Prepared exit script and a courteous interview",
+    "development": "Night-shift memories and Ruth's cut hours make the complaint specific",
+    "climax": "Leah stops writing and Daniel lets his words stand",
+    "resolution": "He asks for the remaining workers' time and names, then leaves them visible in the final frame"
+  },
+  "continuity_method": "Reuse the same detailed character and location descriptions in each prompt. No approved reference image exists yet; independent generations cannot guarantee identical faces. Generate and inspect a primary character reference before full generation if the selected service supports image conditioning."
+}

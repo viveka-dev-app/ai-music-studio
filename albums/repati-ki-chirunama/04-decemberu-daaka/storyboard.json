@@ -1,0 +1,439 @@
+﻿{
+    "audio":  "output/డిసెంబరు దాకా.wav",
+    "duration_seconds":  166.76,
+    "timing_source":  "Measured PCM WAV duration and LRC lyric starts; instrumental boundaries and intra-section cuts are editorial estimates",
+    "scenes":  [
+                   {
+                       "number":  1,
+                       "section":  "Intro",
+                       "lyric_anchor":  "instrumental guitar riff",
+                       "narrative_purpose":  "Establish the deadline as a private obstacle",
+                       "emotion":  "restless anticipation",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "wide from doorway",
+                       "lighting_palette":  "cool dawn with one warm desk lamp",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. A calendar with one red circled date dominates foreground; narrator enters the room behind it, restless but ordinary. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: wide from doorway. Lighting: cool dawn with one warm desk lamp.",
+                       "start_seconds":  0,
+                       "end_seconds":  15.35,
+                       "duration_seconds":  15.35,
+                       "camera_movement":  "slow push"
+                   },
+                   {
+                       "number":  2,
+                       "section":  "Verse 1",
+                       "lyric_anchor":  "క్యాలెండర్లో ఒక తేదీ / ఎర్ర పెన్నుతో గీశా",
+                       "narrative_purpose":  "Reveal his self-imposed deadline",
+                       "emotion":  "self-conscious delay",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "extreme close on hand and calendar",
+                       "lighting_palette":  "cool window light, single red accent",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. His hand holds a red pen above a paper calendar; one date is circled but all numerals are illegible. His face remains a soft reflection in window glass. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: extreme close on hand and calendar. Lighting: cool window light, single red accent.",
+                       "start_seconds":  15.35,
+                       "end_seconds":  22.5,
+                       "duration_seconds":  7.15,
+                       "camera_movement":  "locked close detail"
+                   },
+                   {
+                       "number":  3,
+                       "section":  "Verse 1",
+                       "lyric_anchor":  "ఫారం నింపి ఆపేశా",
+                       "narrative_purpose":  "Show action stopped just short of completion",
+                       "emotion":  "hesitation",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "overhead desk detail",
+                       "lighting_palette":  "flat morning light, muted green",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. A partly completed paper form lies beneath his resting hand, blank enough to reveal no words; neatly stacked papers suggest repeated preparation. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: overhead desk detail. Lighting: flat morning light, muted green.",
+                       "start_seconds":  22.5,
+                       "end_seconds":  26.51,
+                       "duration_seconds":  4.01,
+                       "camera_movement":  "gentle overhead drift"
+                   },
+                   {
+                       "number":  4,
+                       "section":  "Verse 1",
+                       "lyric_anchor":  "మెయిల్ రాసి దాచేశా",
+                       "narrative_purpose":  "Show the unsent message without invented recipient",
+                       "emotion":  "avoidance",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "over-shoulder medium",
+                       "lighting_palette":  "screen glow with cool daylight",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. He closes a laptop with a drafted email on its screen, interface entirely blurred and unreadable; his shoulders hold tension. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: over-shoulder medium. Lighting: screen glow with cool daylight.",
+                       "start_seconds":  26.51,
+                       "end_seconds":  30.04,
+                       "duration_seconds":  3.53,
+                       "camera_movement":  "slow pull back"
+                   },
+                   {
+                       "number":  5,
+                       "section":  "Pre-Chorus",
+                       "lyric_anchor":  "టీ కూడా చల్లారింది / బస్సు కూడా వెళ్లిపోయింది",
+                       "narrative_purpose":  "Externalize time lost to waiting",
+                       "emotion":  "quiet frustration",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "street",
+                       "framing":  "wide bus-stop view through tea steam",
+                       "lighting_palette":  "late morning dusty blue and amber",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. A departing local bus is far down the road; untouched tea cools in foreground and the narrator stands a beat too late. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same contemporary Telugu town street outside the room: bus stop, small tea stall and dusty pavement, ordinary local traffic; grounded and unexoticized. Framing: wide bus-stop view through tea steam. Lighting: late morning dusty blue and amber.",
+                       "start_seconds":  30.04,
+                       "end_seconds":  38.28,
+                       "duration_seconds":  8.24,
+                       "camera_movement":  "lateral track"
+                   },
+                   {
+                       "number":  6,
+                       "section":  "Chorus",
+                       "lyric_anchor":  "డిసెంబరు దాకా / ఇంకెంత ఆగాలి?",
+                       "narrative_purpose":  "Turn delay into a visible choice",
+                       "emotion":  "impatience rising",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "street",
+                       "framing":  "low angle at curb",
+                       "lighting_palette":  "brighter sun, warm highlights",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. He steps away from the bus stop and starts walking with purpose; the bus is no longer the story. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same contemporary Telugu town street outside the room: bus stop, small tea stall and dusty pavement, ordinary local traffic; grounded and unexoticized. Framing: low angle at curb. Lighting: brighter sun, warm highlights.",
+                       "start_seconds":  38.28,
+                       "end_seconds":  41.98,
+                       "duration_seconds":  3.7,
+                       "camera_movement":  "forward tracking"
+                   },
+                   {
+                       "number":  7,
+                       "section":  "Chorus",
+                       "lyric_anchor":  "ఈ రోజు ఉండగా / రేపెందుకు కావాలి?",
+                       "narrative_purpose":  "Claim the present day",
+                       "emotion":  "first resolve",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "street",
+                       "framing":  "high wide at street crossing",
+                       "lighting_palette":  "sunlit ochre and petrol blue",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. The narrator crosses a busy ordinary intersection at the pedestrian break, decisive body motion against people moving around him. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same contemporary Telugu town street outside the room: bus stop, small tea stall and dusty pavement, ordinary local traffic; grounded and unexoticized. Framing: high wide at street crossing. Lighting: sunlit ochre and petrol blue.",
+                       "start_seconds":  41.98,
+                       "end_seconds":  45.65,
+                       "duration_seconds":  3.67,
+                       "camera_movement":  "high static wide"
+                   },
+                   {
+                       "number":  8,
+                       "section":  "Chorus",
+                       "lyric_anchor":  "తప్పైతే చూద్దాం / మళ్లీ నేర్చుకుందాం",
+                       "narrative_purpose":  "Make risk feel survivable",
+                       "emotion":  "practical courage",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "medium side profile at desk",
+                       "lighting_palette":  "balanced warm and cool",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. Back at the desk, he pulls the unfinished form into the light and straightens its creased corner; no triumphant pose. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: medium side profile at desk. Lighting: balanced warm and cool.",
+                       "start_seconds":  45.65,
+                       "end_seconds":  49.38,
+                       "duration_seconds":  3.73,
+                       "camera_movement":  "slow sideways slide"
+                   },
+                   {
+                       "number":  9,
+                       "section":  "Chorus",
+                       "lyric_anchor":  "డిసెంబరు దాకా / ఇక ఆగను నేను",
+                       "narrative_purpose":  "First commitment without premature send",
+                       "emotion":  "momentum",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "intimate close on hands",
+                       "lighting_palette":  "amber desk pool",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. He opens the laptop beside the completed form; one hand rests near the trackpad, the other opens a notebook, preparing rather than sending. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: intimate close on hands. Lighting: amber desk pool.",
+                       "start_seconds":  49.38,
+                       "end_seconds":  53.5,
+                       "duration_seconds":  4.12,
+                       "camera_movement":  "small push"
+                   },
+                   {
+                       "number":  10,
+                       "section":  "Instrumental",
+                       "lyric_anchor":  "guitar riff after first chorus",
+                       "narrative_purpose":  "Give the audience breathing room and reset spatial continuity",
+                       "emotion":  "forward energy",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "wide window silhouette",
+                       "lighting_palette":  "midday hard light softened by curtain",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. The room from the same doorway, curtain moving in a breeze; the narrator is seated at the desk, absorbed in revision, calendar behind him. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: wide window silhouette. Lighting: midday hard light softened by curtain.",
+                       "start_seconds":  53.5,
+                       "end_seconds":  61.25,
+                       "duration_seconds":  7.75,
+                       "camera_movement":  "slow pan"
+                   },
+                   {
+                       "number":  11,
+                       "section":  "Verse 2",
+                       "lyric_anchor":  "ఫోన్లో మెయిల్ తెరిచా / మళ్లీ ఒక్కసారి చదివా",
+                       "narrative_purpose":  "Move the draft to the phone",
+                       "emotion":  "focused doubt",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "over-shoulder close",
+                       "lighting_palette":  "cool phone glow in daylight",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. The phone shows a completely unreadable draft interface while he rereads it; his dark watch, overshirt and desk fixtures establish continuity. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: over-shoulder close. Lighting: cool phone glow in daylight.",
+                       "start_seconds":  61.25,
+                       "end_seconds":  68.01,
+                       "duration_seconds":  6.76,
+                       "camera_movement":  "tiny handheld sway"
+                   },
+                   {
+                       "number":  12,
+                       "section":  "Verse 2",
+                       "lyric_anchor":  "“ఏమైనా సరే” అనుకుని / సెండ్ మీద వేలు పెట్టా",
+                       "narrative_purpose":  "Hold the action at its threshold",
+                       "emotion":  "fear under resolve",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "macro hand and phone",
+                       "lighting_palette":  "narrow warm rim light",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. His thumb hovers over a blank luminous area on the phone, with no visible button text; the other hand grips the desk edge. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: macro hand and phone. Lighting: narrow warm rim light.",
+                       "start_seconds":  68.01,
+                       "end_seconds":  75.52,
+                       "duration_seconds":  7.51,
+                       "camera_movement":  "static tension"
+                   },
+                   {
+                       "number":  13,
+                       "section":  "Verse 2",
+                       "lyric_anchor":  "నిన్నటిదాకా ఎంత భయం / ఈ రోజు కూడా అంతే / కానీ భయం పోయేదాకా అక్కడే ఉండలేను",
+                       "narrative_purpose":  "Show courage alongside fear",
+                       "emotion":  "vulnerable determination",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "front medium close",
+                       "lighting_palette":  "soft neutral daylight",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. He lowers the phone for one breath, meeting his own reflection in the dark window; no tears, only a small exhale. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: front medium close. Lighting: soft neutral daylight.",
+                       "start_seconds":  75.52,
+                       "end_seconds":  84.37,
+                       "duration_seconds":  8.85,
+                       "camera_movement":  "subtle push"
+                   },
+                   {
+                       "number":  14,
+                       "section":  "Chorus",
+                       "lyric_anchor":  "డిసెంబరు దాకా / ఇంకెంత ఆగాలి?",
+                       "narrative_purpose":  "Return to the deadline with changed attitude",
+                       "emotion":  "resolve growing",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "low wide from calendar edge",
+                       "lighting_palette":  "red accent against brighter amber",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. Calendar foreground remains unchanged while the narrator stands behind it, now facing the desk rather than turning away. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: low wide from calendar edge. Lighting: red accent against brighter amber.",
+                       "start_seconds":  84.37,
+                       "end_seconds":  88.13,
+                       "duration_seconds":  3.76,
+                       "camera_movement":  "low lateral move"
+                   },
+                   {
+                       "number":  15,
+                       "section":  "Chorus",
+                       "lyric_anchor":  "ఈ రోజు ఉండగా / రేపెందుకు కావాలి?",
+                       "narrative_purpose":  "Make present time tangible",
+                       "emotion":  "urgent clarity",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "close detail on sunlight and hand",
+                       "lighting_palette":  "strong noon sun stripe",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. Sunlight advances across his open palm and the waiting phone on the same desk; his hand chooses to pick it up. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: close detail on sunlight and hand. Lighting: strong noon sun stripe.",
+                       "start_seconds":  88.13,
+                       "end_seconds":  91.74,
+                       "duration_seconds":  3.61,
+                       "camera_movement":  "slow light-motivated drift"
+                   },
+                   {
+                       "number":  16,
+                       "section":  "Chorus",
+                       "lyric_anchor":  "తప్పైతే చూద్దాం / మళ్లీ నేర్చుకుందాం / ఇక ఆగను నేను",
+                       "narrative_purpose":  "Commit to the act",
+                       "emotion":  "steadiness",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "medium three-quarter from window",
+                       "lighting_palette":  "warm natural fill",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. He sits upright and steadies the phone with both hands; the room remains perfectly ordinary, the decision entirely internal. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: medium three-quarter from window. Lighting: warm natural fill.",
+                       "start_seconds":  91.74,
+                       "end_seconds":  98.5,
+                       "duration_seconds":  6.76,
+                       "camera_movement":  "slow push"
+                   },
+                   {
+                       "number":  17,
+                       "section":  "Instrumental",
+                       "lyric_anchor":  "band break before bridge",
+                       "narrative_purpose":  "Create stop-time anticipation",
+                       "emotion":  "suspended breath",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "symmetrical wide",
+                       "lighting_palette":  "muted room tones, subdued light",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. Still room: curtain, tea tumbler, calendar, and seated narrator; no dramatic effects, his phone held just below frame center. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: symmetrical wide. Lighting: muted room tones, subdued light.",
+                       "start_seconds":  98.5,
+                       "end_seconds":  107.32,
+                       "duration_seconds":  8.82,
+                       "camera_movement":  "locked frame"
+                   },
+                   {
+                       "number":  18,
+                       "section":  "Bridge",
+                       "lyric_anchor":  "ఒకటి… రెండు…",
+                       "narrative_purpose":  "Count down through a physical pause",
+                       "emotion":  "held fear",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "extreme close on face and thumb",
+                       "lighting_palette":  "soft cheek light, shallow depth",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. A restrained blink and thumb suspended above the phone; phone screen out of focus, clockless silence implied. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: extreme close on face and thumb. Lighting: soft cheek light, shallow depth.",
+                       "start_seconds":  107.32,
+                       "end_seconds":  109.12,
+                       "duration_seconds":  1.8,
+                       "camera_movement":  "near-static close"
+                   },
+                   {
+                       "number":  19,
+                       "section":  "Bridge",
+                       "lyric_anchor":  "సెండ్ అయిపోయింది / గది అంతా అలాగే ఉంది",
+                       "narrative_purpose":  "Show the send and the unchanged room",
+                       "emotion":  "release",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "tight over-shoulder close on hands and phone",
+                       "lighting_palette":  "same light and props",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. At the exact send moment, the same narrator in indigo overshirt holds his phone at the same wooden desk; the index finger of his other hand visibly touches the lower screen. Screen is blank and unreadable, with no invented message or reply. Same steel tea tumbler, pale green wall, barred window, cream curtain and red-circled calendar appear softly behind him. Natural unchanged room light, restrained action, no text, logos, or watermark.",
+                       "start_seconds":  109.12,
+                       "end_seconds":  112.93,
+                       "duration_seconds":  3.81,
+                       "camera_movement":  "brief decisive close-up, then cut to unchanged room"
+                   },
+                   {
+                       "number":  20,
+                       "section":  "Bridge",
+                       "lyric_anchor":  "నాలో మాత్రం హాయిగా ఉంది",
+                       "narrative_purpose":  "Show relief as a small bodily shift",
+                       "emotion":  "unforced relief",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "medium from behind shoulder",
+                       "lighting_palette":  "soft warm window spill",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. He sets the phone face down, unclenches his shoulders and leans back a little; a faint private smile, no response notification. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: medium from behind shoulder. Lighting: soft warm window spill.",
+                       "start_seconds":  112.93,
+                       "end_seconds":  121.18,
+                       "duration_seconds":  8.25,
+                       "camera_movement":  "gentle pull back"
+                   },
+                   {
+                       "number":  21,
+                       "section":  "Final Chorus",
+                       "lyric_anchor":  "డిసెంబరు దాకా / ఆగనక్కర్లేదు",
+                       "narrative_purpose":  "Replace deadline pressure with movement",
+                       "emotion":  "freedom",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "street",
+                       "framing":  "wide walking view",
+                       "lighting_palette":  "warm late afternoon",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. He leaves the room and walks into the ordinary street in the same clothes, unhurried and open posture, sun crossing the pavement. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same contemporary Telugu town street outside the room: bus stop, small tea stall and dusty pavement, ordinary local traffic; grounded and unexoticized. Framing: wide walking view. Lighting: warm late afternoon.",
+                       "start_seconds":  121.18,
+                       "end_seconds":  131.96,
+                       "duration_seconds":  10.78,
+                       "camera_movement":  "side tracking"
+                   },
+                   {
+                       "number":  22,
+                       "section":  "Final Chorus",
+                       "lyric_anchor":  "జవాబు రాకున్నా / ఈ రోజు నాది",
+                       "narrative_purpose":  "Honor action without requiring an answer",
+                       "emotion":  "self-possession",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "street",
+                       "framing":  "medium through tea stall foreground",
+                       "lighting_palette":  "amber tea steam",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. At the small tea stall he drinks fresh tea while the phone stays face down on the table; no incoming reply is shown. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same contemporary Telugu town street outside the room: bus stop, small tea stall and dusty pavement, ordinary local traffic; grounded and unexoticized. Framing: medium through tea stall foreground. Lighting: amber tea steam.",
+                       "start_seconds":  131.96,
+                       "end_seconds":  139.51,
+                       "duration_seconds":  7.55,
+                       "camera_movement":  "slow lateral"
+                   },
+                   {
+                       "number":  23,
+                       "section":  "Final Chorus",
+                       "lyric_anchor":  "తప్పైతే చూద్దాం / మళ్లీ నేర్చుకుందాం / క్యాలెండర్ మీద",
+                       "narrative_purpose":  "Return to the object with a new meaning",
+                       "emotion":  "acceptance",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "overhead calendar and hands",
+                       "lighting_palette":  "soft evening gold",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. Back in the same room, his hands lift the calendar sheet with the red circle; leave the mark and date illegible, show the choice to move beyond it. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: overhead calendar and hands. Lighting: soft evening gold.",
+                       "start_seconds":  139.51,
+                       "end_seconds":  146,
+                       "duration_seconds":  6.49,
+                       "camera_movement":  "overhead tilt"
+                   },
+                   {
+                       "number":  24,
+                       "section":  "Final Chorus / Outro",
+                       "lyric_anchor":  "ఎర్ర గీత తీసేశా / instrumental guitar riff",
+                       "narrative_purpose":  "Resolve the motif without claiming external success",
+                       "emotion":  "quiet exhilaration",
+                       "characters":  [
+                                          "narrator"
+                                      ],
+                       "environment":  "room",
+                       "framing":  "wide from window toward doorway",
+                       "lighting_palette":  "gold fading into blue evening",
+                       "image_prompt":  "Photorealistic contemporary Telugu indie-rock music-video still, 16:9 widescreen, intended 1920x1080 output. Natural anatomy, expressive but restrained body language, tactile everyday details, cinematic depth, no captions, readable text, logos or watermarks. The circled calendar sheet has been removed and set aside; the narrator opens the window, then exits the room. Phone remains face down, no answer visible. Same narrator throughout: Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard; faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch. No wardrobe or facial changes within the same day. Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing. Framing: wide from window toward doorway. Lighting: gold fading into blue evening.",
+                       "start_seconds":  146,
+                       "end_seconds":  166.76,
+                       "duration_seconds":  20.76,
+                       "camera_movement":  "slow pull toward open window"
+                   }
+               ]
+}

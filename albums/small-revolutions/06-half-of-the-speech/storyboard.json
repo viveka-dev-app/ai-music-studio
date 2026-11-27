@@ -1,0 +1,480 @@
+{
+  "audio": "output/Half of the Speech.wav",
+  "duration_seconds": 229.96,
+  "timing_source": "Measured PCM WAV duration; LRC vocal anchors; other cuts are directorial estimates, not beat-detected",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "felt piano",
+      "narrative_purpose": "Introduce the unfinished tribute",
+      "emotion": "anticipation",
+      "characters": [],
+      "environment": "hall",
+      "framing": "wide from empty doorway",
+      "lighting_palette": "soft late-afternoon gold",
+      "image_prompt": "The quiet hall before guests settle: one too-high tabletop microphone, a small wrapped box and a folded sheet on the walnut table; empty chairs make space for the coming speech. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity:  Camera: wide from empty doorway. Lighting and palette: soft late-afternoon gold. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow doorway push",
+      "start_seconds": 0,
+      "end_seconds": 13.6,
+      "duration_seconds": 13.6,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "silver watch / checked if it was working",
+      "narrative_purpose": "Reveal the father's modest reaction",
+      "emotion": "bashful warmth",
+      "characters": [
+        "father"
+      ],
+      "environment": "hall",
+      "framing": "intimate hands and face medium",
+      "lighting_palette": "warm window side light",
+      "image_prompt": "The father checks the new silver watch on his left wrist, then looks back at the little presentation box, uncertain where to put it; no showy celebration. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: intimate hands and face medium. Lighting and palette: warm window side light. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "gentle lateral slide",
+      "start_seconds": 13.6,
+      "end_seconds": 22.14,
+      "duration_seconds": 8.54,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "little box / three jokes on paper",
+      "narrative_purpose": "Join two forms of awkward affection",
+      "emotion": "affectionate nerves",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "hall",
+      "framing": "over-shoulder tabletop detail",
+      "lighting_palette": "cream and walnut",
+      "image_prompt": "From behind the daughter's shoulder, the father holds the little box while her folded speech lies in foreground with all marks illegible; the two share the table without posing. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: over-shoulder tabletop detail. Lighting and palette: cream and walnut. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow rack focus",
+      "start_seconds": 22.14,
+      "end_seconds": 29.53,
+      "duration_seconds": 7.39,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "everybody faced the table / microphone too high",
+      "narrative_purpose": "Put her in the room's gentle pressure",
+      "emotion": "self-consciousness",
+      "characters": [
+        "daughter",
+        "father",
+        "guests"
+      ],
+      "environment": "hall",
+      "framing": "low wide from far end of table",
+      "lighting_palette": "muted daylight",
+      "image_prompt": "A few guests face the walnut table. The daughter stands beside the microphone, visibly too high for comfortable speaking, while her father sits nearby attentive, not expectant. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: low wide from far end of table. Lighting and palette: muted daylight. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow side dolly",
+      "start_seconds": 29.53,
+      "end_seconds": 39.36,
+      "duration_seconds": 9.83,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 5,
+      "section": "Pre-chorus",
+      "lyric_anchor": "first few lines / years and miles / smiled",
+      "narrative_purpose": "Turn the formal occasion into a private exchange",
+      "emotion": "recognition",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "hall",
+      "framing": "daughter foreground, father in focus",
+      "lighting_palette": "soft face-level window light",
+      "image_prompt": "The daughter lowers her prepared sheet mid-sentence; beyond her shoulder her father offers a small familiar smile across the crowded room. Guests recede into soft focus. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: daughter foreground, father in focus. Lighting and palette: soft face-level window light. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "subtle push toward father",
+      "start_seconds": 39.36,
+      "end_seconds": 47.8,
+      "duration_seconds": 8.44,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 6,
+      "section": "Pre-chorus",
+      "lyric_anchor": "like you did when I was nine",
+      "narrative_purpose": "Make the smile a lived memory",
+      "emotion": "safe remembrance",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "home",
+      "framing": "child-height doorway memory",
+      "lighting_palette": "warm early morning lamp",
+      "image_prompt": "Brief remembered morning: the father in dark work jacket bends to listen to his nine-year-old daughter in faded yellow cardigan at the familiar kitchen doorway; same restrained smile, never sentimental posing. Location continuity: The father's familiar compact house: pale sage kitchen, white ceramic sink, narrow wooden table, blue enamel lunch tin kept by the back door, kettle, worn photo album, simple curtains. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: child-height doorway memory. Lighting and palette: warm early morning lamp. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "gentle child-height drift",
+      "start_seconds": 47.8,
+      "end_seconds": 53.59,
+      "duration_seconds": 5.79,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 7,
+      "section": "Chorus 1",
+      "lyric_anchor": "I only said half / room was full / you heard me",
+      "narrative_purpose": "Show one listener within many",
+      "emotion": "vulnerability heard",
+      "characters": [
+        "daughter",
+        "father",
+        "guests"
+      ],
+      "environment": "hall",
+      "framing": "wide with long negative space",
+      "lighting_palette": "hushed gold and teal",
+      "image_prompt": "The daughter speaks plainly at the too-high microphone, speech sheet lowered at her side. Her father leans forward to listen; the room is full but the framing links only their eyes. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: wide with long negative space. Lighting and palette: hushed gold and teal. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow inward push",
+      "start_seconds": 53.59,
+      "end_seconds": 65.93,
+      "duration_seconds": 12.34,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 8,
+      "section": "Chorus 1",
+      "lyric_anchor": "came home tired / asked about my day / Sunday afternoon",
+      "narrative_purpose": "Give her chosen memory weight",
+      "emotion": "gratitude",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "home",
+      "framing": "medium kitchen threshold memory",
+      "lighting_palette": "pre-dawn blue turning to home amber",
+      "image_prompt": "Memory of the father coming home tired in dark work jacket, lunch tin in hand, pausing to listen to his young daughter's animated account at the narrow table; both natural and unposed. Location continuity: The father's familiar compact house: pale sage kitchen, white ceramic sink, narrow wooden table, blue enamel lunch tin kept by the back door, kettle, worn photo album, simple curtains. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: medium kitchen threshold memory. Lighting and palette: pre-dawn blue turning to home amber. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "gentle doorway track",
+      "start_seconds": 65.93,
+      "end_seconds": 75.1,
+      "duration_seconds": 9.17,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 9,
+      "section": "Instrumental",
+      "lyric_anchor": "after first chorus",
+      "narrative_purpose": "Let unsaid words breathe",
+      "emotion": "quiet release",
+      "characters": [
+        "daughter"
+      ],
+      "environment": "hall",
+      "framing": "overhead close-up of hands",
+      "lighting_palette": "warm table pool",
+      "image_prompt": "The daughter's hand folds the unspoken second half of the plain speech beneath the first half; no legible words, silver watch and ceramic cups softly present across the table. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Camera: overhead close-up of hands. Lighting and palette: warm table pool. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "small overhead drift",
+      "start_seconds": 75.1,
+      "end_seconds": 83.53,
+      "duration_seconds": 8.43,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 10,
+      "section": "Verse 2",
+      "lyric_anchor": "never liked a big fuss / washed your cup before work",
+      "narrative_purpose": "Observe the father's daily care",
+      "emotion": "respect",
+      "characters": [
+        "father"
+      ],
+      "environment": "home",
+      "framing": "side profile at kitchen sink",
+      "lighting_palette": "predawn cobalt and practical amber",
+      "image_prompt": "Earlier workday: father in dark jacket carefully washes his own ceramic cup at the white sink before sunrise, blue enamel lunch tin waiting by the door. No dramatic hardship cues. Location continuity: The father's familiar compact house: pale sage kitchen, white ceramic sink, narrow wooden table, blue enamel lunch tin kept by the back door, kettle, worn photo album, simple curtains. Character continuity: Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: side profile at kitchen sink. Lighting and palette: predawn cobalt and practical amber. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "restrained side dolly",
+      "start_seconds": 83.53,
+      "end_seconds": 96.0,
+      "duration_seconds": 12.47,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "no early bus / no lunch tin by door / all this time",
+      "narrative_purpose": "Show changed routine without a void cliché",
+      "emotion": "uncertain freedom",
+      "characters": [
+        "father"
+      ],
+      "environment": "home",
+      "framing": "wide from back door",
+      "lighting_palette": "cool morning natural light",
+      "image_prompt": "Present-day kitchen: the father in pale blue checked shirt stands by the back door, the familiar lunch tin now on a shelf rather than ready to go; he notices the open morning and rests a hand on the doorframe. Location continuity: The father's familiar compact house: pale sage kitchen, white ceramic sink, narrow wooden table, blue enamel lunch tin kept by the back door, kettle, worn photo album, simple curtains. Character continuity: Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: wide from back door. Lighting and palette: cool morning natural light. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow pull back",
+      "start_seconds": 96.0,
+      "end_seconds": 105.93,
+      "duration_seconds": 9.93,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 12,
+      "section": "Chorus 2",
+      "lyric_anchor": "I only said half / room was full",
+      "narrative_purpose": "Return to the shared moment with a new angle",
+      "emotion": "steadier tenderness",
+      "characters": [
+        "daughter",
+        "father",
+        "guests"
+      ],
+      "environment": "hall",
+      "framing": "profile two-shot across table",
+      "lighting_palette": "soft cream daylight",
+      "image_prompt": "In profile across the walnut table, daughter and father exchange a brief look while the other guests continue to listen quietly. The microphone is now peripheral, the folded sheet in her hand. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: profile two-shot across table. Lighting and palette: soft cream daylight. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow arc",
+      "start_seconds": 105.93,
+      "end_seconds": 115.1,
+      "duration_seconds": 9.17,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 13,
+      "section": "Chorus 2",
+      "lyric_anchor": "came home tired / still asked about my day",
+      "narrative_purpose": "See the gesture from the child's perspective",
+      "emotion": "being seen",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "home",
+      "framing": "child-eye close medium memory",
+      "lighting_palette": "single amber kitchen lamp",
+      "image_prompt": "Nine-year-old daughter's eye-level view of her father sitting down despite fatigue, lunch tin set aside, giving her full attention across the familiar narrow table. Keep faces subtle and hands believable. Location continuity: The father's familiar compact house: pale sage kitchen, white ceramic sink, narrow wooden table, blue enamel lunch tin kept by the back door, kettle, worn photo album, simple curtains. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: child-eye close medium memory. Lighting and palette: single amber kitchen lamp. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "small push toward father",
+      "start_seconds": 115.1,
+      "end_seconds": 123.53,
+      "duration_seconds": 8.43,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 14,
+      "section": "Chorus 2 to instrumental",
+      "lyric_anchor": "other half / Sunday afternoon",
+      "narrative_purpose": "Turn deferred words into anticipation",
+      "emotion": "hopeful quiet",
+      "characters": [
+        "daughter"
+      ],
+      "environment": "home",
+      "framing": "still-life with partial human presence",
+      "lighting_palette": "calm afternoon preview",
+      "image_prompt": "At the familiar table, an old photo album is closed beside a kettle and two mismatched cups; adult daughter's teal sleeve enters frame to touch the album. This is a preview of Sunday, not a new occasion. Location continuity: The father's familiar compact house: pale sage kitchen, white ceramic sink, narrow wooden table, blue enamel lunch tin kept by the back door, kettle, worn photo album, simple curtains. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Camera: still-life with partial human presence. Lighting and palette: calm afternoon preview. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow tabletop slide",
+      "start_seconds": 123.53,
+      "end_seconds": 135.71,
+      "duration_seconds": 12.18,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 15,
+      "section": "Instrumental lead-in",
+      "lyric_anchor": "toward bridge strings",
+      "narrative_purpose": "Create a breath before imagined conversation",
+      "emotion": "openness",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "Sunday",
+      "framing": "wide through kitchen doorway",
+      "lighting_palette": "clear Sunday daylight",
+      "image_prompt": "At the same compact house on a quiet Sunday, the daughter sets her canvas bag down while her father fills the kettle. Both occupy separate parts of one modest, sunlit room; no embrace staged for camera. Location continuity: The same compact home in afternoon daylight, with the narrow table, strong tea in mismatched ceramic cups and the old photo album. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: wide through kitchen doorway. Lighting and palette: clear Sunday daylight. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "gentle doorway push",
+      "start_seconds": 135.71,
+      "end_seconds": 146.15,
+      "duration_seconds": 10.44,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 16,
+      "section": "Bridge",
+      "lyric_anchor": "old photo album / tea too strong",
+      "narrative_purpose": "Make the future ordinary and specific",
+      "emotion": "affection",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "Sunday",
+      "framing": "overhead table medium",
+      "lighting_palette": "soft window white and warm wood",
+      "image_prompt": "The old photo album opens between them; father pours tea that looks unusually dark into mismatched ceramic cups while daughter steadies the album. Photograph details are indistinct and contain no readable text. Location continuity: The same compact home in afternoon daylight, with the narrow table, strong tea in mismatched ceramic cups and the old photo album. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: overhead table medium. Lighting and palette: soft window white and warm wood. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow overhead descend",
+      "start_seconds": 146.15,
+      "end_seconds": 153.0,
+      "duration_seconds": 6.85,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 17,
+      "section": "Bridge",
+      "lyric_anchor": "mornings when the house was never calm",
+      "narrative_purpose": "Remember family life without inventing people",
+      "emotion": "fond amusement",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "Sunday",
+      "framing": "medium two-shot from sink",
+      "lighting_palette": "bright gentle daylight",
+      "image_prompt": "Father and daughter lean over an old album together, sharing a small laugh over a blurred family snapshot; the used cups and kettle sit in the familiar kitchen, with no new identifiable relatives depicted. Location continuity: The same compact home in afternoon daylight, with the narrow table, strong tea in mismatched ceramic cups and the old photo album. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: medium two-shot from sink. Lighting and palette: bright gentle daylight. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "subtle side move",
+      "start_seconds": 153.0,
+      "end_seconds": 160.72,
+      "duration_seconds": 7.72,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 18,
+      "section": "Final chorus",
+      "lyric_anchor": "I only said half / that's enough",
+      "narrative_purpose": "Let acceptance replace performance",
+      "emotion": "relief",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "hall",
+      "framing": "intimate face-level two-shot",
+      "lighting_palette": "soft late-day warmth",
+      "image_prompt": "Back at the retirement gathering, the daughter lowers her speech completely; her father gives a tiny accepting nod, as though 'that's enough.' Close and natural, no tears or applause. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: intimate face-level two-shot. Lighting and palette: soft late-day warmth. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow push in",
+      "start_seconds": 160.72,
+      "end_seconds": 166.33,
+      "duration_seconds": 5.61,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 19,
+      "section": "Final chorus",
+      "lyric_anchor": "took off your new watch / clear the cups",
+      "narrative_purpose": "Find the song's true emotional climax",
+      "emotion": "humble love",
+      "characters": [
+        "father"
+      ],
+      "environment": "hall",
+      "framing": "extreme close detail hands",
+      "lighting_palette": "silver glint in warm ambient light",
+      "image_prompt": "The father carefully removes the new silver watch from his left wrist and sets it beside the little box before reaching for used ceramic cups. Believable hand anatomy; no extra hands. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: extreme close detail hands. Lighting and palette: silver glint in warm ambient light. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "tiny lateral track",
+      "start_seconds": 166.33,
+      "end_seconds": 172.32,
+      "duration_seconds": 5.99,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 20,
+      "section": "Final chorus",
+      "lyric_anchor": "clear the cups / folded other half",
+      "narrative_purpose": "Show his nature continuing into retirement",
+      "emotion": "tender recognition",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "hall",
+      "framing": "wide from table end",
+      "lighting_palette": "warm room light deepening",
+      "image_prompt": "The father in rolled-sleeve checked shirt quietly stacks cups at the end of the gathering while daughter watches with a private smile and folds her speech. A few guests chat softly in background. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: wide from table end. Lighting and palette: warm room light deepening. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow pull back",
+      "start_seconds": 172.32,
+      "end_seconds": 178.93,
+      "duration_seconds": 6.61,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 21,
+      "section": "Final chorus",
+      "lyric_anchor": "put it in my bag / tell you slowly",
+      "narrative_purpose": "Carry the unsaid words forward",
+      "emotion": "unhurried promise",
+      "characters": [
+        "daughter"
+      ],
+      "environment": "hall",
+      "framing": "bag and hand close-up",
+      "lighting_palette": "warm cream with teal accent",
+      "image_prompt": "The daughter slips the half-folded, illegible speech into her worn canvas shoulder bag; father and emptying hall only soft shapes beyond. The gesture is gentle, not final. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Camera: bag and hand close-up. Lighting and palette: warm cream with teal accent. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow rack focus",
+      "start_seconds": 178.93,
+      "end_seconds": 186.5,
+      "duration_seconds": 7.57,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 22,
+      "section": "Outro",
+      "lyric_anchor": "piano and cello opening",
+      "narrative_purpose": "Leave the social room behind",
+      "emotion": "settling",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "hall",
+      "framing": "architectural wide from doorway",
+      "lighting_palette": "last soft window light",
+      "image_prompt": "After the gathering, daughter and father carry a few cups together past the same walnut table and empty chairs; the microphone stands unused, silver watch still beside its box. Location continuity: A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: architectural wide from doorway. Lighting and palette: last soft window light. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "slow backward dolly",
+      "start_seconds": 186.5,
+      "end_seconds": 200.0,
+      "duration_seconds": 13.5,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 23,
+      "section": "Outro",
+      "lyric_anchor": "instrumental continuation",
+      "narrative_purpose": "Give future conversation a place",
+      "emotion": "ease",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "Sunday",
+      "framing": "wide from kitchen window",
+      "lighting_palette": "natural Sunday afternoon",
+      "image_prompt": "On Sunday they sit at the narrow kitchen table with the album, strong tea and open window; their conversation is evident in attentive posture, not performative smiles. Same clothing and house. Location continuity: The same compact home in afternoon daylight, with the narrow table, strong tea in mismatched ceramic cups and the old photo album. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: wide from kitchen window. Lighting and palette: natural Sunday afternoon. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "unhurried lateral slide",
+      "start_seconds": 200.0,
+      "end_seconds": 215.0,
+      "duration_seconds": 15.0,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "piano and cello tail",
+      "narrative_purpose": "End with time shared rather than a completed speech",
+      "emotion": "peace",
+      "characters": [
+        "daughter",
+        "father"
+      ],
+      "environment": "Sunday",
+      "framing": "quiet rear wide",
+      "lighting_palette": "gentle diffuse afternoon",
+      "image_prompt": "From behind, father and daughter remain at the modest kitchen table, two cups and open album between them. Her canvas bag with the folded speech rests by the chair, unused; empty space and soft daylight allow the final note to linger. Location continuity: The same compact home in afternoon daylight, with the narrow table, strong tea in mismatched ceramic cups and the old photo album. Character continuity: The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan. Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups. Camera: quiet rear wide. Lighting and palette: gentle diffuse afternoon. Intimate observational chamber-pop film still, natural faces and hands, subtle film grain, lived-in textures, restrained emotion, 16:9 horizontal composition for a 1920x1080 music video. No readable writing, numbers, captions, logos, subtitles, collage, or watermark.",
+      "camera_movement": "locked hold with barely perceptible push",
+      "start_seconds": 215.0,
+      "end_seconds": 229.96,
+      "duration_seconds": 14.96,
+      "timing_note": "director estimate between LRC anchors"
+    }
+  ]
+}

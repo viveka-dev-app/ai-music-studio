@@ -1,0 +1,51 @@
+{
+  "title": "వీధిదీపం వెలిగేలోపు",
+  "language": "Telugu",
+  "theme": "A small act of self-direction within a familiar homeward walk",
+  "central_narrative": "A young woman revisits her changed neighborhood before six, notices what has disappeared, then deliberately takes a side lane and returns with a slightly larger sense of home.",
+  "narrator": "First-person young woman; the voice is amused and quietly confident, never lost or fleeing.",
+  "central_emotion": "Light, bittersweet curiosity becoming ease and agency",
+  "relationships": "Her mother is a remembered voice and a warm point of return, not an antagonist. Childhood friends are present only through traces around the tree and erased cricket marks.",
+  "emotion_arc": [
+    "playful recognition",
+    "brief wistfulness for changed places",
+    "curiosity",
+    "minor hesitation at the turning",
+    "unforced freedom",
+    "warm recognition of home"
+  ],
+  "cultural_context": "Contemporary Telugu neighborhood, everyday bakery-to-phone-shop turnover, cricket played against a roadside wall, small residential lanes, a familiar six o?clock family reminder. Avoid ceremonial or exotic details.",
+  "visual_style": "Poetic realism with documentary detail; tactile lived-in lane, restrained memory echoes, gentle indie-pop buoyancy. No fantasy, spectacle or exaggerated melodrama.",
+  "palette": "Late afternoon honey and soft white paint, muted teal shopfronts, dusty green tree shade; gradually deeper blue in the new lane and warm tungsten near home.",
+  "lighting": "One continuous late-afternoon-to-blue-hour progression; streetlight stays unlit until near the end.",
+  "motifs": [
+    "three erased cricket stripes",
+    "the old tree and empty meeting spot",
+    "left-turn threshold",
+    "unlit then lit streetlamp",
+    "homeward path and small detours"
+  ],
+  "beginning": "Establish the familiar street and changing landmarks.",
+  "development": "The narrator revisits the tree, smiles at a prohibitive sign, remembers her mother and notices the left lane.",
+  "climax": "She turns left and discovers the lane opens into another street.",
+  "resolution": "She understands the new route and walks home with relaxed certainty.",
+  "characters": {
+    "narrator": {
+      "identity": "Telugu woman, about 25, medium-brown skin, oval face, dark expressive eyes, small straight nose, black wavy shoulder-length hair parted slightly left, no heavy makeup",
+      "wardrobe": "faded indigo cotton kurta, off-white straight trousers, tan canvas shoulder bag, simple silver studs, flat brown sandals throughout",
+      "performance": "Natural slight smile and alert posture; no crying or theatrical poses"
+    },
+    "mother": {
+      "identity": "Telugu woman in her late 50s, medium-brown skin, dark hair with silver strands tied back; shown only as a brief memory or at home",
+      "wardrobe": "simple muted maroon cotton sari",
+      "relationship": "narrator?s mother"
+    }
+  },
+  "environments": {
+    "old_street": "Narrow contemporary Telugu neighborhood road with pale plastered wall, old broad neem tree, modest shops and left branch at a corner; preserve orientation across views.",
+    "former_bakery": "At the bend, a small shop now fitted with phone accessories; no legible branding.",
+    "new_lane": "Left-turn narrow residential lane with irregular stone paving, low compound walls, potted plants, wires overhead; opens into a second street.",
+    "home": "Simple lived-in family home along the original straight route; warm interior glow, visible only modestly."
+  },
+  "continuity_rule": "Built-in image generation used approved character and location frames as references for recurring shots. Identity still requires manual review; no model guarantees a perfect match."
+}

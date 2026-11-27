@@ -1,0 +1,83 @@
+.\.venv\Scripts\Activate.ps1
+python -m ai_music_studio doctor
+python -m ai_music_studio album generate albums\repati-ki-chirunama\album.yaml
+
+python -m ai_music_studio album resume albums\repati-ki-chirunama\album.yaml
+
+.\.venv\Scripts\python.exe .\lrc_to_ass.py `
+  --input ".\albums\repati-ki-chirunama\01-veedhideepam-veligelopu\output\వీధిదీపం వెలిగేలోపు.lrc" `
+  --output ".\albums\repati-ki-chirunama\01-veedhideepam-veligelopu\output\వీధిదీపం వెలిగేలోపు.ass" `
+  --language te `
+  --overwrite
+
+$track = ".\albums\repati-ki-chirunama\01-veedhideepam-veligelopu\output"
+
+ffmpeg `
+  -f lavfi -i "color=c=black:s=1920x1080:r=30" `
+  -i "$track\వీధిదీపం వెలిగేలోపు.wav" `
+  -vf "ass='$($track.Replace('\','/'))/వీధిదీపం వెలిగేలోపు.ass'" `
+  -c:v libx264 `
+  -preset medium `
+  -crf 18 `
+  -pix_fmt yuv420p `
+  -c:a aac `
+  -b:a 320k `
+  -shortest `
+  "$track\వీధిదీపం వెలిగేలోపు-test.mp4"
+
+python lrc_to_ass.py --input "lyrics.lrc" --output "minimal.ass" --theme minimal --overwrite
+
+python lrc_to_ass.py --input "lyrics.lrc" --output "cinematic.ass" --theme cinematic --presentation-mode cinematic --overwrite
+
+python lrc_to_ass.py --input "lyrics.lrc" --output "poetic.ass" --theme poetic --presentation-mode cinematic --overwrite
+
+    python lrc_to_ass.py --input "lyrics.lrc" --output "hero.ass" --theme hero --presentation-mode expressive --overwrite
+
+python lrc_to_ass.py --input "lyrics.lrc" --output "kinetic.ass" --theme kinetic --presentation-mode cinematic --overwrite
+
+.\.venv\Scripts\python.exe .\lrc_to_ass.py `
+  --input ".\albums\repati-ki-chirunama\01-veedhideepam-veligelopu\output\వీధిదీపం వెలిగేలోపు.lrc" `
+  --output ".\albums\repati-ki-chirunama\01-veedhideepam-veligelopu\output\వీధిదీపం వెలిగేలోపు.ass" `
+  --language te `
+  --theme hero `
+  --presentation-mode expressive `
+  --title "వీధిదీపం|వెలిగేలోపు" `
+  --
+  
+.\.venv\Scripts\python.exe .\lrc_to_ass.py `
+  --album ".\albums\small-revolutions" `
+  --language auto `
+  --theme hero `
+  --presentation-mode expressive `
+  --overwrite
+
+
+// Generate video
+$song = 'albums\repati-ki-chirunama\01-veedhideepam-veligelopu'
+$stem = 'వీధిదీపం వెలిగేలోపు'
+$audio = Join-Path $song "output\$stem.wav"
+$ass = (Join-Path $song "output\$stem.ass") -replace '\\', '/'
+$base = Join-Path $song 'output\cinematic-images.mp4'
+$final = Join-Path $song 'output\cinematic-with-lyrics.mp4'
+
+.\.venv\Scripts\python.exe -m ai_music_studio video $song --audio $audio --output $base
+ffmpeg -hide_banner -n -i $base -vf "ass='$ass'" -c:v libx264 -crf 18 -preset medium -c:a copy -movflags +faststart $final
+
+.\.venv\Scripts\python.exe -m ai_music_studio video albums/repati-ki-chirunama/01-veedhideepam-veligelopu
+
+.venv\Scripts\python.exe scripts\generate_album_images.py albums\small-revolutions
+
+
+python -m ai_music_studio youtube albums/small-revolutions/album.json `
+  --start-date 2026-12-01 --days-gap 4 --dry-run
+
+.\.venv\Scripts\python.exe -m ai_music_studio youtube-channel --expected "@KathaRaaga" --client-secrets "D:\Viveka\client_secret_490329046697-7b5mg94dg9t1jddfpuj6jdgd32hqpbf9.apps.googleusercontent.com.json" --token-file ".\.youtube-token-katharaaga.json" --reauthorize
+
+
+.\.venv\Scripts\python.exe -m ai_music_studio youtube .\albums\tholi-vaanalo\album.yaml --start-date 2027-01-15 --client-secrets "D:\Viveka\client_secret_490329046697-7b5mg94dg9t1jddfpuj6jdgd32hqpbf9.apps.googleusercontent.com.json" --token-file ".\.youtube-token-katharaaga.json" --channel-id UCBYwtmby1tbHENKf9SIXCmA
+
+.\.venv\Scripts\python.exe -m ai_music_studio youtube .\albums\repati-ki-chirunama\album.yaml --start-date 2026-11-23 --days-gap 4 --client-secrets "D:\Viveka\client_secret_490329046697-7b5mg94dg9t1jddfpuj6jdgd32hqpbf9.apps.googleusercontent.com.json" --token-file ".\.youtube-token-katharaaga.json" --channel-id UCBYwtmby1tbHENKf9SIXCmA
+
+.\.venv\Scripts\python.exe -m ai_music_studio youtube .\albums\small-revolutions\album.json --start-date 2026-11-25 --days-gap 4 --client-secrets "D:\Viveka\client_secret_490329046697-7b5mg94dg9t1jddfpuj6jdgd32hqpbf9.apps.googleusercontent.com.json" --token-file ".\.youtube-token-katharaaga.json" --channel-id UCBYwtmby1tbHENKf9SIXCmA
+
+python -m audio_analysis albums\tholi-vaanalo\nee-navve-na-lokam\output\song.wav -o features.json.gz --storage-format gzip

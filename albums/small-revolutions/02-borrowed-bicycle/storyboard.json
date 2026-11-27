@@ -1,0 +1,479 @@
+{
+  "audio": "output/Borrowed Bicycle.wav",
+  "duration_seconds": 158.0,
+  "audio_selection_status": "approved by user instruction; output/Borrowed Bicycle.wav is the final song",
+  "timing_source": "Measured PCM WAV duration; LRC lyric starts; editorial cuts and instrumental transitions estimated",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "bicycle bell and guitar",
+      "narrative_purpose": "Introduce the bell before its owner",
+      "emotion": "playful anticipation",
+      "characters": [],
+      "environment": "practice_lane",
+      "framing": "extreme close-up, low angle",
+      "lighting_palette": "soft afternoon silver and sky blue",
+      "image_prompt": "A still silver bicycle bell and cream grip in crisp focus, market lane softly receding behind it; no hand yet. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: . Camera: extreme close-up, low angle; believable anatomy and proportions. Lighting: soft afternoon silver and sky blue. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow push in",
+      "start_seconds": 0,
+      "end_seconds": 5.5,
+      "duration_seconds": 5.5,
+      "timing_note": "director estimate within instrumental section"
+    },
+    {
+      "number": 2,
+      "section": "Intro",
+      "lyric_anchor": "instrumental opening",
+      "narrative_purpose": "Establish the entire geography and the task ahead",
+      "emotion": "open possibility",
+      "characters": [
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "wide eye-level from market end",
+      "lighting_palette": "warm late afternoon",
+      "image_prompt": "Mina walks the small blue bicycle into the empty lane; bakery and corner visible far ahead, leaving room for Eli to enter. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: wide eye-level from market end; believable anatomy and proportions. Lighting: warm late afternoon. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "gentle lateral track",
+      "start_seconds": 5.5,
+      "end_seconds": 11.08,
+      "duration_seconds": 5.58,
+      "timing_note": "director estimate within instrumental section"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "My niece brought out her bicycle / You never learned to ride?",
+      "narrative_purpose": "Reveal the family dynamic and his secret",
+      "emotion": "affectionate embarrassment",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "two-shot medium, slightly off-axis",
+      "lighting_palette": "diffuse warm daylight",
+      "image_prompt": "Mina stands beside the too-low bicycle and looks up at Eli with candid curiosity; Eli gives a sheepish half-smile, one hand on a grip. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: two-shot medium, slightly off-axis; believable anatomy and proportions. Lighting: diffuse warm daylight. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "subtle push in",
+      "start_seconds": 11.08,
+      "end_seconds": 17.41,
+      "duration_seconds": 6.33,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "Don’t tell a soul / The road behind the market",
+      "narrative_purpose": "Turn the lane into a private classroom",
+      "emotion": "hesitant privacy",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "wide from behind a half-closed market shutter",
+      "lighting_palette": "muted cream and sage",
+      "image_prompt": "Through the shutter frame, Eli and Mina lead the bike onto the quiet road; the empty length of asphalt feels both safe and daunting. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: wide from behind a half-closed market shutter; believable anatomy and proportions. Lighting: muted cream and sage. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow pan right",
+      "start_seconds": 17.41,
+      "end_seconds": 24.6,
+      "duration_seconds": 7.19,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "I walked it with the handlebars",
+      "narrative_purpose": "Make awkward preparation tactile",
+      "emotion": "nervous concentration",
+      "characters": [
+        "Eli"
+      ],
+      "environment": "practice_lane",
+      "framing": "waist-height detail, three-quarter profile",
+      "lighting_palette": "warm light on metal",
+      "image_prompt": "Eli walks beside the small bicycle with both hands on the grips, low saddle near his hip, one foot stepping carefully around the pedal. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon. Camera: waist-height detail, three-quarter profile; believable anatomy and proportions. Lighting: warm light on metal. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "lateral track",
+      "start_seconds": 24.6,
+      "end_seconds": 29.42,
+      "duration_seconds": 4.82,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 6,
+      "section": "Chorus 1",
+      "lyric_anchor": "Don’t let go / Wait until I’m ready",
+      "narrative_purpose": "Begin the first attempt",
+      "emotion": "dependent courage",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "side-on full-body medium wide",
+      "lighting_palette": "sunlit patches and soft shadows",
+      "image_prompt": "Eli perches awkwardly on the low saddle, shoulders tense; Mina jogs behind with one hand firmly on the seat, both facing the distant corner. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: side-on full-body medium wide; believable anatomy and proportions. Lighting: sunlit patches and soft shadows. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "parallel track",
+      "start_seconds": 29.42,
+      "end_seconds": 35.34,
+      "duration_seconds": 5.92,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 7,
+      "section": "Chorus 1",
+      "lyric_anchor": "Look up / held the seat behind me",
+      "narrative_purpose": "Show trust in a precise gesture",
+      "emotion": "tentative focus",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "close detail from rear quarter",
+      "lighting_palette": "muted blue and mustard",
+      "image_prompt": "Mina’s small hand steadies the back of the bicycle saddle while Eli’s hands hold the cream grips; his head begins to lift toward the road. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: close detail from rear quarter; believable anatomy and proportions. Lighting: muted blue and mustard. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow tilt up",
+      "start_seconds": 35.34,
+      "end_seconds": 42.28,
+      "duration_seconds": 6.94,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 8,
+      "section": "Chorus 1",
+      "lyric_anchor": "Then I turned and saw her laughing / She had let go",
+      "narrative_purpose": "Reveal the first unsupported glide",
+      "emotion": "astonishment becoming delight",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "wide three-quarter front, strong depth",
+      "lighting_palette": "brightening afternoon",
+      "image_prompt": "Eli rides several metres ahead with both feet on pedals and glances back only slightly; Mina stands farther behind laughing, her empty hand still raised, clear air between them. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: wide three-quarter front, strong depth; believable anatomy and proportions. Lighting: brightening afternoon. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "pull out",
+      "start_seconds": 42.28,
+      "end_seconds": 49.5,
+      "duration_seconds": 7.22,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 9,
+      "section": "Instrumental break",
+      "lyric_anchor": "bell and guitar between choruses",
+      "narrative_purpose": "Let the discovery breathe without replaying it",
+      "emotion": "buoyant surprise",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "high wide showing separate shadows",
+      "lighting_palette": "gold light on patched asphalt",
+      "image_prompt": "Two elongated shadows on the asphalt: bicycle and Eli moving ahead, Mina running behind; real figures remain small at the frame edge. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: high wide showing separate shadows; believable anatomy and proportions. Lighting: gold light on patched asphalt. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow overhead drift",
+      "start_seconds": 49.5,
+      "end_seconds": 56.13,
+      "duration_seconds": 6.63,
+      "timing_note": "director estimate within instrumental section"
+    },
+    {
+      "number": 10,
+      "section": "Verse 2",
+      "lyric_anchor": "I nearly hit a dustbin / foot back down",
+      "narrative_purpose": "Show an ordinary, survivable wobble",
+      "emotion": "comic alarm",
+      "characters": [
+        "Eli"
+      ],
+      "environment": "practice_lane",
+      "framing": "low front three-quarter action frame",
+      "lighting_palette": "harder daylight on green bin",
+      "image_prompt": "The blue bicycle leans toward the single green dustbin; Eli plants one tan shoe on the asphalt, still upright, eyes wide but safe. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon. Camera: low front three-quarter action frame; believable anatomy and proportions. Lighting: harder daylight on green bin. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "quick restrained push",
+      "start_seconds": 56.13,
+      "end_seconds": 62.8,
+      "duration_seconds": 6.67,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "A man outside the bakery / pretended not to turn around",
+      "narrative_purpose": "Externalize the fear of being watched",
+      "emotion": "self-conscious humor",
+      "characters": [
+        "Eli",
+        "bakery_man"
+      ],
+      "environment": "bakery_corner",
+      "framing": "layered medium through bakery window",
+      "lighting_palette": "ochre awning, warm interior",
+      "image_prompt": "Eli pauses with the bike in foreground; through the bakery window the apron-wearing man deliberately keeps his gaze on his work while his posture gives away curiosity. Location continuity: same corner bakery with ochre awning, broad window, flour-dusted counter and a man in a pale apron; its position at the far end of the practice lane stays fixed. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Middle-aged bakery worker with short graying hair and pale apron; a minor background presence.. Camera: layered medium through bakery window; believable anatomy and proportions. Lighting: ochre awning, warm interior. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow side slide",
+      "start_seconds": 62.8,
+      "end_seconds": 69.51,
+      "duration_seconds": 6.71,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "Try the corner / That’s much too far",
+      "narrative_purpose": "Make a tiny distance feel enormous",
+      "emotion": "doubt",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "long lens down lane, corner distant",
+      "lighting_palette": "slightly flatter light",
+      "image_prompt": "Mina points toward the bakery corner from beside Eli; the lane compresses toward that ordinary turn while Eli measures it with a doubtful look. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: long lens down lane, corner distant; believable anatomy and proportions. Lighting: slightly flatter light. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow push toward corner",
+      "start_seconds": 69.51,
+      "end_seconds": 74.39,
+      "duration_seconds": 4.88,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "scraped-up knees / That’s how you start",
+      "narrative_purpose": "Give the niece authority without sentimentality",
+      "emotion": "practical tenderness",
+      "characters": [
+        "Mina",
+        "Eli"
+      ],
+      "environment": "practice_lane",
+      "framing": "knee-height intimate two-shot",
+      "lighting_palette": "soft sun grazing skin",
+      "image_prompt": "Mina points matter-of-factly at old small scrapes on both knees, smiling lightly; Eli crouches beside the bike to listen, no fresh fall or tears. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon. Camera: knee-height intimate two-shot; believable anatomy and proportions. Lighting: soft sun grazing skin. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "gentle tilt up",
+      "start_seconds": 74.39,
+      "end_seconds": 80.32,
+      "duration_seconds": 5.93,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 14,
+      "section": "Chorus 2",
+      "lyric_anchor": "Don’t let go / held the seat behind me",
+      "narrative_purpose": "Repeat the support with changed resolve",
+      "emotion": "renewed effort",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "rear medium with road centered",
+      "lighting_palette": "warm amber side light",
+      "image_prompt": "Eli starts again, back straighter; Mina gives the low saddle a brief steadying push, the bakery corner aligned ahead. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: rear medium with road centered; believable anatomy and proportions. Lighting: warm amber side light. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "following track",
+      "start_seconds": 80.32,
+      "end_seconds": 87.32,
+      "duration_seconds": 7.0,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 15,
+      "section": "Chorus 2",
+      "lyric_anchor": "I called across the road / she had let go",
+      "narrative_purpose": "Show the repeat as progress, not a duplicate image",
+      "emotion": "growing trust",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "profile wide across lane",
+      "lighting_palette": "clearer late-afternoon light",
+      "image_prompt": "Eli cycles alone across the open lane from left to right; Mina runs well behind, laughing without touching the bicycle. The gap is larger than before. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: profile wide across lane; believable anatomy and proportions. Lighting: clearer late-afternoon light. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "lateral track right",
+      "start_seconds": 87.32,
+      "end_seconds": 94.5,
+      "duration_seconds": 7.18,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 16,
+      "section": "Instrumental break",
+      "lyric_anchor": "music after second chorus",
+      "narrative_purpose": "Allow a small victory and reset",
+      "emotion": "breathless amusement",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "bakery_corner",
+      "framing": "intimate medium at curb level",
+      "lighting_palette": "warm reflected bakery light",
+      "image_prompt": "Eli stops near the bakery curb, one foot down, laughing quietly at himself; Mina catches up and they exchange a look, bike between them. Location continuity: same corner bakery with ochre awning, broad window, flour-dusted counter and a man in a pale apron; its position at the far end of the practice lane stays fixed. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: intimate medium at curb level; believable anatomy and proportions. Lighting: warm reflected bakery light. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow pull out",
+      "start_seconds": 94.5,
+      "end_seconds": 101.7,
+      "duration_seconds": 7.2,
+      "timing_note": "director estimate within instrumental section"
+    },
+    {
+      "number": 17,
+      "section": "Bridge",
+      "lyric_anchor": "I thought the hard part was falling / everyone seeing me try",
+      "narrative_purpose": "Turn inward as drums drop out",
+      "emotion": "exposed vulnerability",
+      "characters": [
+        "Eli"
+      ],
+      "environment": "practice_lane",
+      "framing": "static close-up through bicycle wheel",
+      "lighting_palette": "muted, quiet side light",
+      "image_prompt": "Eli’s face seen through the real spokes of the stationary blue front wheel; behind him the lane is empty, expression thoughtful rather than distressed. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon. Camera: static close-up through bicycle wheel; believable anatomy and proportions. Lighting: muted, quiet side light. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "very slow push in",
+      "start_seconds": 101.7,
+      "end_seconds": 110.7,
+      "duration_seconds": 9.0,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 18,
+      "section": "Bridge",
+      "lyric_anchor": "hard part was believing / learn at thirty-five",
+      "narrative_purpose": "Show the internal decision as a physical one",
+      "emotion": "private self-belief",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "tight low detail on foot and pedal",
+      "lighting_palette": "soft returning warmth",
+      "image_prompt": "Eli deliberately lifts his tan shoe from the ground onto the pedal; Mina waits beside the bike, hands at her sides, leaving the choice to him. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: tight low detail on foot and pedal; believable anatomy and proportions. Lighting: soft returning warmth. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow tilt up",
+      "start_seconds": 110.7,
+      "end_seconds": 121.61,
+      "duration_seconds": 10.91,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 19,
+      "section": "Final chorus",
+      "lyric_anchor": "You can let go / getting steady",
+      "narrative_purpose": "Reverse the chorus’s meaning",
+      "emotion": "earned permission",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "front three-quarter medium",
+      "lighting_palette": "clean bright gold",
+      "image_prompt": "Eli rides toward the corner with level gaze and relaxed shoulders; Mina’s hand has just opened away from the saddle, no contact. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: front three-quarter medium; believable anatomy and proportions. Lighting: clean bright gold. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "tracking backward",
+      "start_seconds": 121.61,
+      "end_seconds": 127.59,
+      "duration_seconds": 5.98,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 20,
+      "section": "Final chorus",
+      "lyric_anchor": "Look up / ran along beside me",
+      "narrative_purpose": "Place niece beside him as equal companion",
+      "emotion": "shared joy",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "practice_lane",
+      "framing": "side-on wide, both in motion",
+      "lighting_palette": "open warm daylight",
+      "image_prompt": "Eli pedals steadily while Mina runs beside him at a safe distance, their matching pace playful and natural, low market wall streaking gently behind. Location continuity: one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: side-on wide, both in motion; believable anatomy and proportions. Lighting: open warm daylight. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "parallel track",
+      "start_seconds": 127.59,
+      "end_seconds": 132.6,
+      "duration_seconds": 5.01,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 21,
+      "section": "Final chorus",
+      "lyric_anchor": "shopfronts started flying by",
+      "narrative_purpose": "Cross the previously feared corner",
+      "emotion": "release",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "market_exit",
+      "framing": "wide view from beyond bakery corner",
+      "lighting_palette": "bright sun, restrained color",
+      "image_prompt": "Eli rounds the bakery corner on the blue bicycle into the short row of ordinary shopfronts; Mina follows on foot from the lane, all geography consistent. Location continuity: Same lane opening onto a slightly wider row of modest shopfronts beyond the bakery corner; no readable signs.. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: wide view from beyond bakery corner; believable anatomy and proportions. Lighting: bright sun, restrained color. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "wide pan following turn",
+      "start_seconds": 132.6,
+      "end_seconds": 137.1,
+      "duration_seconds": 4.5,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 22,
+      "section": "Final chorus into outro",
+      "lyric_anchor": "rang the little silver bell / tried it one more time",
+      "narrative_purpose": "Make a small object the triumph",
+      "emotion": "unshowy exhilaration",
+      "characters": [
+        "Eli"
+      ],
+      "environment": "market_exit",
+      "framing": "handlebar close-up with road depth",
+      "lighting_palette": "silver glint, blue and ochre",
+      "image_prompt": "Eli’s thumb presses the silver bell on the right handlebar while his other hand stays on the grip; open road beyond, natural hand anatomy. Location continuity: Same lane opening onto a slightly wider row of modest shopfronts beyond the bakery corner; no readable signs.. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon. Camera: handlebar close-up with road depth; believable anatomy and proportions. Lighting: silver glint, blue and ochre. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "subtle push in",
+      "start_seconds": 137.1,
+      "end_seconds": 145,
+      "duration_seconds": 7.9,
+      "timing_note": "LRC lyric anchor; editorial cut estimate"
+    },
+    {
+      "number": 23,
+      "section": "Outro",
+      "lyric_anchor": "bell and bass",
+      "narrative_purpose": "Hold the achievement without a victory pose",
+      "emotion": "easy momentum",
+      "characters": [
+        "Eli",
+        "Mina"
+      ],
+      "environment": "market_exit",
+      "framing": "high wide, long perspective",
+      "lighting_palette": "late afternoon glow without sunset",
+      "image_prompt": "Eli rides farther down the same modest shopfront row; Mina walks behind near the corner, both small in the full neighborhood, no crowds or spectacle. Location continuity: Same lane opening onto a slightly wider row of modest shopfronts beyond the bakery corner; no readable signs.. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult. Camera: high wide, long perspective; believable anatomy and proportions. Lighting: late afternoon glow without sunset. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow crane up",
+      "start_seconds": 145,
+      "end_seconds": 152,
+      "duration_seconds": 7,
+      "timing_note": "director estimate within instrumental section"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "final instrumental tail",
+      "narrative_purpose": "End on continuing possibility",
+      "emotion": "quiet confidence",
+      "characters": [
+        "Eli"
+      ],
+      "environment": "market_exit",
+      "framing": "rear wide with generous open road",
+      "lighting_palette": "clear warm afternoon",
+      "image_prompt": "Eli cycles away steadily on the too-small blue bicycle, back relaxed and both feet pedaling; the market lane and niece are now behind the camera, road continues beyond frame. Location continuity: Same lane opening onto a slightly wider row of modest shopfronts beyond the bakery corner; no readable signs.. Bicycle continuity: small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos. Character identity: Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon. Camera: rear wide with generous open road; believable anatomy and proportions. Lighting: clear warm afternoon. Warm observational indie-film photorealism, lived-in textures, subtle 35mm grain, horizontal 16:9 cinematic still with room for later motion crop. One coherent moment, restrained expressions. No text, signs with readable lettering, subtitles, logos, collage, or watermark.",
+      "camera_movement": "slow pull out",
+      "start_seconds": 152,
+      "end_seconds": 158,
+      "duration_seconds": 6,
+      "timing_note": "director estimate within instrumental section"
+    }
+  ]
+}

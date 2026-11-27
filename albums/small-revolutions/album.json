@@ -1,0 +1,219 @@
+{
+  "id": "small-revolutions",
+  "title": "Small Revolutions",
+  "language": "en",
+  "release_plan": "10 English-language songs; select one approved Suno master per track",
+  "theme": "Small decisions with unexpected emotional consequences",
+  "emotional_arc": "self-trust → play → honesty → boundaries → vulnerability → gratitude → attention → community → joy → quiet transformation",
+  "distribution": "20 total monthly downloads shared with 10 Telugu songs; do not auto-download candidates",
+  "artist": "KathaRaaga",
+  "track_count": 10,
+  "suno": {
+    "styles_per_track": 2,
+    "generation_requests_per_style": 1,
+    "candidates_per_request": 2,
+    "candidates_per_track": 4,
+    "download_only_approved_master": true
+  },
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Almost Said Yes",
+      "folder": "01-almost-said-yes",
+      "vocal": "Female",
+      "bpm_target": 116,
+      "key_suggestion": "D major",
+      "genre": "Indie synth-pop / dream pop",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nChoosing the life that fits over an impressive job offer.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Indie synth-pop / dream pop"
+        ],
+        "title": "Almost Said Yes | KathaRaaga"
+      }
+    },
+    {
+      "number": 2,
+      "title": "Borrowed Bicycle",
+      "folder": "02-borrowed-bicycle",
+      "vocal": "Male",
+      "bpm_target": 122,
+      "key_suggestion": "A Mixolydian",
+      "genre": "Jangle indie / folk-pop",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nLearning to ride a bicycle as an adult with help from a young niece.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Jangle indie / folk-pop"
+        ],
+        "title": "Borrowed Bicycle | KathaRaaga"
+      }
+    },
+    {
+      "number": 3,
+      "title": "Exit Interview",
+      "folder": "03-exit-interview",
+      "vocal": "Male",
+      "bpm_target": 126,
+      "key_suggestion": "E minor",
+      "genre": "Alternative rock / post-punk indie",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nSaying what needs to change in an exit interview.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Alternative rock / post-punk indie"
+        ],
+        "title": "Exit Interview | KathaRaaga"
+      }
+    },
+    {
+      "number": 4,
+      "title": "Leave the Group Chat",
+      "folder": "04-leave-the-group-chat",
+      "vocal": "Female",
+      "bpm_target": 94,
+      "key_suggestion": "F# minor",
+      "genre": "Minimal electronic dream pop",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nStepping away from a group chat whose jokes have turned cruel.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Minimal electronic dream pop"
+        ],
+        "title": "Leave the Group Chat | KathaRaaga"
+      }
+    },
+    {
+      "number": 5,
+      "title": "The Smallest Stage",
+      "folder": "05-the-smallest-stage",
+      "vocal": "Female",
+      "bpm_target": 78,
+      "key_suggestion": "G major",
+      "genre": "Intimate indie folk / chamber pop",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nFinding courage on a tiny open-mic stage.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Intimate indie folk / chamber pop"
+        ],
+        "title": "The Smallest Stage | KathaRaaga"
+      }
+    },
+    {
+      "number": 6,
+      "title": "Half of the Speech",
+      "folder": "06-half-of-the-speech",
+      "vocal": "Female",
+      "bpm_target": 82,
+      "key_suggestion": "C major / A minor color",
+      "genre": "Chamber pop / indie soul",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nLeaving a polished speech behind to speak honestly at her father's retirement.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Chamber pop / indie soul"
+        ],
+        "title": "Half of the Speech | KathaRaaga"
+      }
+    },
+    {
+      "number": 7,
+      "title": "One Day Offline",
+      "folder": "07-one-day-offline",
+      "vocal": "Male",
+      "bpm_target": 96,
+      "key_suggestion": "B Dorian",
+      "genre": "Trip-hop / indie electronica",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nNoticing the neighborhood again after a phone battery dies.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Trip-hop / indie electronica"
+        ],
+        "title": "One Day Offline | KathaRaaga"
+      }
+    },
+    {
+      "number": 8,
+      "title": "The Empty Shopfront",
+      "folder": "08-the-empty-shopfront",
+      "vocal": "Female/Male duet",
+      "bpm_target": 110,
+      "key_suggestion": "F major",
+      "genre": "Indie folk-electronica / alt-pop",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nTwo siblings turn an empty family shop into a creative room.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Indie folk-electronica / alt-pop"
+        ],
+        "title": "The Empty Shopfront | KathaRaaga"
+      }
+    },
+    {
+      "number": 9,
+      "title": "Someone Hit Record",
+      "folder": "09-someone-hit-record",
+      "vocal": "Male",
+      "bpm_target": 120,
+      "key_suggestion": "E major",
+      "genre": "Uplifting indie fusion / dance-rock",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nAn unplanned street performance becomes a shared moment.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Uplifting indie fusion / dance-rock"
+        ],
+        "title": "Someone Hit Record | KathaRaaga"
+      }
+    },
+    {
+      "number": 10,
+      "title": "Small Revolutions",
+      "folder": "10-small-revolutions",
+      "vocal": "Female/Male duet",
+      "bpm_target": 102,
+      "key_suggestion": "D major",
+      "genre": "Cinematic dream pop / indie rock finale",
+      "youtube": {
+        "selected": true,
+        "video": "video.mp4",
+        "description": "{song_title}\n\nTwo voices reflect on the ordinary choices that changed their lives.\n\nFrom the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.",
+        "tags": [
+          "Cinematic dream pop / indie rock finale"
+        ],
+        "title": "Small Revolutions | KathaRaaga"
+      }
+    }
+  ],
+  "youtube": {
+    "channel": "@KathaRaaga",
+    "playlist": {
+      "title": "Small Revolutions | KathaRaaga",
+      "description": "Songs from Small Revolutions by KathaRaaga.",
+      "privacy_status": "public"
+    },
+    "timezone": "Asia/Kolkata",
+    "publish_time": "18:00",
+    "category_id": "10",
+    "made_for_kids": false,
+    "contains_synthetic_media": true,
+    "tags": [
+      "KathaRaaga",
+      "Small Revolutions",
+      "English indie music",
+      "Human and AI collaboration"
+    ]
+  }
+}

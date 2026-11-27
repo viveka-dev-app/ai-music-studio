@@ -1,0 +1,38 @@
+ssh qi87qu16e7v2ar-64411717@ssh.runpod.io -i .\runpod-new
+
+// After setup_acestep.sh successfull
+cd /workspace/ACE-Step-1.5
+
+uv run acestep --help
+
+
+// Find the nginx and edit 8001
+ grep -Rnl 'listen 8001' /etc/nginx/
+
+/etc/nginx/nginx.conf
+
+// after edit restart the nginx
+nginx -t && nginx -s reload
+
+// After above Step
+cd /workspace/ACE-Step-1.5
+
+export ACE_API_KEY="abcd1234efgh"
+export ACE_PASSWORD="abcd1234efgh"
+
+# Do not echo credentials or commit their real values.
+
+uv run acestep \
+  --server-name 0.0.0.0 \
+  --port 8002 \
+  --init_service true \
+  --config_path acestep-v15-turbo \
+  --lm_model_path acestep-5Hz-lm-1.7B \
+  --enable-api \
+  --api-key "$ACE_API_KEY" \
+  --auth-username studio \
+  --auth-password "$ACE_PASSWORD"
+
+
+// Template ID
+uuc79b5j3c

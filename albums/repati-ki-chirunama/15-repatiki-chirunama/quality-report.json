@@ -1,0 +1,285 @@
+{
+  "checked_at": "2026-11-20T11:13:16.642800+00:00",
+  "scenes": [
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-01.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "7251b22e5a0dd094bf34b84f23749147c81d2e884c2d43604b4fab10e1fe95ad",
+      "scene": 1
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-02.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "1d81ac9424c26d517f1a3ee0360e06d817b8a016cb8b86e82dc14263fa0cbac5",
+      "scene": 2
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-03.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "d6fb3852983066303269fb94ff283667ee6ddd01cc714a56b5658277003b4332",
+      "scene": 3
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-04.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ebdc7b71359945b80463978c1fde337818a044f6af665d03e2fb0cd216478663",
+      "scene": 4
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-05.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "047f416a2695b3c11d58b21d5421ff8f8156f1514e5fe0106c69387db426c342",
+      "scene": 5
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-06.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "cd4ca7c9274fb54df0da98ae251d1bcd3ed00f88cfbd4a6cbe63edef1c5f9e03",
+      "scene": 6
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-07.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e0d5915f6b9a750889704b8c3859d489345727ae08855d5f8b2d0d0d4056ed44",
+      "scene": 7
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-08.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "7dccda197d7d30c3f9b0039d90b9200513e597a9161677a58f4001c1788d0136",
+      "scene": 8
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-09.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "325afd2590d0758d7ebb817505b88714afc2e78f2741bddaea80fa862293cb58",
+      "scene": 9
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-10.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "bf61627df93933f35c4250846917add0b67036508aae5d80ca653b423c8b9146",
+      "scene": 10
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-11.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "c84645d61f1e312f4ab147a75721e002333b6ae6eb1337c2f6b2f8786b0e5122",
+      "scene": 11
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-12.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "60627d1cabcb3a0d86e19470b709ed623d9201a849aad17245e57777f5c2ca0d",
+      "scene": 12
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-13.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ddc49cfcdeb2269d8b6433afabec63b2f4618d0e41b424495baad9a9bf2078fb",
+      "scene": 13
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-14.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "75656aa94cea6fdc28dc561478f3a7c2e35eab70ac0c5007324338d4b696a6f3",
+      "scene": 14
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-15.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "25052e92a235eb81e56ea6a4482f2945f0fb30c00886c3c2e739b4b5caf69c69",
+      "scene": 15
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-16.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a5b82f56d952d06fa95ba337aca587d0a7b5f87a8be62c322fd1f8e0a524be85",
+      "scene": 16
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-17.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "fa16cf760c43fe22de2881e0dfda1aef5e6dfa3fc8937a2e1ed59018539c9651",
+      "scene": 17
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-18.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "88fec5db124c22a9ff2110a9d2ad9204ae6afb0afa517a3e821dd4392a90ea3e",
+      "scene": 18
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-19.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a93480d8a41fd141fca15d520e2563dfd1ab537abb7fe47b7904c38170aa6ca5",
+      "scene": 19
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-20.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "1666779e5b19ab34cc3a9fed0245bec1ba570291c0c404a4809576b2e3e9f286",
+      "scene": 20
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-21.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "f44ecc8c336688c71a5bea3e555915eef595585388e235afa1999cd11cbcaa60",
+      "scene": 21
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-22.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e48573bf1f8e9ee6904c482f221196f71eaab7274633732c1447e64ef465bd7d",
+      "scene": 22
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-23.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "b82324b92f5e60d9f651c39fe52ba37a1e856695553e9c0aa2e1f17ec8cf52ec",
+      "scene": 23
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-24.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "72bd51673c616c8acddd72ad9cc7aa9fb346540b9740077af8615210bcc961a8",
+      "scene": 24
+    }
+  ],
+  "passed": 24,
+  "manual_review_required": [],
+  "visual_review": {
+    "status": "completed",
+    "contact_sheet_reviewed": true,
+    "findings": [
+      "Scene 02 lettering removed in revised image",
+      "Scene 20 split-frame artifact replaced with a single map detail",
+      "24 scenes form a coherent progression; recurring characters and settings are reasonably consistent",
+      "No obvious anatomy defects or watermarks at contact-sheet scale"
+    ],
+    "limitations": [
+      "Fine visual artifacts may be missed at contact-sheet scale",
+      "Reference conditioning does not guarantee exact face identity"
+    ]
+  }
+}

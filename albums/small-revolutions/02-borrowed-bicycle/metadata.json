@@ -1,0 +1,27 @@
+{
+  "number": 2,
+  "title": "Borrowed Bicycle",
+  "language": "en",
+  "vocal": "Male",
+  "bpm_target": 122,
+  "key_suggestion": "A Mixolydian",
+  "genre": "Jangle indie / folk-pop",
+  "suno": {
+    "variant_a": "style_a.txt",
+    "variant_b": "style_b.txt",
+    "candidate_slots": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "selected_candidate": null,
+    "selected_suno_id": null,
+    "downloaded_master": null
+  },
+  "production_status": "video_rendered_review_pending",
+  "youtube": {
+    "selected": true,
+    "published": false
+  }
+}

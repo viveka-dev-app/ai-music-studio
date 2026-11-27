@@ -1,0 +1,36 @@
+{
+  "language": "Telugu",
+  "theme": "A small kindness on a ten-stop bus ride brightens a difficult day.",
+  "central_narrative": "A tired young office commuter misses the window seat, sits beside an older woman tending a small plant, and carries the woman’s unexpected blessing home.",
+  "narrator": "Female first-person Telugu vocal; visuals follow the young commuter.",
+  "emotion_arc": [
+    "workday fatigue",
+    "curiosity",
+    "gentle humor",
+    "unexpected affirmation",
+    "lingering warmth"
+  ],
+  "characters": {
+    "commuter": "Telugu woman, late 20s, medium brown skin, oval face, dark eyes, black hair in low braid, muted teal cotton kurta, navy dupatta, charcoal backpack.",
+    "older_woman": "Telugu woman about 60, medium brown skin, silver-black hair in low bun, small maroon bindi, faded indigo cotton sari with narrow cream border. Carries a tiny leafy plant in a plain terracotta pot."
+  },
+  "environments": [
+    "ordinary contemporary Hyderabad city bus with worn blue seats",
+    "busy roadside bus stop",
+    "contemporary office memory",
+    "modest Telugu home"
+  ],
+  "visual_style": "Photorealistic, candid 35mm urban short film; playful rhythm without exaggerated acting.",
+  "palette": "Late afternoon honey light, blue bus seats, muted teal and indigo clothing; warm practical home light at the end.",
+  "motifs": [
+    "tiny potted plant",
+    "sun patch through the bus window",
+    "adjacent seats",
+    "brief shared smiles"
+  ],
+  "beginning": "A tired commute and a missed window seat.",
+  "development": "Two strangers connect through attention to a plant.",
+  "climax": "The older woman wishes the young commuter growth too.",
+  "resolution": "The commuter carries the kind words home.",
+  "continuity_note": "The plant belongs to the older woman; the houseplant in the final frame is only a visual echo. Appearance consistency is prompt-based and requires human review."
+}

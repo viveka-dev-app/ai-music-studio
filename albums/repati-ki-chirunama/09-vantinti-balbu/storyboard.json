@@ -1,0 +1,423 @@
+{
+  "audio": "output/వంటింటి బల్బు.wav",
+  "duration_seconds": 176.76,
+  "timing_source": "Measured PCM WAV duration and LRC lyric starts; instrumental and intra-section cuts are editorial estimates",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "instrumental",
+      "narrative_purpose": "Establish the home and motif",
+      "emotion": "quiet expectancy",
+      "characters": [],
+      "environment": "home",
+      "framing": "wide from living-room doorway",
+      "lighting_palette": "amber bulb against blue darkness",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Empty kitchen glows beyond a dark living room; covered dinner waits on the wooden table. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide from living-room doorway. Lighting: amber bulb against blue darkness. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 0,
+      "end_seconds": 10.79,
+      "duration_seconds": 10.79,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "రాత్రి ఎనిమిదిన్నర / గేటు తాళం తీశా",
+      "narrative_purpose": "Arrive after a long day",
+      "emotion": "fatigue",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "apartment gate",
+      "framing": "wide exterior through gate bars",
+      "lighting_palette": "cool street light",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator opens the apartment gate at night, work bag low against his side. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide exterior through gate bars. Lighting: cool street light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 10.79,
+      "end_seconds": 15.55,
+      "duration_seconds": 4.76,
+      "camera_movement": "gentle track"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "లిఫ్ట్ మళ్లీ ఆగిపోయి / నాలుగు అంతస్తులు ఎక్కా",
+      "narrative_purpose": "Make effort tangible",
+      "emotion": "weariness",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "stairwell",
+      "framing": "low stairwell angle",
+      "lighting_palette": "muted green tube light",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Dark inactive lift beside narrator ascending concrete stairs with one hand on rail. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: low stairwell angle. Lighting: muted green tube light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 15.55,
+      "end_seconds": 25,
+      "duration_seconds": 9.45,
+      "camera_movement": "upward tilt"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "షూలు తీసి పెట్టా",
+      "narrative_purpose": "Cross into private space",
+      "emotion": "release",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "floor-level close-up",
+      "lighting_palette": "cool hall with warm kitchen spill",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Close detail of worn work shoes placed neatly just inside apartment door; narrator only from knees down. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: floor-level close-up. Lighting: cool hall with warm kitchen spill.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 25,
+      "end_seconds": 29.79,
+      "duration_seconds": 4.79,
+      "camera_movement": "locked detail"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "మాట్లాడే ఓపిక లేదు / వంటింట్లో గిన్నె మీద",
+      "narrative_purpose": "Show depleted energy meet care",
+      "emotion": "tired curiosity",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "medium from behind",
+      "lighting_palette": "amber kitchen beyond blue room",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator pauses at kitchen threshold, shoulders slumped, sees covered steel plate on table. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: medium from behind. Lighting: amber kitchen beyond blue room.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 29.79,
+      "end_seconds": 35.34,
+      "duration_seconds": 5.55,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 6,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "చిన్న కాగితం ఉంది / పెరుగు ఫ్రిజ్‌లో",
+      "narrative_purpose": "Discover first note",
+      "emotion": "small surprise",
+      "characters": [],
+      "environment": "home",
+      "framing": "overhead close-up",
+      "lighting_palette": "soft bulb reflection on steel",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. A small handwritten paper note rests on the steel dinner lid; writing deliberately blurred and unreadable. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: overhead close-up. Lighting: soft bulb reflection on steel. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 35.34,
+      "end_seconds": 39.63,
+      "duration_seconds": 4.29,
+      "camera_movement": "overhead drift"
+    },
+    {
+      "number": 7,
+      "section": "Chorus",
+      "lyric_anchor": "వంటింటి బల్బు / ఇంకా వెలుగుతోంది",
+      "narrative_purpose": "Let the light speak",
+      "emotion": "comfort",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "low angle wide",
+      "lighting_palette": "warm amber and deep blue",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. The lone exposed kitchen bulb glows above the waiting table, narrator a quiet silhouette in the doorway. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: low angle wide. Lighting: warm amber and deep blue.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 39.63,
+      "end_seconds": 44.34,
+      "duration_seconds": 4.71,
+      "camera_movement": "slow tilt"
+    },
+    {
+      "number": 8,
+      "section": "Chorus",
+      "lyric_anchor": "మాటేమీ చెప్పకుండా / అన్నం పెట్టి వెళ్లావు",
+      "narrative_purpose": "Reveal the meal as a gesture",
+      "emotion": "gratitude",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "intimate hand and plate close-up",
+      "lighting_palette": "warm reflective tungsten",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator lifts the steel lid to reveal simple rice, dal and vegetable curry arranged for him. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: intimate hand and plate close-up. Lighting: warm reflective tungsten.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 44.34,
+      "end_seconds": 50.94,
+      "duration_seconds": 6.6,
+      "camera_movement": "small push"
+    },
+    {
+      "number": 9,
+      "section": "Chorus",
+      "lyric_anchor": "ఈ రాత్రికి చాలు / ఇంతే నాకు చాలు",
+      "narrative_purpose": "Give emotional rest",
+      "emotion": "relief",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "side medium",
+      "lighting_palette": "warm kitchen island in dark apartment",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator sits at kitchen table, alone in frame, posture softening as he begins dinner. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: side medium. Lighting: warm kitchen island in dark apartment.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 50.94,
+      "end_seconds": 60.5,
+      "duration_seconds": 9.56,
+      "camera_movement": "gentle lateral"
+    },
+    {
+      "number": 10,
+      "section": "Verse 2",
+      "lyric_anchor": "నీ గదిలో లైటు ఆఫ్ / నువ్వు నిద్రపోయావు",
+      "narrative_purpose": "Respect the sleeping person",
+      "emotion": "tender restraint",
+      "characters": [],
+      "environment": "home",
+      "framing": "symmetrical hallway wide",
+      "lighting_palette": "thin amber line in blue dark",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. A closed bedroom door remains dark while kitchen light spills under it; no person shown. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: symmetrical hallway wide. Lighting: thin amber line in blue dark. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 60.5,
+      "end_seconds": 65.15,
+      "duration_seconds": 4.65,
+      "camera_movement": "locked frame"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "నేను తింటూ కూర్చుని / ఆ కాగితం చదివా",
+      "narrative_purpose": "Dwell on the note",
+      "emotion": "private affection",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "three-quarter medium close",
+      "lighting_palette": "warm bulb, deep background",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator at table reads the tiny note while eating, his expression barely smiling; note text unreadable. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: three-quarter medium close. Lighting: warm bulb, deep background.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 65.15,
+      "end_seconds": 72,
+      "duration_seconds": 6.85,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 12,
+      "section": "Instrumental",
+      "lyric_anchor": "after first verse",
+      "narrative_purpose": "Pause in the shared space",
+      "emotion": "settled quiet",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "foreground detail",
+      "lighting_palette": "dim amber",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Empty chair opposite narrator and two steel tumblers; he eats out of focus behind them. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: foreground detail. Lighting: dim amber.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 72,
+      "end_seconds": 79.75,
+      "duration_seconds": 7.75,
+      "camera_movement": "rack-focus suggestion"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "రేపు నీకు తొందరంట / అందుకే పొద్దున్నే",
+      "narrative_purpose": "Recall tomorrow",
+      "emotion": "thoughtfulness",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "over-shoulder medium",
+      "lighting_palette": "warm kitchen, blue hallway",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator glances toward a simple clock and the dark bedroom door; no readable numerals. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: over-shoulder medium. Lighting: warm kitchen, blue hallway.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 79.75,
+      "end_seconds": 88.95,
+      "duration_seconds": 9.2,
+      "camera_movement": "slow pan"
+    },
+    {
+      "number": 14,
+      "section": "Verse 2",
+      "lyric_anchor": "కాఫీ నీళ్ల కోసం / గిన్నె నింపి పెట్టా",
+      "narrative_purpose": "Begin returning care",
+      "emotion": "purpose",
+      "characters": [],
+      "environment": "home",
+      "framing": "close side view of hands",
+      "lighting_palette": "bulb reflected in water",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. At kitchen sink he fills a small steel vessel with water for morning coffee. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: close side view of hands. Lighting: bulb reflected in water. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 88.95,
+      "end_seconds": 94.34,
+      "duration_seconds": 5.39,
+      "camera_movement": "subtle track"
+    },
+    {
+      "number": 15,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "కాఫీ రెడీ చేసుకో / అని నేనూ రాశా",
+      "narrative_purpose": "Answer with second note",
+      "emotion": "gentle intention",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "overhead hand close-up",
+      "lighting_palette": "pool of amber light",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator writes a short note at wooden table; all marks illegible, focus on hand and gesture. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: overhead hand close-up. Lighting: pool of amber light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 94.34,
+      "end_seconds": 100,
+      "duration_seconds": 5.66,
+      "camera_movement": "locked overhead"
+    },
+    {
+      "number": 16,
+      "section": "Chorus",
+      "lyric_anchor": "వంటింటి బల్బు / ఇంకా వెలుగుతోంది",
+      "narrative_purpose": "Repeat motif with changed meaning",
+      "emotion": "reciprocity",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "wide from sink corner",
+      "lighting_palette": "amber bulb, blue window",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. The bulb shines over both meal remnants and the prepared water vessel; narrator crosses the back of frame. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide from sink corner. Lighting: amber bulb, blue window.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 100,
+      "end_seconds": 105.57,
+      "duration_seconds": 5.57,
+      "camera_movement": "slow lateral"
+    },
+    {
+      "number": 17,
+      "section": "Chorus",
+      "lyric_anchor": "మాటేమీ చెప్పకుండా / అన్నం పెట్టి వెళ్లావు",
+      "narrative_purpose": "Connect two gestures",
+      "emotion": "recognition",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "tabletop close-up",
+      "lighting_palette": "soft amber",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. First note beside his partly eaten dinner, second note in his hand; no legible writing. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: tabletop close-up. Lighting: soft amber.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 105.57,
+      "end_seconds": 115,
+      "duration_seconds": 9.43,
+      "camera_movement": "gentle push"
+    },
+    {
+      "number": 18,
+      "section": "Chorus / instrumental",
+      "lyric_anchor": "ఈ రాత్రికి చాలు / ఇంతే నాకు చాలు",
+      "narrative_purpose": "Hold a breath of gratitude",
+      "emotion": "contentment",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "medium profile",
+      "lighting_palette": "warm practical light",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator rinses his plate quietly, leaving the kitchen tidy. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: medium profile. Lighting: warm practical light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 115,
+      "end_seconds": 125.02,
+      "duration_seconds": 10.02,
+      "camera_movement": "slow pull back"
+    },
+    {
+      "number": 19,
+      "section": "Bridge",
+      "lyric_anchor": "పెద్ద మాటలేమీ లేవు / మా ఇంట్లో అలవాటు కాదు",
+      "narrative_purpose": "Show quiet communication",
+      "emotion": "understanding",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "wide through doorway",
+      "lighting_palette": "warm center, dark edges",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Empty kitchen after dinner; narrator approaches refrigerator holding the second note. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide through doorway. Lighting: warm center, dark edges.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 125.02,
+      "end_seconds": 132.06,
+      "duration_seconds": 7.04,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 20,
+      "section": "Bridge",
+      "lyric_anchor": "రెండు చిన్న కాగితాలు / ఫ్రిజ్‌కి అతుక్కున్నాయి",
+      "narrative_purpose": "Make reciprocal care visible",
+      "emotion": "connection",
+      "characters": [],
+      "environment": "home",
+      "framing": "straight-on close-up",
+      "lighting_palette": "warm raking light",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Two small plain paper notes now attach side by side to pale blue refrigerator; handwriting blurred. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: straight-on close-up. Lighting: warm raking light. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 132.06,
+      "end_seconds": 140,
+      "duration_seconds": 7.94,
+      "camera_movement": "locked detail"
+    },
+    {
+      "number": 21,
+      "section": "Instrumental",
+      "lyric_anchor": "after bridge",
+      "narrative_purpose": "Let gesture resonate",
+      "emotion": "peace",
+      "characters": [],
+      "environment": "home",
+      "framing": "macro symbolic detail",
+      "lighting_palette": "soft amber and charcoal",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Refrigerator notes reflected faintly in a steel tumbler; quiet kitchen in background. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: macro symbolic detail. Lighting: soft amber and charcoal. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 140,
+      "end_seconds": 144.26,
+      "duration_seconds": 4.26,
+      "camera_movement": "small arc"
+    },
+    {
+      "number": 22,
+      "section": "Final Refrain",
+      "lyric_anchor": "వంటింటి బల్బు / ఇప్పుడు ఆర్పేశా",
+      "narrative_purpose": "Begin closing the evening",
+      "emotion": "calm",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "low rear medium",
+      "lighting_palette": "last strong amber pool",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator reaches for the kitchen switch, bulb still lit just before the gesture. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: low rear medium. Lighting: last strong amber pool.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 144.26,
+      "end_seconds": 150,
+      "duration_seconds": 5.74,
+      "camera_movement": "brief push"
+    },
+    {
+      "number": 23,
+      "section": "Final Refrain",
+      "lyric_anchor": "రేపు నీ కాఫీ కోసం / కప్పు బయట పెట్టా",
+      "narrative_purpose": "Prepare the morning",
+      "emotion": "care returned",
+      "characters": [],
+      "environment": "home",
+      "framing": "table-height close-up",
+      "lighting_palette": "faint predawn blue and residual amber",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Single clean ceramic coffee cup set beside filled steel water vessel on the table; two notes soft in background. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: table-height close-up. Lighting: faint predawn blue and residual amber. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 150,
+      "end_seconds": 157,
+      "duration_seconds": 7,
+      "camera_movement": "gentle tilt"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "instrumental Rhodes",
+      "narrative_purpose": "Resolve in stillness",
+      "emotion": "rest",
+      "characters": [],
+      "environment": "home",
+      "framing": "wide echo of opening frame",
+      "lighting_palette": "cool blue, bulb off",
+      "image_prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. The same kitchen now dark, faint blue dawn at barred window; cup and water wait, two notes remain on refrigerator. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide echo of opening frame. Lighting: cool blue, bulb off. Keep the recurring kitchen layout and props visually consistent.",
+      "start_seconds": 157,
+      "end_seconds": 176.76,
+      "duration_seconds": 19.76,
+      "camera_movement": "slow pull back"
+    }
+  ]
+}

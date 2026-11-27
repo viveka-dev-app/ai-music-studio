@@ -1,0 +1,291 @@
+{
+  "status": "generated and reviewed",
+  "provider": "OpenAI built-in imagegen",
+  "model": "not exposed by built-in tool",
+  "parameters": {
+    "requested_aspect_ratio": "16:9",
+    "transparent_background": false,
+    "reference_image": "scene-01.png used for visual continuity on scenes 2–24"
+  },
+  "costs": {
+    "estimated_usd": null,
+    "actual_usd": null,
+    "note": "Built-in tool did not expose per-image billing or usage."
+  },
+  "image_count": 24,
+  "rejected_versions": [
+    "images/rejected/scene-05-v1.png",
+    "images/rejected/scene-18-v1.png",
+    "images/rejected/scene-19-v1.png",
+    "images/rejected/scene-20-v1.png",
+    "images/rejected/scene-21-v1.png",
+    "images/rejected/scene-22-v1.png",
+    "images/rejected/scene-24-v1.png"
+  ],
+  "scenes": {
+    "1": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-01.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "798debba130eeb478af21861fc30f46d59a0437ff01137a66a5b676cb63d807a",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The family dining room before lunch; the brother lays out steel plates while the mother moves between kitchen and table; the far-end teak chair is clearly visible. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Father: Telugu man about 57, medium-brown skin, lean face, salt-and-pepper hair and short moustache, off-white cotton shirt and charcoal trousers; reserved expression, small smile only near the bridge. Framing: wide doorway tableau. Lighting and grade: cool Sunday window light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "2": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-02.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "9b908385c11dd05598840a607c16ec27a723873c24dfadc8a6f44f61b5f07aaa",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The brother’s hands place a fourth stainless-steel plate at the far end of the teak table, aligned with the scratched chair. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Framing: overhead medium detail. Lighting and grade: soft neutral daylight. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "3": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-03.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "dd9eebb4534731e8eec15e1bf17d62d3dfdfe70a52e55846213b231ec230ae5d",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Mother quietly lifts the fourth plate, leaving a clean circle on the table; the brother watches from the edge of frame, neither speaking. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Framing: side-on medium shot. Lighting and grade: cooler interior shade. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "4": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-04.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "31181db0dd1f137d0c6d24dcd1f53fe43c07195e640052cbe4cf7b1d9b123168",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The far-end teak chair in profile, its small diagonal scratch and chipped varnish on the front right edge of the seat clearly visible; the brother’s hand approaches but does not cover it. Location continuity: The same dark teak chair at the far end of the table; a small diagonal scratch and chipped varnish on the front right edge of its seat, where the sister’s foot once touched. Keep the mark in the same place in every detail shot. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Framing: low close-up. Lighting and grade: thin window highlight on worn wood. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "5": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-05.png",
+      "attempts": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "a3cad918c9a1ddec88b95f25d720f928656fc0c3047c27eebda8f0809dfd7bda",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama. A brief ordinary memory of the older sister: Telugu woman about 29, medium-brown skin, round face, black hair tied in a low ponytail, small silver earrings, mustard cotton kurta. She sits normally at the same far-end teak chair, both feet on the floor, eating with a steel plate. The lived-in dining room has cream walls, dark teak table, barred window and pale blue curtain. Low three-quarter medium view, soft remembered daylight, restrained fondness. Cinematic 16:9 landscape, believable anatomy. No feet on furniture, readable text, logos, watermarks or melodrama."
+    },
+    "6": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-06.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "61fe30b088a46e2c9b1de86b4d95db54688a2e2e02a015d8b00370b2b6a1c75e",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The brother steadies the scratched chair as his mother pauses in the kitchen doorway with the removed plate; their expressions remain small and believable. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Framing: medium two-shot from kitchen doorway. Lighting and grade: window light and muted warm kitchen spill. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "7": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-07.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "42b4b0f5bd75eaa5c45bd7332b28a7bee3cfafed179a78ce0cf921aee7d40093",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Father and brother at opposite sides of the table; the sister’s far-end chair sits in clear space between them, still empty and unremoved. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Father: Telugu man about 57, medium-brown skin, lean face, salt-and-pepper hair and short moustache, off-white cotton shirt and charcoal trousers; reserved expression, small smile only near the bridge. Framing: wide with negative space. Lighting and grade: soft balanced daylight. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "8": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-08.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "c084b0b5a6a370edea447ab4a9d1b4dff52bf82d197d441d275b9e2fa735b184",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The dark teak chair remains precisely at the far end beside the grilled window, the small seat-edge scratch visible; no person is posed dramatically beside it. Location continuity: The same dark teak chair at the far end of the table; a small diagonal scratch and chipped varnish on the front right edge of its seat, where the sister’s foot once touched. Keep the mark in the same place in every detail shot. Character continuity:  Framing: symmetrical medium-wide. Lighting and grade: even window light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "9": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-09.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "c24c8d20aeab63a7ccf9a44ccc9416f09fff674598ad7e32f4f546dd521b99d7",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. From outside the window grille, see the brother straighten a steel tumbler beside the empty far-end chair; ordinary room tone and stillness, with no fourth plate yet. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Framing: interior wide through window grille. Lighting and grade: soft moving cloud light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "10": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-10.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "73332e2de4dc61b24d361c0f6c08c46e25280f2e5e4d899c18e99b6ece40c869",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Mother holds a phone for a video call; the sister’s recognizable face appears on screen, casually checking in; interface marks are soft and unreadable. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Sister: Telugu woman about 29, medium-brown skin, round face, shoulder-length black hair tied in a low ponytail, small silver earrings, mustard cotton kurta; appears only as a modest video-call image or brief remembered fragment, never shown returning. Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Framing: over-shoulder phone close-up. Lighting and grade: natural screen glow in daylight. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "11": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-11.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "e19c023ddb994ccbf4f9b6c4afe996e3af451d5ffdc199863da1d76a5d42f672",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Mother gestures toward the rice pot as she talks on the call; in the background the brother glances toward the chair, which stays outside the mother’s line of sight. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Framing: medium side composition. Lighting and grade: muted kitchen warmth. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "12": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-12.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "b462bb66f790bb1f713ea3e9e1d3ecc7de6319ec0333949bd6a1abc7871a03a0",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The new neighbor in a pale green checked shirt stands by the plain blue gate, tentative and uninvited yet; the brother notices him from the doorway. Location continuity: Plain blue-painted metal gate immediately outside the home, concrete threshold, potted tulsi, neighboring houses glimpsed softly; no crowds or invented event. Character continuity: Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Framing: wide from inside house toward gate. Lighting and grade: bright but overcast exterior. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "13": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-13.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "7629b00afc74eaff520715fc8091db7e72e30a2cd9e3930daa5a7a86e79d792a",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Brother asks after the neighbor’s meal with a small hand gesture; the young man shakes his head, reserved, with no exaggerated expression. Location continuity: Plain blue-painted metal gate immediately outside the home, concrete threshold, potted tulsi, neighboring houses glimpsed softly; no crowds or invented event. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Framing: medium two-shot across threshold. Lighting and grade: balanced indoor and outdoor light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "14": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-14.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "622087555b4f01fc092549748cdebc7cc3eb3cf635e2074001095e79cdb1d005",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The brother’s thumb traces near, not over, the fixed diagonal scratch on the chair’s front right seat edge; the blue gate is an out-of-focus patch beyond the window. Location continuity: The same dark teak chair at the far end of the table; a small diagonal scratch and chipped varnish on the front right edge of its seat, where the sister’s foot once touched. Keep the mark in the same place in every detail shot. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Framing: macro insert. Lighting and grade: soft window rim on teak. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "15": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-15.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "55f9a183d75fc208374ee38539de9432313c1b4d79557f7d58459de4678347f0",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The neighbor has entered and stands near the table while Mother sets down a steel tumbler; the scratched chair stays at its established far-end position, not yet occupied. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Framing: wide shot from table corner. Lighting and grade: daylight opening into warmer kitchen light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "16": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-16.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "aebf42b6e04dd27a669fb56f44934593008551a8c359d6273e68c56013a7b2d8",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Mother turns the chair a few degrees toward the guest with an open palm, a plain invitation; the distinctive scratch remains visible. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Framing: hand-level medium detail. Lighting and grade: gentle practical light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "17": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-17.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1d1a5af4413e93ccb82e673797f040aeb4255ece226f5b93ec3d5e3a7ec81d58",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Through the kitchen doorway, Mother brings a rice vessel; Father and brother make room at the table while the neighbor waits by the chair, a natural pause before sitting. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Father: Telugu man about 57, medium-brown skin, lean face, salt-and-pepper hair and short moustache, off-white cotton shirt and charcoal trousers; reserved expression, small smile only near the bridge. Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Framing: deep-focus kitchen-to-table wide. Lighting and grade: subtle warm kitchen spill over daylight. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "18": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-18.png",
+      "attempts": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1f295d670905f99a9b6b3345ac2553e3ca9ad4ebdf3e8df4be0cf1057f9c9c4b",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The neighbor sits in the scratched chair for the first time; Mother serves rice onto his steel plate with an ordinary ladle, her gesture practiced rather than ceremonial. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Framing: three-quarter medium shot. Lighting and grade: soft warm daylight. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people. Spatial continuity: the neighbor sits in the far-end chair directly in front of the blue-curtained window; no empty chair remains there."
+    },
+    "19": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-19.png",
+      "attempts": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "24fd52495e74c0bc3955c830a3a3ebaa5df2eb361abf4197d31fa697d2b2a222",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The chair shifts slightly on the floor as the neighbor settles; in shallow focus beyond it, Father gives a small involuntary smile. Keep the scratch on the same seat edge. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Father: Telugu man about 57, medium-brown skin, lean face, salt-and-pepper hair and short moustache, off-white cotton shirt and charcoal trousers; reserved expression, small smile only near the bridge. Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Framing: low chair detail with father beyond. Lighting and grade: quiet warm light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people. Spatial continuity: the neighbor sits in the far-end chair directly in front of the blue-curtained window; no empty chair remains there."
+    },
+    "20": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-20.png",
+      "attempts": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "0f0b636f70d2961bafff3673467519b3ed59b33b29efc9c1359ba7e8747d0170",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. The chair’s little diagonal scratch remains visible beside the neighbor’s resting hand; across the table the brother sees it and relaxes, without sentimentality. Location continuity: The same dark teak chair at the far end of the table; a small diagonal scratch and chipped varnish on the front right edge of its seat, where the sister’s foot once touched. Keep the mark in the same place in every detail shot. Character continuity: Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Framing: low diagonal close-up. Lighting and grade: warm meal light with daylight edge. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people. Spatial continuity: the neighbor sits in the far-end chair directly in front of the blue-curtained window; no empty chair remains there."
+    },
+    "21": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-21.png",
+      "attempts": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ee3dbab072ee2f1ef7fb63a60bac01cda49900cb16a57190ca8d8430861c3e18",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Exactly four stainless-steel plates on the same dark teak table, now used by Mother, Father, brother and neighbor; the sister is not physically present. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Father: Telugu man about 57, medium-brown skin, lean face, salt-and-pepper hair and short moustache, off-white cotton shirt and charcoal trousers; reserved expression, small smile only near the bridge. Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Framing: overhead wide. Lighting and grade: even warm-neutral light. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people. Spatial continuity: the neighbor sits in the far-end chair directly in front of the blue-curtained window; no empty chair remains there."
+    },
+    "22": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-22.png",
+      "attempts": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "5df79262bf4f455f1899315aeb9c9b3916e41c4926fc8e1ec13d0a0d43c8b50c",
+      "prompt": "Photorealistic naturalistic Telugu family drama. Brother in faded indigo shirt sits in the foreground at the dark teak dining table, glancing at a phone lying face down beside his plate and thinking of what to tell his absent sister. The young male neighbor in pale green checked shirt remains seated at the far end directly in front of the blue-curtained barred window. Mother in maroon sari and Father in off-white shirt are partly visible. Muted daylight, restrained emotion, wide 16:9 composition. No empty far-end chair, sister returning, readable text, logo or watermark."
+    },
+    "23": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-23.png",
+      "attempts": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "7aca1527ea2235ff02e21517618cfde12aa3c51cf7d37681a178e47d68193f4c",
+      "prompt": "Photorealistic naturalistic Telugu family chamber drama, contemporary lived-in home. Unposed family meal: Mother, Father, brother and neighbor eating at the same table; ordinary small gestures and conversation, the scratched chair integrated naturally in the group. Location continuity: Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window. Character continuity: Mother: Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout. Father: Telugu man about 57, medium-brown skin, lean face, salt-and-pepper hair and short moustache, off-white cotton shirt and charcoal trousers; reserved expression, small smile only near the bridge. Brother: Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday. Neighbor: Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually. Framing: wide from kitchen doorway. Lighting and grade: soft interior dusk, no dramatic sunset. Believable anatomy, restrained emotion, cinematic 16:9 landscape framing suitable for 1920x1080 video. No readable text, captions, subtitles, logos, watermarks, melodramatic tears, or extra people."
+    },
+    "24": {
+      "status": "accepted after visual and technical review",
+      "file": "images/scene-24.png",
+      "attempts": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "0b6d01377fb147ad834fc1401e984488f63848f197de4c10a76e902293dd001c",
+      "prompt": "Photorealistic naturalistic Telugu family drama. Later, after all four diners have left the table, the same dark teak chair stands empty at the far end directly in front of the blue-curtained barred window. Its small diagonal scratch on the front right edge of the seat remains visible, with used steel plates softly out of focus on the table. Quiet late-afternoon light, intimate 16:9 cinematic close-up. No people, readable text, logo or watermark."
+    }
+  }
+}

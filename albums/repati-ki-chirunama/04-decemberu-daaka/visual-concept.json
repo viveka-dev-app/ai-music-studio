@@ -1,0 +1,45 @@
+{
+  "title": "డిసెంబరు దాకా",
+  "language": "Telugu",
+  "theme": "A self-imposed deadline for an unsent email gives way to acting despite fear.",
+  "central_narrative": "A young man who has postponed a form and email for months approaches the send action, finally sends, and finds relief before receiving any answer. The eventual reply or outcome is deliberately not shown.",
+  "narrator": "First-person male singer represented by one young Telugu man. The email's recipient and purpose are unstated in the lyrics and remain unstated in the film.",
+  "central_emotion": "Urgency moving through fear into grounded relief.",
+  "emotion_arc": [
+    "restless procrastination",
+    "frustration at lost time",
+    "rising agency",
+    "fear still present",
+    "stop-time send",
+    "modest relief without external validation"
+  ],
+  "relationships": "Only the narrator is a named story character; passersby at the bus stop and tea stall are background context.",
+  "cultural_context": "Contemporary Telugu town, paper calendar, bus stop, steel tea tumbler, modest rented room and ordinary street life; no stylized stereotypes.",
+  "visual_style": "Naturalistic indie-rock short film with practical locations, tactile details and rhythmic camera changes. No fantasy effects or melodramatic acting.",
+  "palette": "Cool green-blue and muted cream for delay; restrained red deadline accent; warmer amber as action gains momentum; unchanged room light at the send.",
+  "lighting": "One day from morning to evening, with the same interior fixtures and clothing; lyric structure rather than an invented flashback guides progression.",
+  "motifs": [
+    "red circled date",
+    "cooling tea then fresh tea",
+    "phone face down",
+    "same room before and after send",
+    "window opening"
+  ],
+  "beginning": "Establish the calendar deadline and repeated hesitation.",
+  "development": "Lost bus and cooling tea motivate a series of small practical steps toward sending.",
+  "climax": "A stop-time pause, then a small thumb movement; the room itself does not change.",
+  "resolution": "He feels lighter without waiting for a reply and removes the deadline sheet.",
+  "characters": {
+    "narrator": {
+      "identity": "Telugu man about 27, medium-brown skin, lean build, oval face, dark brown eyes, short wavy black hair, neat moustache and short beard",
+      "wardrobe": "faded indigo overshirt over cream T-shirt, charcoal trousers, brown sandals, simple black wristwatch; unchanged across the day",
+      "performance": "small pauses and shifts in posture; no crying or triumphant posing"
+    }
+  },
+  "environments": {
+    "room": "Same modest Telugu urban rented room: pale green plaster wall, small desk by barred window, cream curtain, steel tea tumbler, paper calendar with an unreadable red circled date, laptop and phone. No logos or legible writing.",
+    "street": "Same contemporary Telugu town street outside the room: bus stop, small tea stall and dusty pavement, ordinary local traffic; grounded and unexoticized."
+  },
+  "continuity_rule": "Repeat narrator and room or street description in each prompt. If the image service lacks reference conditioning, inspect identity manually and do not assume perfect matching.",
+  "image_constraints": "Exactly 24 landscape 16:9 frames for 1920x1080 video; no readable text, subtitles, logos or watermarks."
+}

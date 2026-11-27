@@ -1,0 +1,281 @@
+{
+  "provider": "OpenAI built-in image_gen",
+  "model": "not exposed by built-in tool",
+  "parameters": {
+    "transparent_background": false,
+    "aspect_ratio_requested": "16:9",
+    "final_format": "PNG",
+    "reference_images": "none; continuity guided by repeated character and environment descriptions"
+  },
+  "actual_cost_usd": null,
+  "cost_note": "Built-in image tool did not expose pricing or usage.",
+  "generation_requests": 29,
+  "image_count": 24,
+  "status": "generated and reviewed",
+  "scenes": {
+    "1": {
+      "status": "generated",
+      "file": "images/scene-01.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "44399ae4b759c675540a6072a751bf333085c91ed9198d6a0895775c22f381d2",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: An almost empty bedroom seen from the doorway; two closed wooden casement windows, low iron bed, three plain cardboard boxes, pale mint wall with a clean pale rectangle where a poster hung; no people. Composition/framing: wide doorway. Lighting/mood: cool dawn, expectant. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "2": {
+      "status": "generated",
+      "file": "images/scene-02.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ddf7329ed04874c825ee109da8cb1d2684f855d24e30ae4fed2ece1ad4433239",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: A quiet residential lane in Hyderabad outside a small apartment building; one balcony belongs to the departing narrator, two familiar windows visible, ordinary scooters and potted plants, no people prominent. Composition/framing: exterior wide. Lighting/mood: pale blue morning, hesitant. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "3": {
+      "status": "generated",
+      "file": "images/scene-03.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "392817585b155d65d5ec17ab5873a12b8486b8b79c2b7c8211eda13d891f0603",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Close detail of a woman's hand gently peeling old masking tape from a pale mint bedroom wall, a little paint coming away, tactile realistic wall texture, no readable writing. Composition/framing: macro wall detail. Lighting/mood: side light, tender nostalgia. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "4": {
+      "status": "generated",
+      "file": "images/scene-04.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "77e7e8c881d8cfabb142bef44fb61d0e69cf8a84d74547f29a1c28b612c829d6",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: A pale clean rectangle on the same mint wall where a poster once hung, tiny tape marks on corners, the woman blurred in background packing her final belongings; natural not staged. Composition/framing: medium wall composition. Lighting/mood: soft morning, wistful. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "5": {
+      "status": "generated",
+      "file": "images/scene-05.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "a0ec8e656f161d59119082d62198e126a61b6577ff2b2cffab6b96775f8ae998",
+      "attempts": 3,
+      "prompt": "Use case: photorealistic-natural. Asset type: final replacement 16:9 frame for Telugu music video. Extreme close-up of one blue ballpoint pen alone on dusty terracotta tile beneath a low black iron bed in a modest pale mint bedroom, with the fingertips of a Telugu woman's hand entering from the left to pick it up. Frame tightly around one pen and fingertips; no other writing implements. Soft morning side light, realistic 35mm film still, quiet rediscovery. No text, logo, watermark, collage."
+    },
+    "6": {
+      "status": "generated",
+      "file": "images/scene-06.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "3c258fdf48f53fd701c8696f3e3148a64543d54a5f03440318c45ef2ca6a56a2",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Same woman sitting cross-legged on the floor holding the recovered blue pen, a tiny involuntary smile as she recalls searching for it, face believable and restrained; unfinished moving boxes behind. Composition/framing: intimate medium. Lighting/mood: muted warm light, small private joy. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "7": {
+      "status": "generated",
+      "file": "images/scene-07.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "58de85268ed5d4be4ca4d715288ed5ae6761050360f4c2565c7226fae53f57f3",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: A closed final cardboard box taped shut in foreground, same woman standing farther away looking across her now nearly empty bedroom with two closed windows and mint wall. Composition/framing: overhead to wide. Lighting/mood: neutral morning, bittersweet. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "8": {
+      "status": "generated",
+      "file": "images/scene-08.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "3606c28142d03876da1cfe4e23d86295ddd83a347363b1dfbae173133176994b",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Same woman opening both wooden casement windows of the old room, thin cotton curtain lifted by a real breeze, warm light entering the pale mint bedroom. Composition/framing: profile medium. Lighting/mood: sun shafts, release. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "9": {
+      "status": "generated",
+      "file": "images/scene-09.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "6c17e1d5fc2b5e8ebbcb7b0761f52b139daff74d849bd4ff221ede5b0cbbb0cf",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: From inside the old bedroom, the woman pauses at the open doorway with one cardboard box, looking back once at the sunlit empty room and open windows. Composition/framing: wide from room. Lighting/mood: warm interior to cool hall, gratitude. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "10": {
+      "status": "generated",
+      "file": "images/scene-10.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "8d88d23d8716529fabc17917f962b95b8c45273fc457ac270507c26bb76e8ac5",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: The woman in the corridor carrying a single box, one hand on the doorframe, calm uncertain expression with an almost-smile; apartment room glowing behind her. Composition/framing: close three-quarter. Lighting/mood: soft contrast, mixed courage. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "11": {
+      "status": "generated",
+      "file": "images/scene-11.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "fa0a7235e4ac1ef5676ba875efa165268d076d11bb7d3f955d0db624bb773ef1",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Same woman descends an ordinary apartment stairwell with one cardboard box, seen from above, alternating shadow and warm sunlight across steps. Composition/framing: stairwell wide. Lighting/mood: morning shaft, growing resolve. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "12": {
+      "status": "generated",
+      "file": "images/scene-12.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "d75f191e816e00b34649a55b5a3adfe634655da5ac533f900d5206d9580e3647",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Outside the adjacent apartment door, same woman with box speaks to a young Telugu neighbor boy about seven, short black hair, yellow cotton T-shirt and navy shorts; child curious, relaxed. Composition/framing: eye-level two-shot. Lighting/mood: soft courtyard daylight, warm curiosity. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "13": {
+      "status": "generated",
+      "file": "images/scene-13.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1771381a0b85178d7b5b0cdff93c4a81589ad406b05557b65b668c21a1d9c9bb",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: The same neighbor boy in yellow shirt tilts his head and asks about the new home's windows; woman visible only softly in foreground, candid realistic expression. Composition/framing: child close-up. Lighting/mood: bright diffused, playful. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "14": {
+      "status": "generated",
+      "file": "images/scene-14.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ee094c1cb01986778a18f8cca5186b59ab912aa5c0d278524fe194d494e01f26",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: The boy in yellow shirt spreads his arms wide to mime two windows and grins; same woman laughs quietly, holding the box at waist height, apartment landing consistent. Composition/framing: medium two-shot. Lighting/mood: warm daylight, delight. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "15": {
+      "status": "generated",
+      "file": "images/scene-15.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "257ac3f43dc5445f9a6a34fb712e3cfcaa7a4a8fd5d3936f7b1c59ad6e2aebb9",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: The woman walks more briskly with her box along the familiar corridor, sunlight ahead; boy watches from doorway behind, sense of genuine forward motion. Composition/framing: tracking side view. Lighting/mood: clear morning, new energy. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "16": {
+      "status": "generated",
+      "file": "images/scene-16.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "250635495dd988d52127e8f44a608ae3f14e93acbcfe3b285a12079cb7e57374",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Empty old bedroom viewed from its now open windows toward doorway; moving cotton curtain and sunlit mint wall, last traces of residence; no person. Composition/framing: interior wide reverse. Lighting/mood: bright moving curtain, release. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "17": {
+      "status": "generated",
+      "file": "images/scene-17.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1b20cecd020491d8f8968691020abffeaa1abb964ad9028ee1ad480811444b8e",
+      "attempts": 2,
+      "prompt": "Use case: photorealistic-natural. Asset type: replacement 16:9 cinematic still for a Telugu moving-day music video. Scene: on a sunny ordinary Hyderabad lane outside the old apartment, a small local moving van is PARKED at the curb as plain cardboard boxes are being loaded. Same narrator, Telugu woman about 30 with medium-brown skin, dark hair loosely tied back, muted indigo cotton kurta and cream trousers, stands near the rear holding her recovered blue pen and one box. The vehicle is stationary; no journey has begun. Wide street view, fresh energy, naturalistic 35mm texture, no signs, text, logos, watermarks or collage."
+    },
+    "18": {
+      "status": "generated",
+      "file": "images/scene-18.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1d8a8135d3ec4c1c3eb929cd51746dc14209cb4e3d8717ea66f74d147a6ab575",
+      "attempts": 2,
+      "prompt": "Use case: photorealistic-natural. Asset type: replacement 16:9 cinematic still for a Telugu moving-day music video. Scene: reflection in the window of a stationary parked local moving van outside the old Hyderabad apartment. Same Telugu woman about 30, medium-brown skin, loosely tied dark hair, muted indigo cotton kurta, cream trousers, seen in reflection with the old building windows and tree leaves; she is still there before returning the key. Quiet anticipation, poetic but realistic single exposure, natural daylight, cinematic 35mm texture. No duplicate face, no motion blur suggesting travel, no text, logos, watermark or collage."
+    },
+    "19": {
+      "status": "generated",
+      "file": "images/scene-19.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "d60adcf3e059cd1854a464eb4eee5540d7ce8e53d08876f0af61a25347d083eb",
+      "attempts": 2,
+      "prompt": "Use case: photorealistic-natural. Asset type: replacement 16:9 cinematic still for a Telugu moving-day music video. Scene: at the old apartment stairwell landing before leaving, same Telugu woman about 30, medium-brown skin, dark hair loosely tied, muted indigo cotton kurta and cream trousers holds an ordinary metal apartment key in one hand and one small cardboard box in the other. She is about to give back the key; old pale mint bedroom can be glimpsed through a doorway behind her, soft natural light. Medium shot from slightly below, calm resolve, restrained realistic emotion, naturalistic 35mm texture. No new apartment, no text, logos, watermark or collage."
+    },
+    "20": {
+      "status": "generated",
+      "file": "images/scene-20.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "4ee5a0653040be21c6a5b19071f4d3f47b76e4c1ac2b0fd876101c217ef9f21c",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Close detail of the woman's hand giving an ordinary old apartment key to an older building caretaker's hand at stairwell landing; no faces needed, one cardboard box at her feet. Composition/framing: hands close-up. Lighting/mood: warm stairwell daylight, finality. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "21": {
+      "status": "generated",
+      "file": "images/scene-21.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "3900d266bb095bbd32574952e122cd09a6fa6526df43bfaa296c47f4f9d139eb",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Woman standing still at foot of old apartment steps in strong but natural sunshine, carrying one plain box; busy street life softly beyond, her face thoughtful not distressed. Composition/framing: wide street-level. Lighting/mood: honest midday sun, stillness. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "22": {
+      "status": "generated",
+      "file": "images/scene-22.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "cc65a5fb3f64bb12350bb3933f8f2386d685f9561d34d246426dbe21b5e8313c",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: From doorway of a modest new apartment room, same woman sets her box down; two wooden casement windows still closed, different room with cream walls and terracotta floor. Composition/framing: wide doorway. Lighting/mood: fresh daylight, hope. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "23": {
+      "status": "generated",
+      "file": "images/scene-23.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "74926deb091f9bd1e0e43671a9bfe252bdc75210960d769c49315cfd797689d2",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: Same woman opens the two wooden casement windows of the new cream-walled room herself, one hand on each shutter, natural breeze moves a plain cotton curtain; quiet courage. Composition/framing: medium rear three-quarter. Lighting/mood: sunlight bursting naturally, self-directed joy. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    },
+    "24": {
+      "status": "generated",
+      "file": "images/scene-24.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "454b630b86e63546285652b15cf8667d1402ed502c0e5da273058f97f4dc264b",
+      "attempts": 1,
+      "prompt": "Use case: photorealistic-natural. Asset type: cinematic 16:9 still for Telugu music video. Style/medium: photorealistic naturalistic 35mm film still, contemporary lived-in Hyderabad setting, restrained euphoric dream pop visual identity. Main narrator whenever present: the same Telugu woman about 30, medium-brown skin, oval face, dark expressive eyes, long black hair loosely tied back, lean build, wearing a muted indigo cotton kurta, cream trousers and simple flat sandals, no jewelry except small silver studs. Old home: pale mint bedroom, two wooden casement windows, low iron bed; new home: cream walls, terracotta floor, two wooden casement windows. Scene: New cream-walled room with two wide open windows framing an ordinary green Hyderabad neighborhood; same woman seen small in frame beside her box, taking in the fresh air, no triumphant pose. Composition/framing: wide interior to city. Lighting/mood: late morning gold, calm optimism. Constraints: consistent characters, natural anatomy and expressions, no text, captions, subtitles, logos, watermarks, collage, or generic sunset. Native 16:9 if supported."
+    }
+  }
+}

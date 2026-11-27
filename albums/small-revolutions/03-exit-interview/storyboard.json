@@ -1,0 +1,536 @@
+{
+  "audio": "output/Exit Interview.wav",
+  "duration_seconds": 200.0,
+  "timing_source": "Measured WAV duration and existing LRC vocal starts; intra-section and instrumental cuts are director estimates",
+  "audio_analysis": {
+    "method": "One-second normalized RMS over 16-bit PCM; sections from lyrics/LRC and director estimates, not beat detection",
+    "sections": [
+      {
+        "section": "intro",
+        "start_seconds": 0,
+        "end_seconds": 13.82,
+        "mean_normalized_rms": 0.0618
+      },
+      {
+        "section": "verse_1",
+        "start_seconds": 13.82,
+        "end_seconds": 43.78,
+        "mean_normalized_rms": 0.0697
+      },
+      {
+        "section": "pre_chorus_1",
+        "start_seconds": 43.78,
+        "end_seconds": 51.18,
+        "mean_normalized_rms": 0.0878
+      },
+      {
+        "section": "chorus_1_and_break",
+        "start_seconds": 51.18,
+        "end_seconds": 75.96,
+        "mean_normalized_rms": 0.111
+      },
+      {
+        "section": "verse_2",
+        "start_seconds": 75.96,
+        "end_seconds": 105.79,
+        "mean_normalized_rms": 0.1175
+      },
+      {
+        "section": "pre_chorus_2",
+        "start_seconds": 105.79,
+        "end_seconds": 113.17,
+        "mean_normalized_rms": 0.1211
+      },
+      {
+        "section": "chorus_2_and_break",
+        "start_seconds": 113.17,
+        "end_seconds": 138.53,
+        "mean_normalized_rms": 0.146
+      },
+      {
+        "section": "half_time_bridge",
+        "start_seconds": 138.53,
+        "end_seconds": 152.74,
+        "mean_normalized_rms": 0.1688
+      },
+      {
+        "section": "final_chorus",
+        "start_seconds": 152.74,
+        "end_seconds": 185,
+        "mean_normalized_rms": 0.1689
+      },
+      {
+        "section": "outro",
+        "start_seconds": 185,
+        "end_seconds": 200.0,
+        "mean_normalized_rms": 0.1686
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "instrumental opening",
+      "narrative_purpose": "Establish the impending interview",
+      "emotion": "contained unease",
+      "characters": [
+        "Daniel"
+      ],
+      "environment": "street",
+      "framing": "wide, office entrance small in frame",
+      "lighting_palette": "blue-grey morning, one amber interior window",
+      "image_prompt": "Daniel pauses outside the ordinary office entrance with an unmarked folder tucked under one arm; commuters continue past him. Give the building no grandeur. Location continuity: Unspecified contemporary city outside the same office, bus stop and crosswalk under utilitarian streetlights; no recognizable branding or location claims. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: wide, office entrance small in frame. Light and palette: blue-grey morning, one amber interior window. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow lateral track",
+      "start_seconds": 0,
+      "end_seconds": 13.82,
+      "duration_seconds": 13.82,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "She offered me some coffee / And a chair beside the plant",
+      "narrative_purpose": "Introduce courteous procedure",
+      "emotion": "polite distance",
+      "characters": [
+        "Daniel",
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "wide two-shot from room corner",
+      "lighting_palette": "cool diffused window light",
+      "image_prompt": "Leah offers Daniel a plain paper coffee cup across the scratched table; the broad-leaf plant and mismatched chairs fix the room geography. Neither performs a smile. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: wide two-shot from room corner. Light and palette: cool diffused window light. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "gentle inward dolly",
+      "start_seconds": 13.82,
+      "end_seconds": 21.2,
+      "duration_seconds": 7.38,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "She asked what made me leave / With a pen already in her hand",
+      "narrative_purpose": "Show the prepared question",
+      "emotion": "subtle pressure",
+      "characters": [
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "tight over-table detail",
+      "lighting_palette": "cool side light, graphite shadow",
+      "image_prompt": "Leah's natural five-finger hand holds a pen ready over an unmarked paper page; her face is softly visible beyond, already expecting the answer. The page contains no writing. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: tight over-table detail. Light and palette: cool side light, graphite shadow. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "rack focus from pen to face",
+      "start_seconds": 21.2,
+      "end_seconds": 28.22,
+      "duration_seconds": 7.02,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "I had a speech about my future / About the need to grow",
+      "narrative_purpose": "Reveal the rehearsed answer",
+      "emotion": "self-protective composure",
+      "characters": [
+        "Daniel"
+      ],
+      "environment": "interview_room",
+      "framing": "medium side profile",
+      "lighting_palette": "flat daylight through blinds",
+      "image_prompt": "Daniel sits upright beside the plant with the closed folder across his knees, mouth slightly poised as though repeating a practiced line; the coffee remains untouched. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: medium side profile. Light and palette: flat daylight through blinds. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow restrained push",
+      "start_seconds": 28.22,
+      "end_seconds": 35.53,
+      "duration_seconds": 7.31,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "It sounded very tidy",
+      "narrative_purpose": "Expose the gap beneath the script",
+      "emotion": "uneasy self-awareness",
+      "characters": [
+        "Daniel"
+      ],
+      "environment": "interview_room",
+      "framing": "high angle on table and lap",
+      "lighting_palette": "muted slate with pale wood",
+      "image_prompt": "A neat, blank sheet aligned squarely with the table edge while Daniel's worn brown watch and tightened hand betray tension below it; Leah is only a soft shape opposite. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: high angle on table and lap. Light and palette: muted slate with pale wood. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "small downward tilt",
+      "start_seconds": 35.53,
+      "end_seconds": 43.78,
+      "duration_seconds": 8.25,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 6,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "What could we do better? / I looked at the clock",
+      "narrative_purpose": "Turn the question toward lived time",
+      "emotion": "hesitation",
+      "characters": [
+        "Daniel",
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "low angle past wall clock",
+      "lighting_palette": "cold daylight and clock shadow",
+      "image_prompt": "Analog clock sharp above the meeting table; below, Daniel turns his gaze from Leah toward it, while her pen remains ready. Keep clock face free of readable numbers. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: low angle past wall clock. Light and palette: cold daylight and clock shadow. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "tilt from clock to Daniel",
+      "start_seconds": 43.78,
+      "end_seconds": 47.64,
+      "duration_seconds": 3.86,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 7,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "I thought about the night shift / I finally stopped",
+      "narrative_purpose": "Let memory interrupt the script",
+      "emotion": "recognition",
+      "characters": [
+        "Daniel"
+      ],
+      "environment": "work_floor",
+      "framing": "long aisle wide",
+      "lighting_palette": "fluorescent cyan and dark windows",
+      "image_prompt": "Memory of Daniel alone at the far end of the familiar work floor after dark, carrying a stack of ordinary work folders between mostly vacant desks; the city window is black. Location continuity: Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: long aisle wide. Light and palette: fluorescent cyan and dark windows. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow pull back",
+      "start_seconds": 47.64,
+      "end_seconds": 51.18,
+      "duration_seconds": 3.54,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 8,
+      "section": "Chorus 1",
+      "lyric_anchor": "Fix the hours / Keep the names / Of the people doing all the work",
+      "narrative_purpose": "Make the first direct statement collective",
+      "emotion": "firm clarity",
+      "characters": [
+        "Daniel",
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "frontal medium across table",
+      "lighting_palette": "cool room with warmer skin tones",
+      "image_prompt": "Daniel leans forward just enough to speak plainly across the table; Leah listens with pen lowered a fraction. The angle gives him a stable, human scale, not a heroic pose. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: frontal medium across table. Light and palette: cool room with warmer skin tones. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "measured push in",
+      "start_seconds": 51.18,
+      "end_seconds": 57.9,
+      "duration_seconds": 6.72,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 9,
+      "section": "Chorus 1",
+      "lyric_anchor": "Don't call us a family / Then forget who stayed till nine",
+      "narrative_purpose": "Show unseen overtime without a slogan",
+      "emotion": "worn loyalty",
+      "characters": [
+        "Daniel"
+      ],
+      "environment": "work_floor",
+      "framing": "wide from empty kitchenette",
+      "lighting_palette": "late fluorescent pool, night window",
+      "image_prompt": "A few desks still lit at night; Daniel quietly resets a fallen stack of folders near the broken coffee machine while coats hang on empty chairs. The lack of people carries the hour. Location continuity: Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: wide from empty kitchenette. Light and palette: late fluorescent pool, night window. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow pan across chairs",
+      "start_seconds": 57.9,
+      "end_seconds": 65.39,
+      "duration_seconds": 7.49,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 10,
+      "section": "Chorus 1 to instrumental",
+      "lyric_anchor": "You asked me why I'm leaving / So I'm telling you this time",
+      "narrative_purpose": "Hold the cost of saying it",
+      "emotion": "vulnerable resolve",
+      "characters": [
+        "Daniel",
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "reverse medium from behind Leah",
+      "lighting_palette": "late-day grey through blinds",
+      "image_prompt": "Daniel's face visible between Leah's shoulder and the table plant as he continues, composed but unable to retreat into the prepared answer; she has not yet written his words. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: reverse medium from behind Leah. Light and palette: late-day grey through blinds. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "subtle arc around Leah",
+      "start_seconds": 65.39,
+      "end_seconds": 75.96,
+      "duration_seconds": 10.57,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "There was a woman at reception / Who learned everyone's birthdays",
+      "narrative_purpose": "Introduce Ruth as a person",
+      "emotion": "affection and respect",
+      "characters": [
+        "Ruth",
+        "Daniel"
+      ],
+      "environment": "reception",
+      "framing": "medium through corridor doorway",
+      "lighting_palette": "warm practical lamp in cool office",
+      "image_prompt": "Ruth at the worn teal reception counter remembers a coworker's small birthday by handing Daniel a modest homemade cupcake on a plain napkin; a natural casual exchange, no party spectacle. Location continuity: Same company's lived-in reception area: worn teal counter, practical lamps, scuffed floor, small pinboard with all writing too soft to read, corridor to the work floor. Never a luxury lobby. Character continuity: Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: medium through corridor doorway. Light and palette: warm practical lamp in cool office. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "gentle doorway push",
+      "start_seconds": 75.96,
+      "end_seconds": 83.18,
+      "duration_seconds": 7.22,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "You cut her Friday hours / And called it a small change",
+      "narrative_purpose": "Show the quiet consequence of reduced hours",
+      "emotion": "understated hurt",
+      "characters": [
+        "Ruth"
+      ],
+      "environment": "reception",
+      "framing": "wide high angle over vacant desk",
+      "lighting_palette": "thin Friday afternoon light",
+      "image_prompt": "Ruth gathers her cardigan and small handbag from the teal counter while the workday continues deeper in the corridor; one empty chair and a partly dark desk show an early departure. No readable schedule or paperwork. Location continuity: Same company's lived-in reception area: worn teal counter, practical lamps, scuffed floor, small pinboard with all writing too soft to read, corridor to the work floor. Never a luxury lobby. Character continuity: Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Camera: wide high angle over vacant desk. Light and palette: thin Friday afternoon light. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow rise",
+      "start_seconds": 83.18,
+      "end_seconds": 90.46,
+      "duration_seconds": 7.28,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "We kept the place together / With the things we couldn't claim",
+      "narrative_purpose": "Show uncredited shared maintenance",
+      "emotion": "mutual effort",
+      "characters": [
+        "Daniel",
+        "Ruth"
+      ],
+      "environment": "work_floor",
+      "framing": "low medium near floor",
+      "lighting_palette": "tired fluorescent with warm desk lamp",
+      "image_prompt": "Daniel crouches to steady a loose cable under a desk while Ruth holds a small lamp to help; two coworkers solving a mundane problem after others have gone, without heroism. Location continuity: Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Camera: low medium near floor. Light and palette: tired fluorescent with warm desk lamp. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "low lateral slide",
+      "start_seconds": 90.46,
+      "end_seconds": 97.73,
+      "duration_seconds": 7.27,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 14,
+      "section": "Verse 2",
+      "lyric_anchor": "A broken coffee machine / A hundred extra days",
+      "narrative_purpose": "Turn equipment into a measure of time",
+      "emotion": "fatigue with dry humor",
+      "characters": [],
+      "environment": "work_floor",
+      "framing": "extreme close-up with deep background",
+      "lighting_palette": "hard fluorescent reflection, deep blue window",
+      "image_prompt": "The same old coffee machine, visibly patched at one corner, sits idle beside a row of rinsed paper cups; far beyond, small desk lamps remain lit in the dark work floor. No readable brand markings. Location continuity: Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene. Character continuity:  Camera: extreme close-up with deep background. Light and palette: hard fluorescent reflection, deep blue window. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "micro push through cups",
+      "start_seconds": 97.73,
+      "end_seconds": 105.79,
+      "duration_seconds": 8.06,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 15,
+      "section": "Pre-Chorus 2",
+      "lyric_anchor": "She stopped writing / I let the words stay",
+      "narrative_purpose": "Make listening the emotional pivot",
+      "emotion": "fragile honesty",
+      "characters": [
+        "Leah",
+        "Daniel"
+      ],
+      "environment": "interview_room",
+      "framing": "intimate over-shoulder close-up",
+      "lighting_palette": "soft neutral window light",
+      "image_prompt": "Leah's pen rests flat on the unmarked page; she looks up at Daniel with genuine attention. Daniel's shoulder remains in foreground, his posture still. Avoid apology or sudden conversion. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: intimate over-shoulder close-up. Light and palette: soft neutral window light. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "rack focus from pen to eyes",
+      "start_seconds": 105.79,
+      "end_seconds": 113.17,
+      "duration_seconds": 7.38,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 16,
+      "section": "Chorus 2",
+      "lyric_anchor": "Fix the hours / Keep the names / Of the people doing all the work",
+      "narrative_purpose": "Repeat the plea with worker faces present",
+      "emotion": "steadier conviction",
+      "characters": [
+        "Daniel",
+        "Ruth"
+      ],
+      "environment": "work_floor",
+      "framing": "wide layered through glass",
+      "lighting_palette": "cyan work light, small amber islands",
+      "image_prompt": "Memory of Daniel and Ruth with two indistinct coworkers cleaning up ordinary workstations at shift end; reflections in the glass layer their small efforts, no triumphant group pose. Location continuity: Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Camera: wide layered through glass. Light and palette: cyan work light, small amber islands. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow lateral track",
+      "start_seconds": 113.17,
+      "end_seconds": 119.74,
+      "duration_seconds": 6.57,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 17,
+      "section": "Chorus 2",
+      "lyric_anchor": "Don't call us a family / Then forget who stayed till nine",
+      "narrative_purpose": "Expose the mismatch of language and practice",
+      "emotion": "disappointment",
+      "characters": [],
+      "environment": "work_floor",
+      "framing": "symmetrical deep aisle",
+      "lighting_palette": "night fluorescent, nearly black glass",
+      "image_prompt": "Rows of practical work chairs under fluorescent strips; one chair is occupied only by a coat and a half-finished coffee cup, while a few task lights continue glowing. Silence in the geometry, no slogans. Location continuity: Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene. Character continuity:  Camera: symmetrical deep aisle. Light and palette: night fluorescent, nearly black glass. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow pull back",
+      "start_seconds": 119.74,
+      "end_seconds": 127.14,
+      "duration_seconds": 7.4,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 18,
+      "section": "Chorus 2 to bridge break",
+      "lyric_anchor": "You asked me why I'm leaving / So I'm telling you this time",
+      "narrative_purpose": "Let the interview sit in silence",
+      "emotion": "earned calm",
+      "characters": [
+        "Daniel",
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "wide static with plant foreground",
+      "lighting_palette": "silver afternoon and soft human warmth",
+      "image_prompt": "Daniel and Leah sit on opposite sides of the same scratched table after his statement, a long unforced pause; untouched cups, plant and clock are all visible. Neither cries or embraces. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: wide static with plant foreground. Light and palette: silver afternoon and soft human warmth. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "locked hold, tiny push",
+      "start_seconds": 127.14,
+      "end_seconds": 138.53,
+      "duration_seconds": 11.39,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 19,
+      "section": "Bridge - half time",
+      "lyric_anchor": "I don't need a perfect answer / Or a promise on the spot",
+      "narrative_purpose": "Avoid a false resolution",
+      "emotion": "measured openness",
+      "characters": [
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "three-quarter close-up",
+      "lighting_palette": "gentle desaturated daylight",
+      "image_prompt": "Leah sets the pen down beside the plain paper and takes a breath, considering what she heard without making a promise. Her face remains recognizably the same, neither defensive nor redeemed. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: three-quarter close-up. Light and palette: gentle desaturated daylight. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "small side dolly",
+      "start_seconds": 138.53,
+      "end_seconds": 145.65,
+      "duration_seconds": 7.12,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 20,
+      "section": "Bridge - half time",
+      "lyric_anchor": "Just ask the ones still working / What they're carrying home",
+      "narrative_purpose": "Shift attention to those who remain",
+      "emotion": "empathy",
+      "characters": [
+        "Ruth"
+      ],
+      "environment": "street",
+      "framing": "rear medium at bus stop",
+      "lighting_palette": "blue dusk, modest amber streetlight",
+      "image_prompt": "Ruth waits for a bus after work with a practical tote and cardigan, shoulders tired but upright; the office glows in the distance. The bag is ordinary, not a metaphorical burden made literal. Location continuity: Unspecified contemporary city outside the same office, bus stop and crosswalk under utilitarian streetlights; no recognizable branding or location claims. Character continuity: Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Camera: rear medium at bus stop. Light and palette: blue dusk, modest amber streetlight. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow follow from behind",
+      "start_seconds": 145.65,
+      "end_seconds": 152.74,
+      "duration_seconds": 7.09,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 21,
+      "section": "Final Chorus",
+      "lyric_anchor": "Fix the hours / Keep the names / Let the people doing all the work",
+      "narrative_purpose": "Return to the work floor with agency",
+      "emotion": "solidarity",
+      "characters": [
+        "Ruth",
+        "Daniel"
+      ],
+      "environment": "work_floor",
+      "framing": "low wide across desks",
+      "lighting_palette": "balanced fluorescent and window blue",
+      "image_prompt": "At the end of a shift Ruth turns off a task lamp while Daniel stacks the last folders; two coworkers close the day together, framed through the familiar desks and patched coffee machine. Location continuity: Same office work floor: low desks, visible cables, old coffee machine near a kitchenette, fluorescent ceiling panels, tall windows facing an anonymous city street. The night shift is ordinary labor, not a disaster scene. Character continuity: Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Camera: low wide across desks. Light and palette: balanced fluorescent and window blue. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "gentle crane down",
+      "start_seconds": 152.74,
+      "end_seconds": 159.1,
+      "duration_seconds": 6.36,
+      "timing_note": "LRC vocal entry"
+    },
+    {
+      "number": 22,
+      "section": "Final Chorus",
+      "lyric_anchor": "Go home when they say they'll go / Let their lives be more than time",
+      "narrative_purpose": "Visualize a boundary around work",
+      "emotion": "hope without certainty",
+      "characters": [
+        "Ruth"
+      ],
+      "environment": "reception",
+      "framing": "medium from behind the teal counter",
+      "lighting_palette": "soft amber near doorway",
+      "image_prompt": "Ruth slips her handbag over one shoulder and leaves the reception chair empty at the ordinary end of her shift; practical lights are still on for others, and the corridor remains lived in. Location continuity: Same company's lived-in reception area: worn teal counter, practical lamps, scuffed floor, small pinboard with all writing too soft to read, corridor to the work floor. Never a luxury lobby. Character continuity: Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Camera: medium from behind the teal counter. Light and palette: soft amber near doorway. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "lateral track toward exit",
+      "start_seconds": 159.1,
+      "end_seconds": 166.74,
+      "duration_seconds": 7.64,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 23,
+      "section": "Final Chorus to outro",
+      "lyric_anchor": "You asked me why I'm leaving / I told you what I know",
+      "narrative_purpose": "Finish the conversation without victory",
+      "emotion": "sober release",
+      "characters": [
+        "Daniel",
+        "Leah"
+      ],
+      "environment": "interview_room",
+      "framing": "wide doorway frame",
+      "lighting_palette": "late afternoon blue-grey and warm skin",
+      "image_prompt": "Daniel rises from the mismatched chair and leaves his untouched coffee on the table; Leah remains seated, looking at the space he occupied, her pen resting flat. No handshake or dramatic confrontation. Location continuity: Modest modern office meeting room: off-white walls, scratched pale wood table, two mismatched grey chairs, a broad-leaf plant by the window, paper coffee cups, analog wall clock, venetian blinds. Same layout each return. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Leah, the interviewer, woman in her early forties, light olive skin, compact build, softly square face, short dark curly hair with a little grey at the temples; charcoal jacket over a pale blue blouse, small silver stud earrings. Attentive and professionally composed, not a villain. Camera: wide doorway frame. Light and palette: late afternoon blue-grey and warm skin. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow pull through doorway",
+      "start_seconds": 166.74,
+      "end_seconds": 185.0,
+      "duration_seconds": 18.26,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 24,
+      "section": "Outro - bass resolves",
+      "lyric_anchor": "instrumental tail",
+      "narrative_purpose": "Leave the remaining workers in view",
+      "emotion": "open, unresolved care",
+      "characters": [
+        "Daniel",
+        "Ruth"
+      ],
+      "environment": "street",
+      "framing": "very wide from across crosswalk",
+      "lighting_palette": "blue hour with modest warm office windows",
+      "image_prompt": "Daniel walks away from the office toward the edge of frame while Ruth, much farther back, emerges into the same city street after her shift. They need not meet; both have lives beyond the building. Ordinary traffic and generous negative space. Location continuity: Unspecified contemporary city outside the same office, bus stop and crosswalk under utilitarian streetlights; no recognizable branding or location claims. Character continuity: Daniel, the departing employee and first-person male narrator, early thirties, medium brown skin, lean build, long oval face, straight dark eyebrows, short dark wavy hair, clean shaven; faded navy overshirt over an off-white T-shirt, dark work trousers, worn brown watch. Restrained expression, never theatrical. Ruth, the receptionist remembered by Daniel, woman in her fifties, deep brown skin, full cheeks, kind direct eyes, dark hair with a silver streak in a low bun; muted green cardigan over a cream blouse. Ordinary warmth, no saintly glow. Camera: very wide from across crosswalk. Light and palette: blue hour with modest warm office windows. Observational contemporary indie-film photography with gentle 35mm grain and tactile everyday surfaces; horizontal 16:9 cinematic frame for a 1920x1080 video. Natural faces, hands and anatomy. Underplayed emotion. No readable text, typography, logos, captions, subtitles, watermarks, collage or split screen.",
+      "camera_movement": "slow static hold",
+      "start_seconds": 185.0,
+      "end_seconds": 200.0,
+      "duration_seconds": 15.0,
+      "timing_note": "director estimate between LRC anchors"
+    }
+  ]
+}

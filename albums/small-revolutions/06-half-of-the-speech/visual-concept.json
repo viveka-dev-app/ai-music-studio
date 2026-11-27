@@ -1,0 +1,53 @@
+{
+  "title": "Half of the Speech",
+  "language": "English",
+  "audio": "output/Half of the Speech.wav",
+  "duration_seconds": 229.96,
+  "theme": "A daughter finds that a few plain words at her father's retirement gathering carry more love than a polished speech.",
+  "interpretation": {
+    "story": "At a modest retirement gathering, a daughter begins a prepared tribute. Her father smiles as he did when she was a child, and she abandons the rehearsed jokes. Her spoken memory of his tired but attentive homecomings opens into quiet memories of his workday routines. Later she imagines Sunday tea and the old album. He accepts the unfinished speech and helps clear the cups. The remaining words become a promise of ordinary future time together.",
+    "narrator": "An adult daughter addresses her father directly. The woman who sings is represented by the daughter; the song does not establish a spouse or other central relatives.",
+    "central_emotion": "Tender gratitude under embarrassment, becoming relief and unhurried closeness.",
+    "relationships": "Father and daughter, with unnamed colleagues and family as unobtrusive gathering guests.",
+    "indirect_emotions": "The too-high microphone and folded paper reveal self-consciousness; an absent lunch tin and unused bus stop suggest retirement's uncertainty; the cup and watch express his habitual care.",
+    "cultural_context": "An ordinary, unspecified contemporary family setting. The lyrics do not establish ethnicity or region; use consistent, unbranded local detail without assigning a ceremonial tradition.",
+    "musical_journey": "Felt-piano introduction; conversational verses; exposed pre-chorus; open, unhurried choruses; memory-led second verse; strings in the bridge; a quieter final chorus; piano-and-cello coda."
+  },
+  "central_narrative": "One gathering, remembered mornings, and the Sunday afternoon still to come; a speech becomes an ongoing conversation.",
+  "visual_style": "Poetic realism in a modest family drama, shot like a restrained 35mm independent film rather than a glossy retirement advertisement.",
+  "art_direction": "Tactile paper, ceramic cups, scuffed wooden furniture, simple clothing, and the silver watch. Keep the gathering and home physically credible and connected through the same people and objects.",
+  "palette_and_lighting": "Gathering: soft late-afternoon window light, muted teal, warm cream, walnut, and silver. Work memories: pre-dawn blue with practical kitchen amber. Sunday: clean, quiet daylight. Coda: warm light without a sunset cliché.",
+  "motifs": [
+    "half-folded speech",
+    "silver watch",
+    "ceramic cups",
+    "untouched or missing lunch tin",
+    "ordinary bus stop",
+    "father's attentive smile",
+    "time as shared domestic space"
+  ],
+  "characters": {
+    "daughter": {
+      "description": "The adult daughter and first-person narrator, about 35, medium-brown skin, oval face, dark almond eyes, small mole by her right cheek, dark shoulder-length wavy hair with a side part; muted teal blouse, charcoal trousers, small plain gold earrings, canvas shoulder bag. As a nine-year-old memory only: same eyes and mole, dark bob haircut, faded yellow cardigan.",
+      "continuity": "Same face and adult outfit throughout present day; canvas bag carries folded speech. Child version appears only as a brief memory."
+    },
+    "father": {
+      "description": "Her father, about 68, medium-brown skin, lean build, kind deep-set dark eyes, salt-and-pepper short hair and neat moustache; pale blue checked shirt with sleeves usually rolled, dark brown trousers, simple brown leather belt. The gifted silver watch appears on his left wrist during the gathering; he later takes it off to clear cups.",
+      "continuity": "Same face and checked shirt at gathering and Sunday; work-memory version has same features, a darker work jacket, and no retirement watch."
+    },
+    "guests": {
+      "description": "A few ordinary adult colleagues and relatives in subdued everyday clothes, softly present, no recurring individual identity or invented subplot."
+    }
+  },
+  "environments": {
+    "hall": "A small community-room retirement gathering: cream walls, tall left-hand windows, walnut rectangular table, plain upholstered chairs, modest cups and teapot, short microphone stand on the table, no banners or legible cards.",
+    "home": "The father's familiar compact house: pale sage kitchen, white ceramic sink, narrow wooden table, blue enamel lunch tin kept by the back door, kettle, worn photo album, simple curtains.",
+    "bus stop": "A quiet residential bus stop outside the same neighborhood at pre-dawn, worn bench, low brick wall, tree shadow, no readable signage or adverts.",
+    "Sunday": "The same compact home in afternoon daylight, with the narrow table, strong tea in mismatched ceramic cups and the old photo album."
+  },
+  "beginning": "A watch is presented and the daughter gathers herself to speak.",
+  "development": "Her carefully drafted words give way to one specific memory of being seen after a long workday.",
+  "climax": "Her father gently stops the speech, removes the watch and clears cups.",
+  "resolution": "The other half of the speech travels home in her bag; Sunday offers time to say it slowly.",
+  "continuity_method": "Repeat character and location descriptions in each prompt. Use a reviewed generated reference when supported; without reference conditioning, exact identity matching cannot be guaranteed."
+}

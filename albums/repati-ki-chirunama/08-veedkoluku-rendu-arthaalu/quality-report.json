@@ -1,0 +1,334 @@
+﻿{
+    "passed":  24,
+    "scenes":  [
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "d2a1d01fc26704a66a8cdd85f63a07e5bc34588790191813a2160b5964bca163",
+                       "issues":  [
+
+                                  ],
+                       "scene":  1,
+                       "file":  "images/scene-01.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "2469804beeeaf1c0d88ac2d1c5db24386d949532bc0115f4f24896ef274304ba",
+                       "issues":  [
+
+                                  ],
+                       "scene":  2,
+                       "file":  "images/scene-02.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "4ac204fc3c10de4a9c349c1bb2c58cd26f16c717676b4a0ae0670af46ad14c98",
+                       "issues":  [
+
+                                  ],
+                       "scene":  3,
+                       "file":  "images/scene-03.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "77c9c839374c60400a11cff844d44a4895912b4d73fa5f6f2d61b609139f4dbb",
+                       "issues":  [
+
+                                  ],
+                       "scene":  4,
+                       "file":  "images/scene-04.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "d361cc3b10d4e464a4e003ecd86ab6e9496c2a6fc9094fd94f71b5c68b521c96",
+                       "issues":  [
+
+                                  ],
+                       "scene":  5,
+                       "file":  "images/scene-05.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "cd52e861b27766b9544c461d1b6e75f9e346e097ce64682b8b048f3a9722e254",
+                       "issues":  [
+
+                                  ],
+                       "scene":  6,
+                       "file":  "images/scene-06.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "5effd8743eafa22cd94d16b9f4146c59d896f983e23b05ec2f4419655e5672b7",
+                       "issues":  [
+
+                                  ],
+                       "scene":  7,
+                       "file":  "images/scene-07.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "29ca2556656d05c724a082b92580aba98d5190466cb2c07dd09232ab3b9f0da0",
+                       "issues":  [
+
+                                  ],
+                       "scene":  8,
+                       "file":  "images/scene-08.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "b10f4f6dee02797eb0feef3a108f00df7ef9c6be7c7af1dfcd477bec5eefddd5",
+                       "issues":  [
+
+                                  ],
+                       "scene":  9,
+                       "file":  "images/scene-09.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "1ee7934567126a26906b98fabf26dd85166f96fd86cda27447808f42c9253252",
+                       "issues":  [
+
+                                  ],
+                       "scene":  10,
+                       "file":  "images/scene-10.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "82880327801eceacb911b838f2230fac9005187fe591adfe2bec05ae5ce080ea",
+                       "issues":  [
+
+                                  ],
+                       "scene":  11,
+                       "file":  "images/scene-11.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "877ad8c7c2dfeaf06a919f2adfe3df91e997685b3dfe36fe79f771c698b15c88",
+                       "issues":  [
+
+                                  ],
+                       "scene":  12,
+                       "file":  "images/scene-12.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "364dde1d1456272caed0cb5eea81877eee352cadfb3c2f2101bc46364828f123",
+                       "issues":  [
+
+                                  ],
+                       "scene":  13,
+                       "file":  "images/scene-13.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "ed35bec11f9305bac4dc9eb4d27a96473c73c3462b82c9942216ac1821921026",
+                       "issues":  [
+
+                                  ],
+                       "scene":  14,
+                       "file":  "images/scene-14.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "73a692a1a5e81f9851b6238fec040fbc173718f61debb8d3c5a5ffe1493c8e31",
+                       "issues":  [
+
+                                  ],
+                       "scene":  15,
+                       "file":  "images/scene-15.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "10978384e31385bf09d3bdfaea213bbd2ba466d398060d99f3706b36b5114bba",
+                       "issues":  [
+
+                                  ],
+                       "scene":  16,
+                       "file":  "images/scene-16.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "5b6120321d0e59acedeb8c932e6a0c25c8506be5fdd07c11a38a80a0b6b299b6",
+                       "issues":  [
+
+                                  ],
+                       "scene":  17,
+                       "file":  "images/scene-17.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "8ceeddc852857020c165a9849109a5aa412f3e2414605bfee65bee01a1028fdc",
+                       "issues":  [
+
+                                  ],
+                       "scene":  18,
+                       "file":  "images/scene-18.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "28e3e9967b4b88dc88b6fe05aa1ef9a2db0049b898170b06a7ec5f4b29dd59e2",
+                       "issues":  [
+
+                                  ],
+                       "scene":  19,
+                       "file":  "images/scene-19.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "b41f0903f2aa09668f06960032746bb325dd02fdd90477e152bb3f3e9ce24fd0",
+                       "issues":  [
+
+                                  ],
+                       "scene":  20,
+                       "file":  "images/scene-20.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "d1e59b9ecf161d565af20aeadfb3e8cc2c6acaa90b550eed1d0227a569bf53c3",
+                       "issues":  [
+
+                                  ],
+                       "scene":  21,
+                       "file":  "images/scene-21.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "fdba27a8c5f2360cc01c6aec9c0aa5a01ceefa21041284fa7eeb1043ce28eb76",
+                       "issues":  [
+
+                                  ],
+                       "scene":  22,
+                       "file":  "images/scene-22.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "5e595b0fba6b48d495353c7e7b46df687bfdc2926428df93d6e20e4adebbccc5",
+                       "issues":  [
+
+                                  ],
+                       "scene":  23,
+                       "file":  "images/scene-23.png"
+                   },
+                   {
+                       "passed":  true,
+                       "size":  [
+                                    1672,
+                                    941
+                                ],
+                       "sha256":  "93225616b0f15c3badf7a9c1cddc59ba1fd0ccdfaa7b6b42fe782e5613c9a969",
+                       "issues":  [
+
+                                  ],
+                       "scene":  24,
+                       "file":  "images/scene-24.png"
+                   }
+               ],
+    "manual_review_required":  [
+                                   "Optional full-resolution frame-by-frame editorial review before publication"
+                               ],
+    "visual_review":  {
+                          "method":  "Contact-sheet inspection of all 24 scenes; full-size inspection of selected identity, hand, key, cup and plant frames",
+                          "observations":  [
+                                               "Initial unwanted character appearances and late box continuity errors were regenerated",
+                                               "Plant and cup continuity in scenes 17 and 19 was regenerated",
+                                               "Final sequence follows packing, two perspectives, plant and coffee promise, farewell and new-home outlook"
+                                           ],
+                          "limitations":  [
+                                              "No automated OCR or anatomy detector was available",
+                                              "Reference-guided generation does not guarantee pixel-perfect face and object continuity"
+                                          ]
+                      },
+    "checked_at":  "2026-11-20T08:22:15.4016457Z",
+    "status":  "24 images present; file checks passed; contact-sheet visual review completed"
+}

@@ -1,0 +1,448 @@
+﻿{
+    "audio":  "output/వీడ్కోలుకు రెండు అర్థాలు.wav",
+    "duration_seconds":  189.2,
+    "timing_source":  "Measured PCM WAV duration and LRC lyric starts; instrumental and intra-section cuts are editorial estimates",
+    "scenes":  [
+                   {
+                       "number":  1,
+                       "section":  "Intro",
+                       "lyric_anchor":  "Interlocking guitars",
+                       "narrative_purpose":  "Establish the shared home before the move",
+                       "emotion":  "expectant calm",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "wide from kitchen doorway",
+                       "lighting_palette":  "late-afternoon sage and honey",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. Half-packed apartment: she folds a cloth beside three plain cardboard boxes while he carries an empty box into frame; plant and two coffee cups visible in separate corners. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: wide from kitchen doorway. Lighting: late-afternoon sage and honey.",
+                       "start_seconds":  0,
+                       "end_seconds":  17.69,
+                       "duration_seconds":  17.69,
+                       "camera_movement":  "slow lateral reveal"
+                   },
+                   {
+                       "number":  2,
+                       "section":  "Verse 1 · Female",
+                       "lyric_anchor":  "పెట్టెల మీద పేర్లు రాశా / బట్టలు, పుస్తకాలు",
+                       "narrative_purpose":  "Show her orderly readiness",
+                       "emotion":  "practical resolve",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "tight overhead detail",
+                       "lighting_palette":  "soft window light",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. Her hand closes a plain unlabeled cardboard box beside folded clothes and books; her face only partly visible at frame edge. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: tight overhead detail. Lighting: soft window light.",
+                       "start_seconds":  17.69,
+                       "end_seconds":  23.57,
+                       "duration_seconds":  5.88,
+                       "camera_movement":  "locked overhead"
+                   },
+                   {
+                       "number":  3,
+                       "section":  "Verse 1 · Female",
+                       "lyric_anchor":  "ఆఖరి పెట్టె మూసి / తలుపు వైపు చూశా",
+                       "narrative_purpose":  "Give the door its first emotional weight",
+                       "emotion":  "hesitant anticipation",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "medium profile through stacked boxes",
+                       "lighting_palette":  "warm rim light",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. She rests one palm on the last sealed box and glances toward the open apartment door; her posture says she is ready. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: medium profile through stacked boxes. Lighting: warm rim light.",
+                       "start_seconds":  23.57,
+                       "end_seconds":  29.06,
+                       "duration_seconds":  5.49,
+                       "camera_movement":  "gentle push"
+                   },
+                   {
+                       "number":  4,
+                       "section":  "Verse 1 · Female",
+                       "lyric_anchor":  "ఈ గదిలో బాగున్నా / ఇక వెళ్లాలనుంది",
+                       "narrative_purpose":  "Hold affection and desire for change together",
+                       "emotion":  "grateful restlessness",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "wide negative-space room view",
+                       "lighting_palette":  "late golden window light",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. She stands between the familiar window and packed boxes, neither touching the door nor looking back at anyone. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: wide negative-space room view. Lighting: late golden window light.",
+                       "start_seconds":  29.06,
+                       "end_seconds":  34.74,
+                       "duration_seconds":  5.68,
+                       "camera_movement":  "slow dolly right"
+                   },
+                   {
+                       "number":  5,
+                       "section":  "Verse 1 · Female",
+                       "lyric_anchor":  "కొత్త ఇంటి కిటికీలో / ఉదయం చూడాలనుంది",
+                       "narrative_purpose":  "Visualize the future she wants",
+                       "emotion":  "quiet optimism",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "new_flat",
+                       "framing":  "low wide view toward window",
+                       "lighting_palette":  "pale imagined morning blue",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. Future-facing visual thought: she opens an east-facing window in a modest empty new flat; one unobstructed beam crosses the bare floor. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: modest unfurnished new apartment across town, pale walls, clean floor, large east-facing window. Framing: low wide view toward window. Lighting: pale imagined morning blue.",
+                       "start_seconds":  34.74,
+                       "end_seconds":  41.1,
+                       "duration_seconds":  6.36,
+                       "camera_movement":  "slow lift"
+                   },
+                   {
+                       "number":  6,
+                       "section":  "Verse 2 · Male",
+                       "lyric_anchor":  "గోడ గడియారం తీస్తే / తెల్ల వలయం మిగిలింది",
+                       "narrative_purpose":  "Mark the absence materially",
+                       "emotion":  "private loss",
+                       "characters":  [
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "close detail from behind shoulder",
+                       "lighting_palette":  "muted afternoon",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. He holds the removed plain wall clock low; the pale circular mark on the sage wall is in sharp focus above the table. Character continuity: Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: close detail from behind shoulder. Lighting: muted afternoon.",
+                       "start_seconds":  41.1,
+                       "end_seconds":  46.61,
+                       "duration_seconds":  5.51,
+                       "camera_movement":  "static close"
+                   },
+                   {
+                       "number":  7,
+                       "section":  "Verse 2 · Male",
+                       "lyric_anchor":  "నీ పెట్టెలు వెళ్లిపోతే / గది ఎంత పెద్దదో",
+                       "narrative_purpose":  "Make the room feel newly large",
+                       "emotion":  "disorientation",
+                       "characters":  [
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "very wide corner angle",
+                       "lighting_palette":  "cooling window light",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. He appears small near the far wall of the partly emptied living room; floor space dominates, clock mark remains visible. Character continuity: Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: very wide corner angle. Lighting: cooling window light.",
+                       "start_seconds":  46.61,
+                       "end_seconds":  52.76,
+                       "duration_seconds":  6.15,
+                       "camera_movement":  "slow pull back"
+                   },
+                   {
+                       "number":  8,
+                       "section":  "Verse 2 · Male",
+                       "lyric_anchor":  "నీకిదొక కొత్త ఊరు / నాకిదే పాత ఇల్లు",
+                       "narrative_purpose":  "Contrast departure and staying",
+                       "emotion":  "tender asymmetry",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "two-shot separated by doorway",
+                       "lighting_palette":  "warm interior versus cooler landing",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. She carries a box toward the threshold while he remains beside the old table; both are active, no staged goodbye pose. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: two-shot separated by doorway. Lighting: warm interior versus cooler landing.",
+                       "start_seconds":  52.76,
+                       "end_seconds":  58.01,
+                       "duration_seconds":  5.25,
+                       "camera_movement":  "lateral track"
+                   },
+                   {
+                       "number":  9,
+                       "section":  "Verse 2 · Male",
+                       "lyric_anchor":  "ఒకే సాయంత్రానికి / రెండు మాటలయ్యాయి",
+                       "narrative_purpose":  "Show two perspectives in one frame",
+                       "emotion":  "mutual understanding",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "balanced medium two-shot",
+                       "lighting_palette":  "soft mixed twilight",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. Across the same living room, her hands settle on a box and his hand steadies the plant; their glances meet without a forced smile. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: balanced medium two-shot. Lighting: soft mixed twilight.",
+                       "start_seconds":  58.01,
+                       "end_seconds":  63.95,
+                       "duration_seconds":  5.94,
+                       "camera_movement":  "locked frame"
+                   },
+                   {
+                       "number":  10,
+                       "section":  "Chorus · Female",
+                       "lyric_anchor":  "నీకు వీడ్కోలు / నాకు మొదలు",
+                       "narrative_purpose":  "Let her beginning lead",
+                       "emotion":  "hopeful ache",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "landing",
+                       "framing":  "medium from inside doorway",
+                       "lighting_palette":  "warm bulb and blue dusk",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. She pauses just inside the familiar open doorway with a light cloth bag, facing the stairwell but keeping both feet on the apartment tile. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: narrow cream-painted landing, iron stair railing, warm wall bulb, old-flat door opening inward. Framing: medium from inside doorway. Lighting: warm bulb and blue dusk.",
+                       "start_seconds":  63.95,
+                       "end_seconds":  71.39,
+                       "duration_seconds":  7.44,
+                       "camera_movement":  "gentle follow"
+                   },
+                   {
+                       "number":  11,
+                       "section":  "Chorus · Male",
+                       "lyric_anchor":  "నీకు మొదలు / నాకు వీడ్కోలు",
+                       "narrative_purpose":  "Give his response equal dignity",
+                       "emotion":  "accepting sadness",
+                       "characters":  [
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "medium from landing inward",
+                       "lighting_palette":  "dim warm room",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. From the threshold, he stands by the empty wall space, one hand resting on the door edge, watching her prepare to leave without grasping. Character continuity: Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: medium from landing inward. Lighting: dim warm room.",
+                       "start_seconds":  71.39,
+                       "end_seconds":  75.97,
+                       "duration_seconds":  4.58,
+                       "camera_movement":  "slow push inward"
+                   },
+                   {
+                       "number":  12,
+                       "section":  "Chorus · Both",
+                       "lyric_anchor":  "తాళం ఒక్కటే / చేతులు రెండే / మళ్లీ కలిసే రోజు",
+                       "narrative_purpose":  "Make the shared key tangible",
+                       "emotion":  "trust",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "landing",
+                       "framing":  "intimate hand detail",
+                       "lighting_palette":  "warm bulb on skin",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. One ordinary brass key lies across her open palm as his hand gently touches it for a moment, both still at the inside edge of the doorway; only two hands, anatomically clear. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: narrow cream-painted landing, iron stair railing, warm wall bulb, old-flat door opening inward. Framing: intimate hand detail. Lighting: warm bulb on skin.",
+                       "start_seconds":  75.97,
+                       "end_seconds":  87.79,
+                       "duration_seconds":  11.82,
+                       "camera_movement":  "locked macro"
+                   },
+                   {
+                       "number":  13,
+                       "section":  "Verse 3 · Female",
+                       "lyric_anchor":  "చిన్న మొక్క నువ్వే ఉంచుకో / నీళ్లు పోయడం మర్చిపోకు",
+                       "narrative_purpose":  "Turn grief into a practical gift",
+                       "emotion":  "affectionate care",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "medium at window",
+                       "lighting_palette":  "last warm daylight",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. She hands him the small terracotta potted plant near the barred window; he takes its weight with both hands, a conversational half-smile. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: medium at window. Lighting: last warm daylight.",
+                       "start_seconds":  87.79,
+                       "end_seconds":  93.42,
+                       "duration_seconds":  5.63,
+                       "camera_movement":  "slow arc"
+                   },
+                   {
+                       "number":  14,
+                       "section":  "Verse 3 · Female",
+                       "lyric_anchor":  "ఆదివారం వచ్చేస్తా / కాఫీ నువ్వే పెట్టాలి",
+                       "narrative_purpose":  "Set a concrete next meeting",
+                       "emotion":  "playful reassurance",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "close on cups and gestures",
+                       "lighting_palette":  "kitchen tungsten",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. Her finger points lightly to two plain ceramic cups on the kitchen shelf while he reaches for a steel coffee pot; no writing or labels. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: close on cups and gestures. Lighting: kitchen tungsten.",
+                       "start_seconds":  93.42,
+                       "end_seconds":  99.13,
+                       "duration_seconds":  5.71,
+                       "camera_movement":  "gentle tilt"
+                   },
+                   {
+                       "number":  15,
+                       "section":  "Verse 4 · Male",
+                       "lyric_anchor":  "మొక్కని కిటికీలో పెడతా",
+                       "narrative_purpose":  "Show him accepting his task",
+                       "emotion":  "grounding",
+                       "characters":  [
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "profile medium with window foreground",
+                       "lighting_palette":  "cool dusk and warm room",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. He places the same terracotta plant on the same barred west window ledge; leaves catch the remaining light. Character continuity: Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: profile medium with window foreground. Lighting: cool dusk and warm room.",
+                       "start_seconds":  99.13,
+                       "end_seconds":  104.38,
+                       "duration_seconds":  5.25,
+                       "camera_movement":  "slow push"
+                   },
+                   {
+                       "number":  16,
+                       "section":  "Verse 4 · Male",
+                       "lyric_anchor":  "కప్పులు రెండూ ఉంచుతా / ఈ గది మారిపోయినా",
+                       "narrative_purpose":  "Reserve a place without pretending nothing changed",
+                       "emotion":  "hope amid absence",
+                       "characters":  [
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "still-life wide with man soft background",
+                       "lighting_palette":  "quiet tungsten",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. The two plain coffee cups remain side by side on the low table in the emptied room; he stands out of focus near the clock mark. Character continuity: Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: still-life wide with man soft background. Lighting: quiet tungsten.",
+                       "start_seconds":  104.38,
+                       "end_seconds":  110.28,
+                       "duration_seconds":  5.9,
+                       "camera_movement":  "locked frame"
+                   },
+                   {
+                       "number":  17,
+                       "section":  "Verse 4 · Male",
+                       "lyric_anchor":  "మన మాట మారదుగా",
+                       "narrative_purpose":  "Let friendship exist in small action",
+                       "emotion":  "assurance",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "close two-shot at eye level",
+                       "lighting_palette":  "soft interior amber",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. They exchange an ordinary knowing look while adjusting the plant\u0027s position; friendly warmth, no romantic touch. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: close two-shot at eye level. Lighting: soft interior amber.",
+                       "start_seconds":  110.28,
+                       "end_seconds":  117.68,
+                       "duration_seconds":  7.4,
+                       "camera_movement":  "subtle handheld drift"
+                   },
+                   {
+                       "number":  18,
+                       "section":  "Second chorus · Female",
+                       "lyric_anchor":  "నీకు వీడ్కోలు / నాకు మొదలు",
+                       "narrative_purpose":  "Return to her forward motion",
+                       "emotion":  "steadier resolve",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "landing",
+                       "framing":  "wide down stairwell",
+                       "lighting_palette":  "twilight blue with warm bulb",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. She descends the first stairs carrying her cloth bag, the old-flat doorway still visible high behind her. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: narrow cream-painted landing, iron stair railing, warm wall bulb, old-flat door opening inward. Framing: wide down stairwell. Lighting: twilight blue with warm bulb.",
+                       "start_seconds":  117.68,
+                       "end_seconds":  122.26,
+                       "duration_seconds":  4.58,
+                       "camera_movement":  "slow high-angle follow"
+                   },
+                   {
+                       "number":  19,
+                       "section":  "Second chorus · Male and both",
+                       "lyric_anchor":  "నీకు మొదలు / నాకు వీడ్కోలు / తాళం ఒక్కటే",
+                       "narrative_purpose":  "Reframe the same departure as a bond",
+                       "emotion":  "wistful commitment",
+                       "characters":  [
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "low close on key and table",
+                       "lighting_palette":  "warm pool amid blue dusk",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. He sets the single brass key on the old table between the plant and paired cups; his hand remains briefly in frame. Character continuity: Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: low close on key and table. Lighting: warm pool amid blue dusk.",
+                       "start_seconds":  122.26,
+                       "end_seconds":  131.77,
+                       "duration_seconds":  9.51,
+                       "camera_movement":  "slow push on objects"
+                   },
+                   {
+                       "number":  20,
+                       "section":  "Bridge · Female",
+                       "lyric_anchor":  "వచ్చే ఆదివారం?",
+                       "narrative_purpose":  "Make the question human and specific",
+                       "emotion":  "tentative warmth",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "landing",
+                       "framing":  "over-shoulder toward old door",
+                       "lighting_palette":  "warm landing bulb",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. At the turn of the stairs she looks back over her shoulder toward the open apartment door, eyebrows lifted in a gentle question. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: narrow cream-painted landing, iron stair railing, warm wall bulb, old-flat door opening inward. Framing: over-shoulder toward old door. Lighting: warm landing bulb.",
+                       "start_seconds":  131.77,
+                       "end_seconds":  136.68,
+                       "duration_seconds":  4.91,
+                       "camera_movement":  "short handheld hold"
+                   },
+                   {
+                       "number":  21,
+                       "section":  "Bridge · Male",
+                       "lyric_anchor":  "కాఫీ రెడీగా ఉంటుంది / అయితే వెళ్లొస్తా",
+                       "narrative_purpose":  "Answer through action rather than display",
+                       "emotion":  "reassurance",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "landing",
+                       "framing":  "medium two-shot across threshold",
+                       "lighting_palette":  "warm inside, cool outside",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. He raises one of the plain coffee cups in a tiny promise; she answers with a restrained smile from the landing. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: narrow cream-painted landing, iron stair railing, warm wall bulb, old-flat door opening inward. Framing: medium two-shot across threshold. Lighting: warm inside, cool outside.",
+                       "start_seconds":  136.68,
+                       "end_seconds":  142.06,
+                       "duration_seconds":  5.38,
+                       "camera_movement":  "small pan between faces"
+                   },
+                   {
+                       "number":  22,
+                       "section":  "Final chorus · Both",
+                       "lyric_anchor":  "ఈ రోజు వీడ్కోలు / రేపు కొత్త రోజు",
+                       "narrative_purpose":  "Complete the physical goodbye",
+                       "emotion":  "mixed relief and ache",
+                       "characters":  [
+                                          "woman",
+                                          "man"
+                                      ],
+                       "environment":  "landing",
+                       "framing":  "wide fixed threshold shot",
+                       "lighting_palette":  "blue twilight, warm room",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. She continues down the stairs; he remains at the door for a beat, leaving space between them without a dramatic embrace. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals; Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: narrow cream-painted landing, iron stair railing, warm wall bulb, old-flat door opening inward. Framing: wide fixed threshold shot. Lighting: blue twilight, warm room.",
+                       "start_seconds":  142.06,
+                       "end_seconds":  151,
+                       "duration_seconds":  8.94,
+                       "camera_movement":  "locked wide"
+                   },
+                   {
+                       "number":  23,
+                       "section":  "Final chorus · Both",
+                       "lyric_anchor":  "ఇల్లు మారినా సరే / స్నేహం ఇక్కడే ఉంది",
+                       "narrative_purpose":  "Keep the connection in the changed room",
+                       "emotion":  "durable affection",
+                       "characters":  [
+                                          "man"
+                                      ],
+                       "environment":  "old_flat",
+                       "framing":  "wide from opposite corner",
+                       "lighting_palette":  "warm lamp after dusk",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. He returns to the room, watering the small plant at the barred window; the two cups remain in view and the white clock mark is still there. Character continuity: Telugu man, 30, medium-brown skin, lean, long oval face, dark eyes, short curly black hair, neat moustache and light stubble, washed rust rolled-sleeve cotton shirt, charcoal trousers, dark sandals, black thread bracelet. Location continuity: modest Telugu shared apartment, sage plaster wall, cream tile, barred west window with faded cream curtain, dark wood low table, small kitchen with steel vessels. Framing: wide from opposite corner. Lighting: warm lamp after dusk.",
+                       "start_seconds":  151,
+                       "end_seconds":  166,
+                       "duration_seconds":  15,
+                       "camera_movement":  "slow inward dolly"
+                   },
+                   {
+                       "number":  24,
+                       "section":  "Outro · Guitar harmonies",
+                       "lyric_anchor":  "Instrumental resolution",
+                       "narrative_purpose":  "Leave a forward-looking visual echo",
+                       "emotion":  "quiet hope",
+                       "characters":  [
+                                          "woman"
+                                      ],
+                       "environment":  "new_flat",
+                       "framing":  "wide from behind at window",
+                       "lighting_palette":  "imagined pale next-morning light",
+                       "image_prompt":  "Photorealistic poetic-naturalist film still, 16:9 horizontal frame for 1920x1080 video, believable anatomy and restrained emotion, subtle film grain, practical light, no text, captions, legible labels, logos or watermarks. Future-facing visual thought: in the unfurnished new flat she stands at the open east window with a single box nearby; an ordinary street is softly visible beyond. Character continuity: Telugu woman, 29, medium-brown skin, oval face, dark eyes, shoulder-length wavy black hair tucked behind one ear, muted teal cotton kurta, off-white trousers, silver studs, tan sandals. Location continuity: modest unfurnished new apartment across town, pale walls, clean floor, large east-facing window. Framing: wide from behind at window. Lighting: imagined pale next-morning light.",
+                       "start_seconds":  166,
+                       "end_seconds":  189.2,
+                       "duration_seconds":  23.2,
+                       "camera_movement":  "slow rise"
+                   }
+               ]
+}

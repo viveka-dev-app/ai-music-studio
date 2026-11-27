@@ -1,0 +1,146 @@
+{
+    "song":  "Someone Hit Record",
+    "provider":  "OpenAI built-in image generation tool",
+    "model":  "not exposed by built-in tool",
+    "parameters":  {
+                       "prompt_source":  "storyboard.json image_prompt",
+                       "requested_aspect_ratio":  "16:9",
+                       "delivery_size":  [
+                                             1920,
+                                             1080
+                                         ],
+                       "delivery_transform":  "aspect-preserving crop or padding, then resize; never distort",
+                       "transparent_background":  false
+                   },
+    "generation_status":  "complete",
+    "image_count":  24,
+    "requested_image_count":  24,
+    "costs":  {
+                  "actual_usd":  null,
+                  "estimated_usd":  null,
+                  "note":  "Built-in image tool does not expose billing or per-image prices"
+              },
+    "scenes":  {
+                   "1":  {
+                             "file":  "images/scene-01.png",
+                             "status":  "generated",
+                             "attempts":  2
+                         },
+                   "2":  {
+                             "file":  "images/scene-02.png",
+                             "status":  "generated",
+                             "attempts":  2
+                         },
+                   "3":  {
+                             "file":  "images/scene-03.png",
+                             "status":  "generated",
+                             "attempts":  1
+                         },
+                   "4":  {
+                             "file":  "images/scene-04.png",
+                             "status":  "generated",
+                             "attempts":  1
+                         },
+                   "5":  {
+                             "file":  "images/scene-05.png",
+                             "status":  "generated",
+                             "attempts":  2
+                         },
+                   "6":  {
+                             "file":  "images/scene-06.png",
+                             "status":  "generated",
+                             "attempts":  1
+                         },
+                   "7":  {
+                             "file":  "images/scene-07.png",
+                             "status":  "generated",
+                             "attempts":  2
+                         },
+                   "8":  {
+                             "file":  "images/scene-08.png",
+                             "status":  "generated",
+                             "attempts":  2
+                         },
+                   "9":  {
+                             "file":  "images/scene-09.png",
+                             "status":  "generated",
+                             "attempts":  2
+                         },
+                   "10":  {
+                              "file":  "images/scene-10.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "11":  {
+                              "file":  "images/scene-11.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "12":  {
+                              "file":  "images/scene-12.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "13":  {
+                              "file":  "images/scene-13.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "14":  {
+                              "file":  "images/scene-14.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "15":  {
+                              "file":  "images/scene-15.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "16":  {
+                              "file":  "images/scene-16.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "17":  {
+                              "file":  "images/scene-17.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "18":  {
+                              "file":  "images/scene-18.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "19":  {
+                              "file":  "images/scene-19.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "20":  {
+                              "file":  "images/scene-20.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "21":  {
+                              "file":  "images/scene-21.png",
+                              "status":  "generated",
+                              "attempts":  2
+                          },
+                   "22":  {
+                              "file":  "images/scene-22.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "23":  {
+                              "file":  "images/scene-23.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          },
+                   "24":  {
+                              "file":  "images/scene-24.png",
+                              "status":  "generated",
+                              "attempts":  1
+                          }
+               },
+    "completed_at_utc":  "2026-11-21T15:51:28.3952395Z"
+}

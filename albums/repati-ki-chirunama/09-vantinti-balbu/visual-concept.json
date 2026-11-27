@@ -1,0 +1,37 @@
+{
+  "title": "వంటింటి బల్బు",
+  "language": "Telugu",
+  "theme": "Care expressed through practical acts in a shared home",
+  "central_narrative": "A tired man comes home after work. Someone close to him has left dinner and a short kitchen note. While that person sleeps, he quietly prepares their morning coffee and leaves a note in return.",
+  "narrator": "First-person male narrator; the exact family or romantic relationship to the other household member is unspecified in the lyrics.",
+  "emotion_arc": [
+    "workday fatigue",
+    "surprise and relief",
+    "quiet gratitude",
+    "reciprocal care",
+    "peaceful closure"
+  ],
+  "characters": {
+    "narrator": "Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch",
+    "other_household_member": "Adult household member, seen only indirectly or in a sleeping silhouette; identity and relationship intentionally unspecified"
+  },
+  "environments": {
+    "home": "modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb",
+    "stairwell": "ordinary four-floor apartment stairwell with concrete walls and muted tube light",
+    "bedroom": "closed, dark bedroom in the same apartment"
+  },
+  "visual_style": "poetic realism with observational framing, tactile domestic details and believable low light",
+  "palette": "cool muted blue in the stairwell and dark rooms; warm amber in the kitchen; faint predawn blue at the end",
+  "motifs": [
+    "single kitchen bulb",
+    "two small handwritten notes with unreadable writing",
+    "steel dinner plate",
+    "water vessel and coffee cup",
+    "thresholds between dark and warm rooms"
+  ],
+  "beginning": "The lighted kitchen waits in an otherwise dark apartment.",
+  "development": "The narrator arrives exhausted, finds dinner and the first note, and eats alone but no longer feels alone.",
+  "climax": "He answers the act of care by preparing coffee water and his own note.",
+  "resolution": "Both notes rest on the refrigerator; he sets out a cup and turns off the bulb.",
+  "continuity_note": "Keep the narrator in the same clothing throughout one evening. Do not define the other household member more specifically than the lyrics do."
+}

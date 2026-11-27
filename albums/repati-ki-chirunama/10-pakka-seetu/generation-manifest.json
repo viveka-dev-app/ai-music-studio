@@ -1,0 +1,136 @@
+{
+  "provider": "OpenAI built-in image_gen",
+  "model": "built-in (model identifier unavailable)",
+  "parameters": {
+    "transparent_background": false,
+    "requested_aspect_ratio": "16:9",
+    "format": "PNG"
+  },
+  "image_count": 24,
+  "status": "generated and reviewed",
+  "estimated_spend_usd": null,
+  "actual_cost_usd": null,
+  "cost_note": "Built-in tool does not expose per-image billing.",
+  "scenes": {
+    "1": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "3024298b12437ad3c7479f127c4f79227c0d571cd8680469db3bb7acc4ae22be"
+    },
+    "2": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "42de42c771eea21d9b66c64c731d9668c82e12ef9e9f373521095869cb2b1c71"
+    },
+    "3": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "03796c844dda40b192c055ce0a677082d84b752179f69d77f0ab706bbdff787b"
+    },
+    "4": {
+      "status": "generated",
+      "attempts": 2,
+      "sha256": "8022a7587b7225fa5589a50c2b34988e51179ae4856b7031016a1c934e659b7c"
+    },
+    "5": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "d336efb2c4b6ff63200612a09ee5440bf1b6312848bbf67deed284c918fc844e"
+    },
+    "6": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "1ade3d6eb936ef0fe1b88dcf869cd65ecb1ca68d169408384560d1d9c5b05986"
+    },
+    "7": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "ec882e702154c66a36d5fd2aff7f440c2b72528984e21c587c30e15e0bb2bda7"
+    },
+    "8": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "cac02adc2df2c78228b430d0792801c57a728c8aa1556ccfe17ea49ba3b3a286"
+    },
+    "9": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "5ca28da44a6e272933236cc1052aac8a371f4252c6b4457c38034ffa8623c9d0"
+    },
+    "10": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "d50c3f06445f6255246c01d9fedeadf483383a2e59f2a8710e1acd0ddb22ff4c"
+    },
+    "11": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "03fc02473293461ce7f608fdb050d3ace4adc6c75e746a91fe3bbe8f07f918df"
+    },
+    "12": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "2ab5e7fdcc48f38c3fe9290969b102cc26eac13fffbf389c359e67f12de74cf3"
+    },
+    "13": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "67719580742564e322412d7690bbd829f9ce2dc3f4912d4dc392d7b9e3da9bcb"
+    },
+    "14": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "860b6df0974c0fb802569c48a430b76053cf2d8989704e7889bbdaeed6f468b1"
+    },
+    "15": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "fc2eebd28b6f9ca281156d9471084c7f0a61bea1d4eb9b1d53c03ed10718a909"
+    },
+    "16": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "332503e62e80d1378558a71a3e92f056eb64edabeb55978478bfbc906cbd6a16"
+    },
+    "17": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "eedb3ced738883b123bfa18751d728299df07ba4e8bdb5cd6faffa572e7cc84d"
+    },
+    "18": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "1f68374b0524f5f5f72e1dbf645e6c039c0c8c1dfd6a5aaff232add4af8e23d8"
+    },
+    "19": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "43e81a0109dd39db70ffeef4a5d5a5b85396aea69142388260cdea084c1cc839"
+    },
+    "20": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "8540b96d6e3b4ab5a78f31858d6216e3dc689d7180308a5a379ae870e4d3d09a"
+    },
+    "21": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "489312602c6c45570b5388cd8b2a0dfca039a292b55faa5ee4552da99de903e5"
+    },
+    "22": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "2dd8ce5e34a94442eaf388c15d01160a3a4c710226766b84335ce201e3f90ee5"
+    },
+    "23": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "80c6bc37767470957ca29eaf8df515c1588dd99df5587bf6d8da2f152f095920"
+    },
+    "24": {
+      "status": "generated",
+      "attempts": 1,
+      "sha256": "c9d13b360e1531b3e5404fe3b3915b0ae493596f34062636e2b47faf7621eacf"
+    }
+  }
+}

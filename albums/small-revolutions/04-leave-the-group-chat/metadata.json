@@ -1,0 +1,27 @@
+{
+  "number": 4,
+  "title": "Leave the Group Chat",
+  "language": "en",
+  "vocal": "Female",
+  "bpm_target": 94,
+  "key_suggestion": "F# minor",
+  "genre": "Minimal electronic dream pop",
+  "suno": {
+    "variant_a": "style_a.txt",
+    "variant_b": "style_b.txt",
+    "candidate_slots": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "selected_candidate": null,
+    "selected_suno_id": null,
+    "downloaded_master": null
+  },
+  "production_status": "video_rendered_review_pending",
+  "youtube": {
+    "selected": true,
+    "published": false
+  }
+}

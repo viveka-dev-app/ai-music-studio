@@ -1,0 +1,59 @@
+{
+  "title": "The Smallest Stage",
+  "language": "English",
+  "source_audio": "output/The Smallest Stage.wav",
+  "genre_and_atmosphere": "Intimate indie folk / chamber pop, female lead and acoustic guitar. The metadata's 78 BPM is a target, not a measured tempo; the WAV's section energy is restrained throughout.",
+  "song_interpretation": {
+    "story": "A nervous singer plays an open mic in a small neighborhood bar. The host mispronounces her name; only three of six chairs are occupied. She remembers singing freely alone above a laundromat. A woman in a coat stays in the doorway and joins the last line. The singer leaves without an encore or phone spectacle, but someone asks her name again. The modest exchange is enough.",
+    "narrator": "The first-person female singer, called Nora in this visual treatment solely for continuity; the lyric gives no name. Images remain close to her experience.",
+    "central_emotion": "Vulnerability moving toward quiet belonging and self-acceptance, without triumphal fame.",
+    "relationships": "Nora and the doorway listener are strangers joined briefly by a song. The host and bartender are ordinary venue staff. No romance or pre-existing relationship is implied.",
+    "implied_memories": "Nora once sang louder in her room above the laundromat because nobody could hear; this appears as a brief memory, not a separate performance event.",
+    "indirect_emotions": "A cable near a shoe, empty chairs, stacked cups, a refrigerator hum, a held breath and a coat kept on convey anxiety. An audience member's remembered lyric and a second request for her name convey recognition.",
+    "cultural_context": "An English-language neighborhood open mic with folding chairs, a bar and a room over a laundromat. No place or ethnic tradition is specified; keep the setting unbranded and lived-in.",
+    "emotional_arc": "Intro: exposed anticipation. Verse one: awkwardness and sensory anxiety. Pre-chorus: suspended breath and a small invitation. First chorus: imperfect playing and first contact. Verse two: solitude remembered against present witness. Second chorus: trust takes root. Bridge: the absence of spectacle reveals what actually mattered. Final chorus and outro: hands still tremble, yet Nora accepts her part and walks home lighter."
+  },
+  "central_narrative": "One open-mic evening, interrupted by a short memory of solitary practice, shown from the singer's bodily point of view. The six chairs and one yellow light become a small, sufficient world.",
+  "characters": {
+    "Nora": {
+      "role": "first-person singer",
+      "reference_description": "Nora, a woman singer in her late twenties with warm medium-brown skin, an oval face, dark expressive eyes, a small straight nose, and thick dark curly hair tied in a low bun; faded indigo work shirt with rolled sleeves, black trousers, worn brown ankle boots, and a narrow silver ring on her right hand. She carries a well-used natural-wood acoustic guitar. Her feelings stay restrained and believable."
+    },
+    "doorway_listener": {
+      "role": "stranger who stays and quietly joins the last line",
+      "reference_description": "The doorway listener, a woman around forty with light olive skin, a square soft-featured face, short salt-and-pepper hair, a moss-green wool coat still buttoned, and a canvas tote. She listens without performing enthusiasm."
+    },
+    "host": {
+      "role": "introduces performers and may ask the singer's name later",
+      "reference_description": "The open-mic host, a middle-aged man with brown skin, short graying hair and a trimmed beard, wearing a plain burgundy sweater and dark apron; practical and kind, never a showman."
+    },
+    "bartender": {
+      "role": "background worker stacking cups",
+      "reference_description": "Bartender with short dark hair and a gray apron, seen mainly from behind at the small bar; no individual subplot."
+    }
+  },
+  "environments": {
+    "bar": "A modest neighborhood bar's tiny open-mic corner: dark walnut floor, faded cream plaster, six mismatched metal folding chairs in two loose rows, a short microphone stand leaning slightly, one amber-yellow pendant light above the playing spot, a small bar and humming glass-front fridge behind stage left, doorway at rear right. Three chairs are occupied at the start; the others stay empty. No elevated platform, packed crowd, neon signage, or readable writing.",
+    "room_above_laundromat": "Nora's small room above a laundromat: pale green wall, narrow sash window overlooking the laundromat's anonymous light, unmade cream bed, upright laundry basket, single wooden chair, guitar case under the bed; modest and lived-in, with no readable signs.",
+    "street": "The same ordinary block outside the neighborhood bar at night: damp pavement, low brick frontage, warm light through one small window, the laundromat farther down the block; quiet city life, no dramatic skyline or readable signs."
+  },
+  "visual_style": "Observational 35mm indie-film realism, tactile and modest. Frames begin with obstructing doorframes and negative space, then gradually allow the singer and listener to share clear sightlines. The memory has a slightly softer grain, never a fantasy glow.",
+  "art_direction": "A genuine tiny performance: no full audience, spotlight rig, raised stage, applause montage, phones recording, visible lyrics, posters or readable brand marks. Guitar-hand close-ups should be plausible and natural.",
+  "palette_and_lighting": "Bar: amber pendant against muted bottle-green and walnut shadow. Room memory: cool late-night blue and laundromat fluorescent spill. Street: soft wet asphalt and residual warm window light. Maintain natural contrast; no sunset or theatrical color wash.",
+  "motifs": [
+    "six folding chairs, three initially empty",
+    "single yellow pendant light",
+    "microphone cable crossing the shoe",
+    "hands on a worn guitar",
+    "threshold and coat",
+    "stacked cups and refrigerator light",
+    "a face remembered by name"
+  ],
+  "narrative_structure": {
+    "beginning": "Nora arrives and feels the room's smallness as exposure",
+    "development": "Her imperfect song reaches a listener; solitude is recalled",
+    "climax": "The listener sings the last line while Nora's hands still shake",
+    "resolution": "Someone asks her name again and she walks home without needing an encore"
+  },
+  "continuity_method": "Generate and visually review a Nora identity reference first; reuse it and a bar reference when the image provider accepts reference images. Otherwise repeat these exact identity and location descriptions in every relevant prompt; prompt-only conditioning cannot guarantee continuity."
+}

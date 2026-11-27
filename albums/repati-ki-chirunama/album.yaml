@@ -1,0 +1,241 @@
+album:
+  title: రేపటికి చిరునామా
+  language: te
+  artist: KathaRaaga
+  theme: 'Bittersweet but hopeful Telugu Dream Pop / Indie Fusion: memory, transition, connection and renewal'
+  target_duration: 240
+  variations: 2
+youtube:
+  channel: '@KathaRaaga'
+  playlist:
+    title: 'రేపటికి చిరునామా | Repatiki Chirunama | KathaRaaga'
+    description: 'Telugu songs from రేపటికి చిరునామా by KathaRaaga.'
+    privacy_status: public
+  timezone: Asia/Kolkata
+  publish_time: '18:00'
+  category_id: '10'
+  made_for_kids: false
+  contains_synthetic_media: true
+  tags:
+  - KathaRaaga
+  - Human and AI collaboration
+  - Telugu music
+  - రేపటికి చిరునామా
+  - Telugu indie
+  - Telugu Dream Pop
+  description: '{song_title}
+
+    A Telugu indie dream pop song from the album {album_title} by KathaRaaga.
+
+    Lyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage.'
+songs:
+- id: '01'
+  folder: 01-veedhideepam-veligelopu
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "వీధిదీపం వెలిగేలోపు | Veedhi Deepam Veligelopu | KathaRaaga"
+    description: "వీధిదీపం వెలిగేలోపు\nBefore the Streetlight Comes On\n\nA young woman takes a new turn through her changing neighborhood and finds a wider sense of home.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "Before the Streetlight Comes On"
+      - "Veedhi Deepam Veligelopu"
+      - "వీధిదీపం వెలిగేలోపు"
+  title: వీధిదీపం వెలిగేలోపు
+  title_en: "Before the Streetlight Comes On"
+  title_romanized: "Veedhi Deepam Veligelopu"
+- id: '02'
+  folder: 02-migilina-chillara
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "మిగిలిన చిల్లర | Migilina Chillara | KathaRaaga"
+    description: "మిగిలిన చిల్లర\nThe Change Left Over\n\nAt an old college tea stall, a familiar memory leads a man to reconnect with a friend.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "The Change Left Over"
+      - "Migilina Chillara"
+      - "మిగిలిన చిల్లర"
+  title: మిగిలిన చిల్లర
+  title_en: "The Change Left Over"
+  title_romanized: "Migilina Chillara"
+- id: '03'
+  folder: 03-photo-venaka-thedi
+  youtube:
+    selected: false
+    video: video.mp4
+    title: "ఫోటో వెనక తేదీ | Photo Venaka Thedi | KathaRaaga"
+    description: "ఫోటో వెనక తేదీ\nThe Date on the Back of the Photo\n\nA date on the back of a photograph brings an old memory into focus.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "The Date on the Back of the Photo"
+      - "Photo Venaka Thedi"
+      - "ఫోటో వెనక తేదీ"
+  title: ఫోటో వెనక తేదీ
+  title_en: "The Date on the Back of the Photo"
+  title_romanized: "Photo Venaka Thedi"
+- id: '04'
+  folder: 04-decemberu-daaka
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "డిసెంబరు దాకా | Decemberu Daaka | KathaRaaga"
+    description: "డిసెంబరు దాకా\nUntil December\n\nAfter months of postponing an important message, a young man finally presses send and finds relief in the act itself.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "Until December"
+      - "Decemberu Daaka"
+      - "డిసెంబరు దాకా"
+  title: డిసెంబరు దాకా
+  title_en: "Until December"
+  title_romanized: "Decemberu Daaka"
+- id: '05'
+  folder: 05-draftlo-migilindi
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "డ్రాఫ్ట్‌లో మిగిలింది | Draftlo Migilindi | KathaRaaga"
+    description: "డ్రాఫ్ట్‌లో మిగిలింది\nLeft in the Draft\n\nAn unfinished message gives a woman space to say the truth, even if she chooses not to send it.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "Left in the Draft"
+      - "Draftlo Migilindi"
+      - "డ్రాఫ్ట్‌లో మిగిలింది"
+  title: డ్రాఫ్ట్‌లో మిగిలింది
+  title_en: "Left in the Draft"
+  title_romanized: "Draftlo Migilindi"
+- id: '06'
+  folder: 06-kurcheeni-teeseyoddu
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "కుర్చీని తీసేయొద్దు | Kurcheeni Teeseyoddu | KathaRaaga"
+    description: "కుర్చీని తీసేయొద్దు\nDon't Take Away the Chair\n\nAn empty chair holds a family memory while a new act of hospitality makes room for someone else.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "Don't Take Away the Chair"
+      - "Kurcheeni Teeseyoddu"
+      - "కుర్చీని తీసేయొద్దు"
+  title: కుర్చీని తీసేయొద్దు
+  title_en: "Don't Take Away the Chair"
+  title_romanized: "Kurcheeni Teeseyoddu"
+- id: '07'
+  folder: 07-terrace-meeda-rendo-aakaasham
+  youtube:
+    selected: false
+    video: video.mp4
+    title: "టెర్రస్ మీద రెండో ఆకాశం | Terrace Meeda Rendo Aakaasham | KathaRaaga"
+    description: "టెర్రస్ మీద రెండో ఆకాశం\nA Second Sky Above the Terrace\n\nA familiar terrace becomes a place to imagine a new possibility.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "A Second Sky Above the Terrace"
+      - "Terrace Meeda Rendo Aakaasham"
+      - "టెర్రస్ మీద రెండో ఆకాశం"
+  title: టెర్రస్ మీద రెండో ఆకాశం
+  title_en: "A Second Sky Above the Terrace"
+  title_romanized: "Terrace Meeda Rendo Aakaasham"
+- id: '08'
+  folder: 08-veedkoluku-rendu-arthaalu
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "వీడ్కోలుకు రెండు అర్థాలు | Veedkoluku Rendu Arthaalu | KathaRaaga"
+    description: "వీడ్కోలుకు రెండు అర్థాలు\nTwo Meanings of Goodbye\n\nTwo roommates see the same departure differently and part with an ordinary promise to meet again.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "Two Meanings of Goodbye"
+      - "Veedkoluku Rendu Arthaalu"
+      - "వీడ్కోలుకు రెండు అర్థాలు"
+  title: వీడ్కోలుకు రెండు అర్థాలు
+  title_en: "Two Meanings of Goodbye"
+  title_romanized: "Veedkoluku Rendu Arthaalu"
+- id: '09'
+  folder: 09-vantinti-balbu
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "వంటింటి బల్బు | Vantinti Balbu | KathaRaaga"
+    description: "వంటింటి బల్బు\nThe Kitchen Light\n\nA meal and two short notes turn everyday care into a quiet exchange.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "The Kitchen Light"
+      - "Vantinti Balbu"
+      - "వంటింటి బల్బు"
+  title: వంటింటి బల్బు
+  title_en: "The Kitchen Light"
+  title_romanized: "Vantinti Balbu"
+- id: '10'
+  folder: 10-pakka-seetu
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "పక్క సీటు | Pakka Seetu | KathaRaaga"
+    description: "పక్క సీటు\nThe Seat Beside Me\n\nOn a bus ride home, a young commuter receives an unexpected kindness from the woman beside her.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "The Seat Beside Me"
+      - "Pakka Seetu"
+      - "పక్క సీటు"
+  title: పక్క సీటు
+  title_en: "The Seat Beside Me"
+  title_romanized: "Pakka Seetu"
+- id: '11'
+  folder: 11-appuga-ichina-godugu
+  youtube:
+    selected: false
+    video: video.mp4
+    title: "అప్పుగా ఇచ్చిన గొడుగు | Appuga Ichina Godugu | KathaRaaga"
+    description: "అప్పుగా ఇచ్చిన గొడుగు\nThe Umbrella I Lent\n\nA lent umbrella becomes a small gesture of connection.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "The Umbrella I Lent"
+      - "Appuga Ichina Godugu"
+      - "అప్పుగా ఇచ్చిన గొడుగు"
+  title: అప్పుగా ఇచ్చిన గొడుగు
+  title_en: "The Umbrella I Lent"
+  title_romanized: "Appuga Ichina Godugu"
+- id: '12'
+  folder: 12-kitikeelanni-terichi
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "కిటికీలన్నీ తెరిచి | Kitikeelanni Terichi | KathaRaaga"
+    description: "కిటికీలన్నీ తెరిచి\nOpen All the Windows\n\nA woman leaves an old room and opens the windows of a new one, carrying both fear and hope.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "Open All the Windows"
+      - "Kitikeelanni Terichi"
+      - "కిటికీలన్నీ తెరిచి"
+  title: కిటికీలన్నీ తెరిచి
+  title_en: "Open All the Windows"
+  title_romanized: "Kitikeelanni Terichi"
+- id: '13'
+  folder: 13-suitcaselo-chotu
+  youtube:
+    selected: false
+    video: video.mp4
+    title: "సూట్‌కేసులో చోటు | Suitcaselo Chotu | KathaRaaga"
+    description: "సూట్‌కేసులో చోటు\nRoom in the Suitcase\n\nA suitcase becomes a place to choose what to carry forward.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "Room in the Suitcase"
+      - "Suitcaselo Chotu"
+      - "సూట్‌కేసులో చోటు"
+  title: సూట్‌కేసులో చోటు
+  title_en: "Room in the Suitcase"
+  title_romanized: "Suitcaselo Chotu"
+- id: '14'
+  folder: 14-mallee-modatisaari
+  youtube:
+    selected: false
+    video: video.mp4
+    title: "మళ్లీ మొదటిసారి | Mallee Modatisaari | KathaRaaga"
+    description: "మళ్లీ మొదటిసారి\nThe First Time Again\n\nBeginning again can feel like a first time.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "The First Time Again"
+      - "Mallee Modatisaari"
+      - "మళ్లీ మొదటిసారి"
+  title: మళ్లీ మొదటిసారి
+  title_en: "The First Time Again"
+  title_romanized: "Mallee Modatisaari"
+- id: '15'
+  folder: 15-repatiki-chirunama
+  youtube:
+    selected: true
+    video: video.mp4
+    title: "రేపటికి చిరునామా | Repatiki Chirunama | KathaRaaga"
+    description: "రేపటికి చిరునామా\nAn Address for Tomorrow\n\nTwo familiar people make room for change before either knows exactly where tomorrow will lead.\n\nFrom the Telugu album {album_title} (An Address for Tomorrow) by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+    tags:
+      - "An Address for Tomorrow"
+      - "Repatiki Chirunama"
+      - "రేపటికి చిరునామా"
+  title: రేపటికి చిరునామా
+  title_en: "An Address for Tomorrow"
+  title_romanized: "Repatiki Chirunama"

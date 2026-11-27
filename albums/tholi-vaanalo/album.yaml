@@ -1,0 +1,39 @@
+album:
+  title: "Tholi Vaanalo"
+  language: "te"
+  artist: "KathaRaaga"
+  theme: "Romantic Telugu rainy-season melodies"
+  target_duration: 240
+  variations: 2
+
+youtube:
+  channel: "@KathaRaaga"
+  playlist:
+    title: "[TEST] Tholi Vaanalo | KathaRaaga"
+    description: "Private playlist for the KathaRaaga YouTube upload test."
+    privacy_status: "private"
+  timezone: "Asia/Kolkata"
+  publish_time: "18:00"
+  category_id: "10"
+  made_for_kids: false
+  contains_synthetic_media: true
+  tags:
+    - "KathaRaaga"
+    - "Telugu music"
+    - "Tholi Vaanalo"
+    - "Human and AI collaboration"
+    - "Upload test"
+  description: "{song_title}\n\nTest upload from the album {album_title} by KathaRaaga."
+
+songs:
+  - id: "01"
+    folder: "nee-navve-na-lokam"
+    youtube:
+      selected: true
+      video: "video.mp4"
+      title: "[TEST] నీ నవ్వే నా లోకం | Nee Navve Naa Lokam | KathaRaaga"
+      description: "TEST UPLOAD - do not publish.\n\nనీ నవ్వే నా లోకం\nRomanized title: Nee Navve Naa Lokam\nEnglish title: Your Smile Is My World\n\nA Telugu rainy-season romance from the album {album_title} by KathaRaaga.\n\nLyrics, music, visuals, and video were prepared through human and AI collaboration, with human creative decisions at every stage."
+      thumbnail: "thumbnail.png"
+      tags: ["Nee Navve Naa Lokam", "Your Smile Is My World"]
+    title: "నీ నవ్వే నా లోకం"
+

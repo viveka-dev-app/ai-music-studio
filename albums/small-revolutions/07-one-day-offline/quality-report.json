@@ -1,0 +1,356 @@
+﻿{
+    "checked_at_utc":  "2026-11-21T14:46:21.364474+00:00",
+    "method":  "Pillow file, dimensions, aspect and storyboard checks; contact-sheet visual review is separate",
+    "scene_count":  24,
+    "technical_pass_count":  24,
+    "scenes":  [
+                   {
+                       "scene":  1,
+                       "file":  "images/scene-01.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3478195,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  2,
+                       "file":  "images/scene-02.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2941520,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  3,
+                       "file":  "images/scene-03.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2899208,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  4,
+                       "file":  "images/scene-04.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3650477,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  5,
+                       "file":  "images/scene-05.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2930006,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  6,
+                       "file":  "images/scene-06.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2829793,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  7,
+                       "file":  "images/scene-07.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3560834,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  8,
+                       "file":  "images/scene-08.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2966839,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  9,
+                       "file":  "images/scene-09.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3537824,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  10,
+                       "file":  "images/scene-10.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2724761,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  11,
+                       "file":  "images/scene-11.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3310529,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  12,
+                       "file":  "images/scene-12.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3211285,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  13,
+                       "file":  "images/scene-13.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2802405,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  14,
+                       "file":  "images/scene-14.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2847627,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  15,
+                       "file":  "images/scene-15.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3312970,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  16,
+                       "file":  "images/scene-16.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3068119,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  17,
+                       "file":  "images/scene-17.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2859828,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  18,
+                       "file":  "images/scene-18.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2425515,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  19,
+                       "file":  "images/scene-19.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3207243,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  20,
+                       "file":  "images/scene-20.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2530028,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  21,
+                       "file":  "images/scene-21.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2679207,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  22,
+                       "file":  "images/scene-22.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2741167,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  23,
+                       "file":  "images/scene-23.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3229865,
+                       "technical_status":  "pass"
+                   },
+                   {
+                       "scene":  24,
+                       "file":  "images/scene-24.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2790156,
+                       "technical_status":  "pass"
+                   }
+               ],
+    "visual_review":  {
+                          "method":  "24-image contact sheet reviewed by visual inspection",
+                          "overall":  "pass with limitations",
+                          "findings":  [
+                                           "Narrator, street, shop and apartment remain broadly consistent; small face and clothing variation is visible across independent generations.",
+                                           "No obvious text, watermark, gross anatomy artifact or repeated composition in the contact sheet.",
+                                           "Fine detail and precise face identity were not checked in every full-resolution image."
+                                       ],
+                          "flagged_scenes":  [
+
+                                             ]
+                      }
+}

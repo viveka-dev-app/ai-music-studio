@@ -1,0 +1,453 @@
+{
+  "audio": "output/పక్క సీటు.wav",
+  "duration_seconds": 134.472,
+  "timing_source": "WAV PCM duration; LRC starts through 98.85 seconds; later cuts are editorial estimates",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "instrumental",
+      "narrative_purpose": "The young commuter boards a Hyderabad bus after work.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter"
+      ],
+      "environment": "bus stop",
+      "framing": "street wide",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 1: The young commuter boards a Hyderabad bus after work. Composition: street wide.",
+      "start_seconds": 0,
+      "end_seconds": 11.32,
+      "duration_seconds": 11.32,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "బస్సు ఎక్కేసరికి",
+      "narrative_purpose": "The window seat is taken, so she chooses the adjacent aisle seat.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter"
+      ],
+      "environment": "city bus",
+      "framing": "aisle medium wide",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 2: The window seat is taken, so she chooses the adjacent aisle seat. Composition: aisle medium wide.",
+      "start_seconds": 11.32,
+      "end_seconds": 15.16,
+      "duration_seconds": 3.84,
+      "camera_movement": "gentle track"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "కిటికీ సీటు పోయింది",
+      "narrative_purpose": "An older woman with a small potted plant occupies the window seat.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "cross-aisle two-shot",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 3: An older woman with a small potted plant occupies the window seat. Composition: cross-aisle two-shot.",
+      "start_seconds": 15.16,
+      "end_seconds": 17.34,
+      "duration_seconds": 2.18,
+      "camera_movement": "subtle push"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "నా పక్కన ఓ ఆవిడ",
+      "narrative_purpose": "The terracotta pot and weathered hands establish the living motif.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "hand close-up",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 4: The terracotta pot and weathered hands establish the living motif. Composition: hand close-up.",
+      "start_seconds": 17.34,
+      "end_seconds": 19.37,
+      "duration_seconds": 2.03,
+      "camera_movement": "locked detail"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "చిన్న మొక్క పట్టుకుంది",
+      "narrative_purpose": "The older woman quietly asks whether sun reaches the window.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "conversational two-shot",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 5: The older woman quietly asks whether sun reaches the window. Composition: conversational two-shot.",
+      "start_seconds": 19.37,
+      "end_seconds": 23.19,
+      "duration_seconds": 3.82,
+      "camera_movement": "gentle drift"
+    },
+    {
+      "number": 6,
+      "section": "Verse 1",
+      "lyric_anchor": "ఇక్కడ ఎండ పడుతుందా?",
+      "narrative_purpose": "A stripe of afternoon sun falls across the bus window and leaves.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "point of view detail",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 6: A stripe of afternoon sun falls across the bus window and leaves. Composition: point of view detail.",
+      "start_seconds": 23.19,
+      "end_seconds": 25.47,
+      "duration_seconds": 2.28,
+      "camera_movement": "slow pan"
+    },
+    {
+      "number": 7,
+      "section": "Verse 1",
+      "lyric_anchor": "మొక్కని అటు తిప్పింది",
+      "narrative_purpose": "She rotates the plant toward the light.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "hand close-up",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 7: She rotates the plant toward the light. Composition: hand close-up.",
+      "start_seconds": 25.47,
+      "end_seconds": 27.6,
+      "duration_seconds": 2.13,
+      "camera_movement": "locked detail"
+    },
+    {
+      "number": 8,
+      "section": "Chorus",
+      "lyric_anchor": "పక్క సీటు",
+      "narrative_purpose": "A crowded bus frames their small, companionable shared space.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "wide side-on",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 8: A crowded bus frames their small, companionable shared space. Composition: wide side-on.",
+      "start_seconds": 27.6,
+      "end_seconds": 35.76,
+      "duration_seconds": 8.16,
+      "camera_movement": "lateral track"
+    },
+    {
+      "number": 9,
+      "section": "Chorus",
+      "lyric_anchor": "రోజు మాత్రం బాగుంది",
+      "narrative_purpose": "Window reflections show the commuter beginning to soften.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "layered window reflection",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 9: Window reflections show the commuter beginning to soften. Composition: layered window reflection.",
+      "start_seconds": 35.76,
+      "end_seconds": 43.64,
+      "duration_seconds": 7.88,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 10,
+      "section": "Verse 2",
+      "lyric_anchor": "ఆఫీసులో జరిగినదంతా",
+      "narrative_purpose": "The commuter is still preoccupied with an irritating office day.",
+      "emotion": "fatigue opening into curiosity",
+      "characters": [
+        "commuter"
+      ],
+      "environment": "city bus",
+      "framing": "tight portrait",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 10: The commuter is still preoccupied with an irritating office day. Composition: tight portrait.",
+      "start_seconds": 43.64,
+      "end_seconds": 45.89,
+      "duration_seconds": 2.25,
+      "camera_movement": "subtle push"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "గుర్తొచ్చి చిరాగ్గా ఉన్నా",
+      "narrative_purpose": "A short office memory makes her fatigue tangible.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "commuter"
+      ],
+      "environment": "office",
+      "framing": "office wide",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 11: A short office memory makes her fatigue tangible. Composition: office wide.",
+      "start_seconds": 45.89,
+      "end_seconds": 47.97,
+      "duration_seconds": 2.08,
+      "camera_movement": "brief dissolve"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "ఆమె మాత్రం ఆకుల్ని",
+      "narrative_purpose": "The older woman carefully straightens a bent leaf.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "macro leaf detail",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 12: The older woman carefully straightens a bent leaf. Composition: macro leaf detail.",
+      "start_seconds": 47.97,
+      "end_seconds": 52.01,
+      "duration_seconds": 4.04,
+      "camera_movement": "locked detail"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "మెల్లగా సరిచేసింది",
+      "narrative_purpose": "The younger commuter watches the act of care.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "over shoulder close",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 13: The younger commuter watches the act of care. Composition: over shoulder close.",
+      "start_seconds": 52.01,
+      "end_seconds": 54.05,
+      "duration_seconds": 2.04,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 14,
+      "section": "Verse 2",
+      "lyric_anchor": "దిగే ముందు ఆ మొక్కతో",
+      "narrative_purpose": "A floor-level bus detail gives the journey a buoyant rhythm.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "floor-level detail",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 14: A floor-level bus detail gives the journey a buoyant rhythm. Composition: floor-level detail.",
+      "start_seconds": 54.05,
+      "end_seconds": 56.06,
+      "duration_seconds": 2.01,
+      "camera_movement": "gentle tilt"
+    },
+    {
+      "number": 15,
+      "section": "Verse 2",
+      "lyric_anchor": "బాగా పెరుగు",
+      "narrative_purpose": "The commuter shyly wishes the little plant well.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "intimate two-shot",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 15: The commuter shyly wishes the little plant well. Composition: intimate two-shot.",
+      "start_seconds": 56.06,
+      "end_seconds": 57.6,
+      "duration_seconds": 1.54,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 16,
+      "section": "Verse 2",
+      "lyric_anchor": "నీకు కూడా",
+      "narrative_purpose": "The older woman replies, “you too,” with a small knowing smile.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "face close-up",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 16: The older woman replies, “you too,” with a small knowing smile. Composition: face close-up.",
+      "start_seconds": 57.6,
+      "end_seconds": 60.17,
+      "duration_seconds": 2.57,
+      "camera_movement": "locked close"
+    },
+    {
+      "number": 17,
+      "section": "Chorus",
+      "lyric_anchor": "పక్క సీటు",
+      "narrative_purpose": "The younger woman reacts with surprised amusement.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "reaction close-up",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 17: The younger woman reacts with surprised amusement. Composition: reaction close-up.",
+      "start_seconds": 60.17,
+      "end_seconds": 68.31,
+      "duration_seconds": 8.14,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 18,
+      "section": "Chorus",
+      "lyric_anchor": "చిన్న నవ్వు చాలు",
+      "narrative_purpose": "A wider bus view lets the brief connection breathe.",
+      "emotion": "gentle humor and affirmation",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "diagonal aisle wide",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 18: A wider bus view lets the brief connection breathe. Composition: diagonal aisle wide.",
+      "start_seconds": 68.31,
+      "end_seconds": 76.64,
+      "duration_seconds": 8.33,
+      "camera_movement": "gentle track"
+    },
+    {
+      "number": 19,
+      "section": "Bridge",
+      "lyric_anchor": "నా స్టాపు వచ్చేసింది",
+      "narrative_purpose": "At her stop, the younger woman rises while the older woman remains.",
+      "emotion": "fondness and departure",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "medium aisle wide",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 19: At her stop, the younger woman rises while the older woman remains. Composition: medium aisle wide.",
+      "start_seconds": 76.64,
+      "end_seconds": 80.73,
+      "duration_seconds": 4.09,
+      "camera_movement": "rise with subject"
+    },
+    {
+      "number": 20,
+      "section": "Bridge",
+      "lyric_anchor": "బస్సు కదిలే లోపే",
+      "narrative_purpose": "The younger woman steps down and looks back.",
+      "emotion": "fondness and departure",
+      "characters": [
+        "commuter"
+      ],
+      "environment": "bus stop",
+      "framing": "low street angle",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 20: The younger woman steps down and looks back. Composition: low street angle.",
+      "start_seconds": 80.73,
+      "end_seconds": 82.43,
+      "duration_seconds": 1.7,
+      "camera_movement": "downward follow"
+    },
+    {
+      "number": 21,
+      "section": "Bridge",
+      "lyric_anchor": "చేతి ఊపి దిగిపోయా",
+      "narrative_purpose": "She waves through the window as the bus starts moving.",
+      "emotion": "fondness and departure",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "bus stop",
+      "framing": "wide exterior",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 21: She waves through the window as the bus starts moving. Composition: wide exterior.",
+      "start_seconds": 82.43,
+      "end_seconds": 88.64,
+      "duration_seconds": 6.21,
+      "camera_movement": "lateral bus track"
+    },
+    {
+      "number": 22,
+      "section": "Final chorus",
+      "lyric_anchor": "పక్క సీటు",
+      "narrative_purpose": "The departing bus recedes with the older woman and plant inside.",
+      "emotion": "fondness and departure",
+      "characters": [
+        "commuter",
+        "older_woman"
+      ],
+      "environment": "city bus",
+      "framing": "window look-back",
+      "lighting_palette": "late afternoon sun with cool blue bus interior",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 22: The departing bus recedes with the older woman and plant inside. Composition: window look-back.",
+      "start_seconds": 88.64,
+      "end_seconds": 94.63,
+      "duration_seconds": 5.99,
+      "camera_movement": "slow pull back"
+    },
+    {
+      "number": 23,
+      "section": "Final chorus",
+      "lyric_anchor": "ఇంటికెళ్లి చెప్పుకున్నా",
+      "narrative_purpose": "At home, the commuter tells someone about the encounter.",
+      "emotion": "fondness and departure",
+      "characters": [
+        "commuter"
+      ],
+      "environment": "home",
+      "framing": "home medium",
+      "lighting_palette": "warm domestic practical and cool dusk",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 23: At home, the commuter tells someone about the encounter. Composition: home medium.",
+      "start_seconds": 94.63,
+      "end_seconds": 106,
+      "duration_seconds": 11.37,
+      "camera_movement": "gentle push"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "ఇంకా నవ్విస్తోంది",
+      "narrative_purpose": "She smiles at the remembered words; a houseplant echoes the motif.",
+      "emotion": "fondness and departure",
+      "characters": [
+        "commuter"
+      ],
+      "environment": "home",
+      "framing": "profile close-up",
+      "lighting_palette": "warm domestic practical and cool dusk",
+      "image_prompt": "Photorealistic contemporary Telugu urban short film, 35mm texture, candid natural acting and anatomy, horizontal 16:9 cinematic music-video still. Same teal-clad young commuter, older woman in indigo sari, tiny terracotta plant, worn blue-seated Hyderabad bus where relevant. No text, lettering, captions, logos or watermark. Scene 24: She smiles at the remembered words; a houseplant echoes the motif. Composition: profile close-up.",
+      "start_seconds": 106,
+      "end_seconds": 134.472,
+      "duration_seconds": 28.472,
+      "camera_movement": "slow pull back"
+    }
+  ]
+}

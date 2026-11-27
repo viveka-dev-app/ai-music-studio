@@ -1,0 +1,35 @@
+{
+  "title": "కిటికీలన్నీ తెరిచి",
+  "language": "Telugu",
+  "audio": "output/కిటికీలన్నీ తెరిచి.wav",
+  "duration_seconds": 231.56,
+  "interpretation": "A woman leaves a room that held ordinary years of her life. A lost pen and marks on the wall make goodbye tangible. A neighbor child's question about windows turns anxiety toward possibility. She carries both fear and relief into a new home and opens its windows herself.",
+  "central_emotion": "bittersweet release turning into self-directed hope",
+  "visual_style": "naturalistic contemporary Telugu domestic drama photographed like restrained 35mm indie cinema; intimate details and varied angles; cool early interiors warming to open daylight",
+  "characters": {
+    "narrator": "Telugu woman about 30, medium-brown skin, oval face, dark eyes, long black hair loosely tied back, lean build, muted indigo cotton kurta, cream trousers, flat sandals, small silver stud earrings",
+    "neighbor_child": "Telugu boy about seven, short black hair, yellow cotton T-shirt, navy shorts, curious and playful",
+    "caretaker": "Only an older hand in the key handover"
+  },
+  "environments": {
+    "old_room": "Modest apartment bedroom, pale mint wall, low iron bed, two wooden casement windows, thin cotton curtain",
+    "new_room": "Modest cream-walled room, terracotta floor, two wooden casement windows, plain curtain",
+    "neighborhood": "Ordinary contemporary Hyderabad residential lane and stairwell"
+  },
+  "motifs": [
+    "windows",
+    "moving air and curtain",
+    "blue pen",
+    "one cardboard box",
+    "rectangular paint trace"
+  ],
+  "narrative_arc": [
+    "familiar room and marks of use",
+    "farewell and first open windows",
+    "neighbor child's question and renewed eagerness",
+    "handover and pause in sunlight",
+    "new windows opened by narrator"
+  ],
+  "timing_source": "Measured PCM WAV duration; lyric cue boundaries from supplied SRT; cuts within instrumental spans editorial estimates",
+  "limitations": "Image model reference conditioning is limited; continuity is prompt-guided and needs visual review."
+}

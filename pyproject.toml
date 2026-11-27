@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-music-studio"
+version = "0.1.0"
+description = "Production pipeline for ACE-Step music generation"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31", "PyYAML>=6.0", "tzdata>=2025.2", "Pillow>=10.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+audio-analysis = ["numpy>=1.26", "scipy>=1.11", "librosa>=0.10.2", "soundfile>=0.12"]
+audio-visualizer = ["numpy>=1.26", "Pillow>=10.0"]
+youtube = [
+  "google-api-python-client>=2.150",
+  "google-auth-oauthlib>=1.2",
+]
+
+[project.scripts]
+ai-music-studio = "ai_music_studio.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["integration: requires a live ACE-Step endpoint and may consume GPU time"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+

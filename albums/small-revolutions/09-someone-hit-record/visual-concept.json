@@ -1,0 +1,61 @@
+{
+  "song": "Someone Hit Record",
+  "language": "English",
+  "audio": "output/Someone Hit Record.wav",
+  "audio_status": "The supplied WAV is the approved song master per the user's instruction; PCM duration verified at 197.04 seconds.",
+  "duration_seconds": 197.04,
+  "theme": "An accidental street performance becomes a brief community; being there matters more than proving it happened.",
+  "interpretation": {
+    "story": "A bus is late. A singer plays beside the stop; an older child finds a beat on two buckets, then a newsstand woman and flower seller join in. A stranger's camera makes the singer falter for a moment. He recovers when he hears the group. The bus arrives and the driver holds its doors as some passengers board. A younger girl takes a line beside the drummer. The bus leaves, but the remaining people keep the rhythm alive through the final chorus and clapped outro.",
+    "narrator": "The male singer tells this in first person. His attention moves from his own performance to the specific people making it with him.",
+    "central_emotion": "Surprised, grounded joy with a brief flash of self-consciousness and a tender awareness that the moment may vanish.",
+    "relationships": "The drummer, woman, florist, camera holder, driver, and girl are strangers or familiar street presences in a temporary ensemble. No family or romantic connection is implied.",
+    "indirect_emotions": {
+      "camera": "a short fear of performing for an audience instead of with people",
+      "open_bus_doors": "small kindness that grants the song time to finish",
+      "do_not_send_it": "a wish to let the shared sound live before turning it into a post"
+    },
+    "cultural_context": "English lyrics specify no country. Use an internally consistent contemporary mixed-use bus-stop neighborhood and ordinary, varied residents without a stereotyped regional costume or landmark.",
+    "musical_journey": "Percussion and guitar introduction; additive verse as neighbors enter; first chorus broadens the human frame; second verse brings bus, driver and girl's louder voice; second chorus has a fuller ensemble; percussion break briefly isolates individual hands and faces; final crowd-harmony chorus and long group-clap outro keep motion after the bus departs.",
+    "strong_visual_anchors": [
+      "two old buckets discovering the beat",
+      "the camera rising and the guitarist's hands hesitating",
+      "bus doors held open",
+      "the small girl taking the final line",
+      "bus lights turning away while claps remain"
+    ]
+  },
+  "central_narrative": "One continuous bus-stop performance grows outward, wavers under a camera, then finds its strength in the participants; the departing bus does not end the music.",
+  "visual_style": "Street-level ensemble cinema with a loose, documentary pulse: believable gestures, occasional handheld imperfection, warm practical lights against blue early evening, moderate 35 mm grain and tactile pavement. Frames widen as more people join, tighten during the camera interruption, and open again for the final chorus.",
+  "art_direction": "Weathered guitar, two mismatched buckets, unbranded compact amplifier and wired mic, indistinct newsprint, florist buckets and a single credible city bus. No spectacle, stage lighting, glossy viral-video imagery or improbable crowd size.",
+  "palette_and_lighting": "Consistent early-evening cobalt and concrete grey, small pools of amber from the stand and bus, rust from the singer's overshirt, cobalt drummer hoodie, mustard newsstand cardigan, moss florist apron and pale-yellow girl's jacket. Later bus lamps brighten the same street without a time-of-day jump.",
+  "motifs": [
+    "hands passing rhythm from guitar to buckets to claps",
+    "the unoccupied curb filling with people",
+    "camera lens first a distraction then visually small",
+    "bus doors as a pause held open",
+    "warm bus lights receding while street rhythm remains"
+  ],
+  "characters": {
+    "singer": "Same male first-person singer, about 29, lean, medium-brown skin, oval face, short wavy black hair, narrow moustache and light stubble; faded rust overshirt over a cream T-shirt, dark jeans, canvas guitar strap, weathered natural-wood acoustic guitar. A small wired microphone on a low stand and a compact battery amplifier belong to his bus-stop setup. His joy is unforced, never showy.",
+    "bucket_drummer": "Same child drummer, about 12, slim, deep-brown skin, close-cropped curly hair; cobalt hoodie, dark shorts and scuffed trainers. Plays two different-sized worn plastic buckets with bare hands beside the bus shelter. Keep child age and clothing consistent.",
+    "newsstand_woman": "Same woman by the newsstand, about 48, light-brown skin, broad expressive face, dark hair in a loose low bun; mustard cardigan over a dark green blouse, navy skirt. She hums while tending the stand, then joins the chorus without leaving it unattended.",
+    "florist": "Same flower seller, about 55, medium-brown skin, stocky build, close silver curls and a neat grey beard; moss-green work shirt, charcoal apron, sleeves rolled. He comes from his flower stall around the near corner carrying a modest bunch of flowers.",
+    "camera_stranger": "Same adult passerby with a camera, about 34, dark skin, short cropped hair; slate rain jacket and tan cross-body bag. Holds a small plain camera briefly, then lowers it to listen. No screen content or social-media interface.",
+    "driver": "Same bus driver, about 50, warm-brown skin, short greying hair, navy uniform shirt. Remains at the wheel of the one cream-and-deep-blue city bus; observes the music and waits with its doors open.",
+    "girl": "Same little girl, about 8, medium-brown skin, round face, two short dark braids tied with plain blue bands; pale yellow jacket, denim trousers and red canvas shoes. She sings with spontaneous confidence beside the buckets; she is distinct from the older child drummer."
+  },
+  "environments": {
+    "stop": "One modest urban bus stop on a mixed-use street in early evening: cream-and-deep-blue city bus route, simple glass shelter, low concrete curb, newsstand immediately beside it, florist around the near corner. Worn paving, practical street lamps, no legible signs or advertising. Keep the geography fixed.",
+    "newsstand": "The same newsstand immediately beside the bus shelter: narrow metal counter, stacks of indistinct newspapers and magazines, warm task lamp. The shelter and two bucket drums remain visible across the short pavement. No readable print.",
+    "flower_corner": "The same flower stall around the near corner from the bus stop: ordinary buckets of seasonal flowers under a plain awning; the glass shelter and newsstand visible down the street. No readable signage.",
+    "bus": "The same cream-and-deep-blue city bus at the established stop, simple folding doors and warm interior lights; driver at the wheel. Its route markings are blank or illegible. Later it turns the same street corner.",
+    "street": "The short stretch joining the same bus stop, newsstand and flower corner; early-evening practical lamps, a few waiting commuters, worn pavement and ordinary storefronts. No invented stage or separate concert location."
+  },
+  "beginning": "Late bus, isolated singer and an empty stretch of curb.",
+  "development": "Each neighbor adds a distinct sound; the stranger's raised camera briefly breaks the singer's ease.",
+  "climax": "The girl takes a line and the crowd sings while the driver holds the bus.",
+  "resolution": "The bus turns away; the camera is lowered and the people still at the stop clap through the final decay.",
+  "continuity_method": "Repeat full identity and location descriptions in every relevant prompt. Review an early ensemble frame and reuse it as reference if the selected generator permits. Without reference conditioning, exact face continuity cannot be guaranteed.",
+  "image_rules": "24 final 16:9 landscape PNGs for a 1920x1080 video. Natural hands, anatomy and expressions. No readable text, route numbers, captions, subtitles, logos, watermarks or collage."
+}

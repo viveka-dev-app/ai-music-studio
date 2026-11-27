@@ -1,0 +1,44 @@
+{
+  "title": "కుర్చీని తీసేయొద్దు",
+  "language": "Telugu",
+  "theme": "Making room for a newcomer without erasing an absent family member.",
+  "central_narrative": "On the Sunday after his older sister leaves home, a younger brother notices his mother remove the fourth plate. The scratched chair at the end of the table remains. A video call avoids naming the absence. Later a new neighbor is invited to eat in that chair; the family discovers that hospitality does not take the sister’s place. Four plates return, and the chair waits for her.",
+  "narrator": "First-person younger brother, voiced by a man; the images follow his quiet observations rather than lip-synced performance.",
+  "relationships": "The sister is away, with no stated reason or destination. Mother, father, and younger brother remain at home. The new neighbor is a guest, not a replacement family member.",
+  "emotional_subtext": "The mother expresses loss through a removed plate and care through serving rice. The father’s small smile acknowledges that the chair can carry a memory and welcome someone new.",
+  "emotion_arc": [
+    "habit interrupted",
+    "tender insistence on memory",
+    "ordinary distance and silence",
+    "cautious welcome",
+    "quiet shared warmth and continued belonging"
+  ],
+  "characters": {
+    "brother": "Telugu man about 25, medium-brown skin, slim build, short wavy black hair, clean-shaven, faded indigo cotton shirt with rolled sleeves and dark trousers; observant, understated manner; same outfit through this Sunday.",
+    "mother": "Telugu woman about 53, medium-brown skin, oval face, black hair threaded with grey in a low bun, tiny gold nose stud, plain maroon cotton sari with a narrow cream border; practical, gentle gestures; same sari throughout.",
+    "father": "Telugu man about 57, medium-brown skin, lean face, salt-and-pepper hair and short moustache, off-white cotton shirt and charcoal trousers; reserved expression, small smile only near the bridge.",
+    "sister": "Telugu woman about 29, medium-brown skin, round face, shoulder-length black hair tied in a low ponytail, small silver earrings, mustard cotton kurta; appears only as a modest video-call image or brief remembered fragment, never shown returning.",
+    "neighbor": "Telugu man about 23, medium-brown skin, lean build, short straight black hair, pale green checked shirt and dark trousers; new neighbor, tentative at the gate and at ease only gradually."
+  },
+  "environments": {
+    "dining_room": "Modest contemporary Telugu family home: cream limewashed walls, dark teak four-seat dining table, steel tumblers, stainless-steel plates, window with simple iron grille, pale blue cotton curtain, kitchen doorway at left. The sister’s teak chair remains at the far end beside the window.",
+    "chair": "The same dark teak chair at the far end of the table; a small diagonal scratch and chipped varnish on the front right edge of its seat, where the sister’s foot once touched. Keep the mark in the same place in every detail shot.",
+    "kitchen": "Adjacent practical home kitchen visible through the left doorway: steel vessels, rice pot, warm practical light, no lavish decoration.",
+    "gate": "Plain blue-painted metal gate immediately outside the home, concrete threshold, potted tulsi, neighboring houses glimpsed softly; no crowds or invented event."
+  },
+  "visual_style": "Naturalistic family chamber drama with restrained poetic detail shots; intimate, lived-in, contemporary Telugu domestic realism.",
+  "palette": "Soft overcast Sunday daylight, cream and teak interiors, muted indigo and maroon clothing; warmth grows subtly at the shared meal, without golden-hour spectacle.",
+  "motifs": [
+    "fourth steel plate",
+    "small fixed scratch in the chair",
+    "empty and occupied space at the same table",
+    "threshold of the gate",
+    "hands serving rice"
+  ],
+  "beginning": "A familiar four-seat table is set; one plate is silently removed.",
+  "development": "The brother studies the chair and asks that it stay; a call with his sister leaves the subject unspoken; the neighbor appears at the gate.",
+  "climax": "The neighbor sits, the mother serves rice, the chair moves a little, and the father smiles.",
+  "resolution": "Four plates sit on the table again. The sister remains away, yet her place is intact.",
+  "continuity_policy": "No death, wedding, migration, reconciliation, physical return, or cause for the sister’s departure is implied. Never use the neighbor as a visual stand-in for the sister. Phone screen may show her face but no readable interface text.",
+  "reference_images": "None established. Repeated identity descriptions support continuity but do not guarantee identical generated faces."
+}

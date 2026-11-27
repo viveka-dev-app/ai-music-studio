@@ -1,0 +1,198 @@
+{
+  "song": "Half of the Speech",
+  "provider": "OpenAI built-in image generation tool",
+  "model": "not exposed by built-in tool",
+  "parameters": {
+    "prompt_source": "storyboard.json image_prompt",
+    "requested_aspect_ratio": "16:9",
+    "transparent_background": false,
+    "native_size": [
+      1672,
+      941
+    ],
+    "delivery_size": [
+      1920,
+      1080
+    ],
+    "delivery_transform": "aspect-preserving centered crop and Lanczos resize"
+  },
+  "generation_status": "complete",
+  "image_count": 24,
+  "requested_image_count": 24,
+  "costs": {
+    "actual_usd": null,
+    "estimated_usd": null,
+    "note": "Built-in tool did not expose billing or per-image prices"
+  },
+  "service_limit": null,
+  "scenes": {
+    "1": {
+      "file": "images/scene-01.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "1f83634c5c930c996a57433d73609e186de8523895b98314af360e99e64068a5",
+      "issues": []
+    },
+    "2": {
+      "file": "images/scene-02.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "16bdb41b4046dd0dffe32506bc6f9e9361a6cb0b2a8c65bb15298694f717ac8d",
+      "issues": []
+    },
+    "3": {
+      "file": "images/scene-03.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "ec1d5e8ff77c87fa29d0e2c63c7054f7b4ba932e35ca16fa650d948e2f588c27",
+      "issues": []
+    },
+    "4": {
+      "file": "images/scene-04.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "ffac451ba1ae19b8057dca723a93dcd017481b9815b420914e662b7922dc02c3",
+      "issues": []
+    },
+    "5": {
+      "file": "images/scene-05.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "00f1ccba0bcc75551586f81597ad14876b5933f2cbae475fe50f0943adf42175",
+      "issues": []
+    },
+    "6": {
+      "file": "images/scene-06.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "3a4254bc59990220bb722ca8581a8cdaca55efa8482884d1580b541fbbe45b14",
+      "issues": []
+    },
+    "7": {
+      "file": "images/scene-07.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "22c62ec4625560260f01d86bbad4048fcd207fb1c8d48aef1c871607a5135813",
+      "issues": []
+    },
+    "8": {
+      "file": "images/scene-08.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "470b985cd32d85e6486534ebfad1df1f56a4629fa26e28d9013e94de4d0d60ec",
+      "issues": []
+    },
+    "9": {
+      "file": "images/scene-09.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "41ce8f11744c3528772607a2624feda31f902d00bf239f8243dd9e5d9d00966b",
+      "issues": []
+    },
+    "10": {
+      "file": "images/scene-10.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "2551b17f826bcd38bfc6f204276a8116c5929499a57bf006be81e404a2c79e5f",
+      "issues": []
+    },
+    "11": {
+      "file": "images/scene-11.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "0d972533361c07708f8be6254084a7f07fb7f8c7014ecfb10642b3fb419b6cd8",
+      "issues": []
+    },
+    "12": {
+      "file": "images/scene-12.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "74f6082dd499533e05ac02217af42032f18087938614b9d7fd8bd566da852e18",
+      "issues": []
+    },
+    "13": {
+      "file": "images/scene-13.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "c783c74740e797e1483536ba32a6d99f712fcdf372f17c54f637cc4fce72a824",
+      "issues": []
+    },
+    "14": {
+      "file": "images/scene-14.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "ef07c58de41696e3c939b7407f928b8f5d5d646e97a288068f2359ebd9f555f4",
+      "issues": []
+    },
+    "15": {
+      "file": "images/scene-15.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "58bddf9f5d0c86b2f1d8469c140ffcf5c3a12cf33567e2db4563eab52e51f1ea",
+      "issues": []
+    },
+    "16": {
+      "file": "images/scene-16.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "450b102fa68dabb8926bfc9aced25b4419cd6032654a298802c6e45c455997e5",
+      "issues": []
+    },
+    "17": {
+      "file": "images/scene-17.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "82b74e77a3ad2502d75b0913ea67384a54297a23a648d8f86d4ea9961e12461d",
+      "issues": []
+    },
+    "18": {
+      "file": "images/scene-18.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "5eb5e0cbede618800424cecc1fc93f0bd5da0feedc1dfcb8499624e0a684249a",
+      "issues": []
+    },
+    "19": {
+      "file": "images/scene-19.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "b0bb30ccf06bae5fb8c9c229a8db8a8b31481a71091f8a2792af2574f8b6a291",
+      "issues": []
+    },
+    "20": {
+      "file": "images/scene-20.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "37c4b02ae8b8fae7616c009c443e10876511ab014997631909ad76373e9a5a46",
+      "issues": []
+    },
+    "21": {
+      "file": "images/scene-21.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "e34e62e9c0b2f365ccaf60f607ffe8372b3fdf99c6d1330f445ba263259d35e6",
+      "issues": []
+    },
+    "22": {
+      "file": "images/scene-22.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "d6af1c67c9302dcdd0aa280b7045cda300d1a58037e044d7e338aa273a3b9223",
+      "issues": []
+    },
+    "23": {
+      "file": "images/scene-23.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "c046d3c16ca91b29562135a64179dd6d3fa3f1c625320aa8598b89f3485e2cfc",
+      "issues": []
+    },
+    "24": {
+      "file": "images/scene-24.png",
+      "status": "generated_and_contact_sheet_reviewed",
+      "attempts": 1,
+      "sha256": "d761bc69778a66f4ac5e70ed9c1f225cca2be4e4f794934aeb1c3d02f1795599",
+      "issues": []
+    }
+  }
+}

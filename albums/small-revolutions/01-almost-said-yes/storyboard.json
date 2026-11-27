@@ -1,0 +1,532 @@
+{
+  "audio": "output/Almost Said Yes.wav",
+  "duration_seconds": 228.8,
+  "timing_source": "Measured PCM WAV duration and LRC lyric starts; intra-section and instrumental cuts are director estimates",
+  "audio_analysis": {
+    "method": "One-second normalized RMS over 16-bit PCM; section boundaries from LRC and directorial estimates, not beat detection",
+    "sections": [
+      {
+        "section": "intro",
+        "start_seconds": 0,
+        "end_seconds": 11.01,
+        "mean_normalized_rms": 0.0807
+      },
+      {
+        "section": "verse_1",
+        "start_seconds": 11.01,
+        "end_seconds": 43.74,
+        "mean_normalized_rms": 0.0959
+      },
+      {
+        "section": "pre_chorus_1",
+        "start_seconds": 43.74,
+        "end_seconds": 55.26,
+        "mean_normalized_rms": 0.1104
+      },
+      {
+        "section": "chorus_1_and_break",
+        "start_seconds": 55.26,
+        "end_seconds": 89.04,
+        "mean_normalized_rms": 0.1359
+      },
+      {
+        "section": "verse_2",
+        "start_seconds": 89.04,
+        "end_seconds": 104.83,
+        "mean_normalized_rms": 0.1082
+      },
+      {
+        "section": "pre_chorus_2",
+        "start_seconds": 104.83,
+        "end_seconds": 121.55,
+        "mean_normalized_rms": 0.1206
+      },
+      {
+        "section": "chorus_2",
+        "start_seconds": 121.55,
+        "end_seconds": 152.48,
+        "mean_normalized_rms": 0.125
+      },
+      {
+        "section": "bare_bridge",
+        "start_seconds": 152.48,
+        "end_seconds": 169.4,
+        "mean_normalized_rms": 0.109
+      },
+      {
+        "section": "final_chorus",
+        "start_seconds": 169.4,
+        "end_seconds": 195,
+        "mean_normalized_rms": 0.1171
+      },
+      {
+        "section": "outro",
+        "start_seconds": 195,
+        "end_seconds": 228.8,
+        "mean_normalized_rms": 0.1433
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "sparkling guitar",
+      "narrative_purpose": "Establish the two sides of one city",
+      "emotion": "anticipation",
+      "characters": [],
+      "environment": "bridge and streets",
+      "framing": "high wide",
+      "lighting_palette": "blue dawn with one amber window",
+      "image_prompt": "A broad river and old stone arched bridge before the city wakes; one warm rehearsal-shop window on the near bank, a cool glass office tower beyond. Human-scale urban geography, no foreground person. Location continuity: Same broad river and old stone arched bridge linking office side to Mara's neighborhood; wet pavement and ordinary storefronts. Character identity:  Camera: high wide. Lighting: blue dawn with one amber window. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow descending crane",
+      "start_seconds": 0,
+      "end_seconds": 11.01,
+      "duration_seconds": 11.01,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "An offer in my inbox / With a number I had dreamed of",
+      "narrative_purpose": "Let the good offer feel genuinely tempting",
+      "emotion": "surprised possibility",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "overhead medium detail",
+      "lighting_palette": "soft morning window, warm table lamp",
+      "image_prompt": "At the narrow rental-room table, Mara in rust T-shirt holds a phone showing only abstract blurred blocks of light, no readable interface; her other hand rests on a closed guitar case; a modest smile begins, not triumph. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: overhead medium detail. Lighting: soft morning window, warm table lamp. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "gentle overhead drift",
+      "start_seconds": 11.01,
+      "end_seconds": 19.04,
+      "duration_seconds": 8.03,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "A desk above the river / And a view from twenty-two",
+      "narrative_purpose": "Visualize the attractive future",
+      "emotion": "admiration",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "river office",
+      "framing": "architectural wide from behind",
+      "lighting_palette": "cool clear daylight, silver river",
+      "image_prompt": "Mara in cobalt jacket stands at the pale wood desk high above the river; the same bridge is small below the glass. Make the view legitimately beautiful and the person slightly small within the precise room. Location continuity: Twenty-second-floor modern office with floor-to-ceiling glass, a broad gray river, distant bridge, pale wood desk, slate carpet; no brand signage. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: architectural wide from behind. Lighting: cool clear daylight, silver river. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow push toward glass",
+      "start_seconds": 19.04,
+      "end_seconds": 26.61,
+      "duration_seconds": 7.57,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "I wore my good blue jacket / To the call at half past three",
+      "narrative_purpose": "Show her preparing to fit the role",
+      "emotion": "hope mixed with self-consciousness",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "river office",
+      "framing": "intimate mirror close-up",
+      "lighting_palette": "neutral afternoon side light",
+      "image_prompt": "Mara straightens the lapel of her cobalt blue jacket in a quiet office washroom mirror; the thin silver ring and beauty mark visible, reflection natural and singular; no readable clock or signage. Location continuity: Twenty-second-floor modern office with floor-to-ceiling glass, a broad gray river, distant bridge, pale wood desk, slate carpet; no brand signage. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: intimate mirror close-up. Lighting: neutral afternoon side light. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "subtle lateral slide",
+      "start_seconds": 26.61,
+      "end_seconds": 34.62,
+      "duration_seconds": 8.01,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "We think you'll fit here / That sounds like me",
+      "narrative_purpose": "Make the interview respectful yet provisional",
+      "emotion": "polite uncertainty",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "river office",
+      "framing": "medium profile through glass",
+      "lighting_palette": "even cool daylight",
+      "image_prompt": "Mara in blue jacket sits across an out-of-focus interviewer seen only from the shoulder; she offers a courteous half-smile in the same river office. No villainous lighting, no handshake emphasis, no readable documents. Location continuity: Twenty-second-floor modern office with floor-to-ceiling glass, a broad gray river, distant bridge, pale wood desk, slate carpet; no brand signage. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: medium profile through glass. Lighting: even cool daylight. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "restrained side dolly",
+      "start_seconds": 34.62,
+      "end_seconds": 43.74,
+      "duration_seconds": 9.12,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 6,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "on the train back home / window turning black",
+      "narrative_purpose": "Turn the external view inward",
+      "emotion": "unease",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "train",
+      "framing": "window reflection close-up",
+      "lighting_palette": "blue dusk and faint carriage amber",
+      "image_prompt": "Mara in cobalt jacket by the older commuter-train window; her single face reflected against darkening glass and blurred river lights, her expression thoughtful and still. No duplicated limbs or surreal faces. Location continuity: Older commuter train with dark green seats, brushed steel poles, rain-speckled window; city lights reflected at dusk. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: window reflection close-up. Lighting: blue dusk and faint carriage amber. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow rack focus",
+      "start_seconds": 43.74,
+      "end_seconds": 47.8,
+      "duration_seconds": 4.06,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 7,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "I tried to picture Monday / couldn't see myself",
+      "narrative_purpose": "Suggest the absent self without literal fantasy",
+      "emotion": "dislocation",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "train",
+      "framing": "long aisle wide",
+      "lighting_palette": "cool fluorescent and deep window black",
+      "image_prompt": "Long symmetrical view down the nearly empty commuter car; Mara sits at the far end in blue jacket, leaving rows of vacant seats between her and camera. The dark window yields no reassuring future image. Location continuity: Older commuter train with dark green seats, brushed steel poles, rain-speckled window; city lights reflected at dusk. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: long aisle wide. Lighting: cool fluorescent and deep window black. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow pull back",
+      "start_seconds": 47.8,
+      "end_seconds": 55.26,
+      "duration_seconds": 7.46,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 8,
+      "section": "Chorus 1",
+      "lyric_anchor": "I almost said yes / It looked so good on paper",
+      "narrative_purpose": "Hold the choice at the edge",
+      "emotion": "ambivalence",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "hand and object close-up",
+      "lighting_palette": "amber practical against blue evening",
+      "image_prompt": "On the narrow table, Mara's silver-ringed hand holds an unsigned plain paper offer with all marks out of focus; her blue jacket lies over a chair, guitar pick beside it. Tension in the hand, not melodrama. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: hand and object close-up. Lighting: amber practical against blue evening. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow push",
+      "start_seconds": 55.26,
+      "end_seconds": 63.33,
+      "duration_seconds": 8.07,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 9,
+      "section": "Chorus 1",
+      "lyric_anchor": "To a life I couldn't name",
+      "narrative_purpose": "Show a route that feels too predetermined",
+      "emotion": "estrangement",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "bridge and streets",
+      "framing": "street-level wide silhouette",
+      "lighting_palette": "rainy slate twilight",
+      "image_prompt": "Mara in blue jacket stands at a pedestrian split by the bridge: cool office tower beyond one route, warm ordinary neighborhood behind the other. She is paused, not choosing yet; wet concrete reflections, no signs or text. Location continuity: Same broad river and old stone arched bridge linking office side to Mara's neighborhood; wet pavement and ordinary storefronts. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: street-level wide silhouette. Lighting: rainy slate twilight. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "lateral track",
+      "start_seconds": 63.33,
+      "end_seconds": 70.85,
+      "duration_seconds": 7.52,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 10,
+      "section": "Chorus 1 to instrumental",
+      "lyric_anchor": "Nothing wrong with the offer / wanted my own days",
+      "narrative_purpose": "Reframe choice as care for her own time",
+      "emotion": "quiet recognition",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "medium from doorway",
+      "lighting_palette": "warm tungsten in deepening evening",
+      "image_prompt": "Mara returns to the small rental, blue jacket still on, and sees her guitar resting near the slightly dripping sink; one ripple in a cup below the tap. A tender pause before touching the guitar. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: medium from doorway. Lighting: warm tungsten in deepening evening. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow doorway push",
+      "start_seconds": 70.85,
+      "end_seconds": 89.04,
+      "duration_seconds": 18.19,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "little room I rent / sink that always drips",
+      "narrative_purpose": "Ground the choice in imperfect reality",
+      "emotion": "affection without idealization",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "low macro detail",
+      "lighting_palette": "warm lamp and green-blue window spill",
+      "image_prompt": "Chrome tap releases one drop toward a worn white sink; in soft background Mara, now in rust T-shirt and charcoal trousers, patches an old guitar case. Off-white cracked plaster, honest clutter, no luxury makeover. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: low macro detail. Lighting: warm lamp and green-blue window spill. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "micro tilt to background",
+      "start_seconds": 89.04,
+      "end_seconds": 94.72,
+      "duration_seconds": 5.68,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "band meets every Thursday / shop behind the bridge",
+      "narrative_purpose": "Introduce her creative community",
+      "emotion": "belonging",
+      "characters": [
+        "Mara",
+        "Jo",
+        "Ellis"
+      ],
+      "environment": "rehearsal shop",
+      "framing": "wide three-shot through dusty front window",
+      "lighting_palette": "shop amber and blue street dusk",
+      "image_prompt": "Inside the former repair shop behind the bridge, Mara in rust T-shirt tunes guitar; Jo at keyboard in moss-green overshirt and Ellis at drums in burgundy sweatshirt and round glasses. Casual setup before playing, cables and teal roller door visible. Location continuity: Former repair shop behind the same bridge; teal roller door, dusty front window, scuffed wooden floor, modest drum kit, keyboard, amplifier and cables. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Two recurring bandmates in their late twenties: Jo, a Black woman with close-cropped hair and a moss-green overshirt at the keyboard, and Ellis, an East Asian man with round glasses and a burgundy sweatshirt at the drums. They are friends and collaborators, never a romance subplot. Camera: wide three-shot through dusty front window. Lighting: shop amber and blue street dusk. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow inward dolly",
+      "start_seconds": 94.72,
+      "end_seconds": 100.94,
+      "duration_seconds": 6.22,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "I tried to call it growing / didn't want to run",
+      "narrative_purpose": "Show the cost of moving without inventing departure",
+      "emotion": "conflicted loyalty",
+      "characters": [
+        "Mara",
+        "Jo",
+        "Ellis"
+      ],
+      "environment": "rehearsal shop",
+      "framing": "over-shoulder medium",
+      "lighting_palette": "warm practical bulbs",
+      "image_prompt": "From behind Mara's shoulder and guitar neck, Jo and Ellis share a small laugh while adjusting their instruments; Mara watches, moved but composed. Keep all three consistent; this is a normal Thursday, not a farewell. Location continuity: Former repair shop behind the same bridge; teal roller door, dusty front window, scuffed wooden floor, modest drum kit, keyboard, amplifier and cables. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Two recurring bandmates in their late twenties: Jo, a Black woman with close-cropped hair and a moss-green overshirt at the keyboard, and Ellis, an East Asian man with round glasses and a burgundy sweatshirt at the drums. They are friends and collaborators, never a romance subplot. Camera: over-shoulder medium. Lighting: warm practical bulbs. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "gentle over-shoulder push",
+      "start_seconds": 100.94,
+      "end_seconds": 104.83,
+      "duration_seconds": 3.89,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 14,
+      "section": "Pre-Chorus 2",
+      "lyric_anchor": "Thank you for your time / read the words out loud",
+      "narrative_purpose": "Show careful authorship of the refusal",
+      "emotion": "resolve forming",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "side-profile medium",
+      "lighting_palette": "single amber desk lamp",
+      "image_prompt": "Mara in rust T-shirt sits at her narrow table rehearsing a courteous message aloud toward an open laptop whose screen is defocused and illegible; guitar and blue jacket visible at opposite edges of frame. Calm, precise breath. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: side-profile medium. Lighting: single amber desk lamp. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow side dolly",
+      "start_seconds": 104.83,
+      "end_seconds": 114.0,
+      "duration_seconds": 9.17,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 15,
+      "section": "Pre-Chorus 2",
+      "lyric_anchor": "hands shaking slightly / finally sent it out",
+      "narrative_purpose": "Reach the decision's emotional peak",
+      "emotion": "vulnerable courage",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "extreme close-up of hand",
+      "lighting_palette": "amber lamp with cool screen glow",
+      "image_prompt": "Mara's silver-ringed hand hovers and then rests on a laptop trackpad, slight tension in fingers; her face softly visible beyond, steady rather than crying. Screen is an unreadable soft glow, natural five-finger anatomy. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: extreme close-up of hand. Lighting: amber lamp with cool screen glow. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "tiny push-in",
+      "start_seconds": 114.0,
+      "end_seconds": 121.55,
+      "duration_seconds": 7.55,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 16,
+      "section": "Chorus 2",
+      "lyric_anchor": "I almost said yes / life I couldn't name",
+      "narrative_purpose": "Let tension release gradually",
+      "emotion": "relief arriving",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "wide from the window",
+      "lighting_palette": "first blue dawn mixed with amber lamp",
+      "image_prompt": "Mara, still in rust T-shirt, sits on the floor beside her guitar case as early blue light enters the rental window; the laptop is closed, blue jacket over the chair. She exhales, face small in a spacious but modest room. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: wide from the window. Lighting: first blue dawn mixed with amber lamp. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow upward drift",
+      "start_seconds": 121.55,
+      "end_seconds": 132.02,
+      "duration_seconds": 10.47,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 17,
+      "section": "Chorus 2",
+      "lyric_anchor": "Nothing wrong with the offer / place",
+      "narrative_purpose": "Respect both paths",
+      "emotion": "equanimity",
+      "characters": [],
+      "environment": "bridge and streets",
+      "framing": "high wide river geometry",
+      "lighting_palette": "soft cloudbreak over slate river",
+      "image_prompt": "The office tower across the same broad river and the rehearsal shop behind the utilitarian bridge coexist in one continuous city view; neither side villainized. A commuter train crosses in middle distance. Location continuity: Same broad river and old stone arched bridge linking office side to Mara's neighborhood; wet pavement and ordinary storefronts. Character identity:  Camera: high wide river geometry. Lighting: soft cloudbreak over slate river. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow lateral crane",
+      "start_seconds": 132.02,
+      "end_seconds": 141.05,
+      "duration_seconds": 9.03,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 18,
+      "section": "Chorus 2",
+      "lyric_anchor": "But I wanted my own days",
+      "narrative_purpose": "Return to active music making",
+      "emotion": "agency",
+      "characters": [
+        "Mara",
+        "Jo",
+        "Ellis"
+      ],
+      "environment": "rehearsal shop",
+      "framing": "low wide near guitar amplifier",
+      "lighting_palette": "warm shop lamps, rich rust and teal",
+      "image_prompt": "Mara plays guitar with Jo at keyboard and Ellis at drums in the same scuffed rehearsal shop; bodies engaged in the music, modest shared joy rather than stage performance. Strong perspective from the amplifier, natural hands. Location continuity: Former repair shop behind the same bridge; teal roller door, dusty front window, scuffed wooden floor, modest drum kit, keyboard, amplifier and cables. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Two recurring bandmates in their late twenties: Jo, a Black woman with close-cropped hair and a moss-green overshirt at the keyboard, and Ellis, an East Asian man with round glasses and a burgundy sweatshirt at the drums. They are friends and collaborators, never a romance subplot. Camera: low wide near guitar amplifier. Lighting: warm shop lamps, rich rust and teal. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow orbit",
+      "start_seconds": 141.05,
+      "end_seconds": 152.48,
+      "duration_seconds": 11.43,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 19,
+      "section": "Bridge",
+      "lyric_anchor": "Maybe I'll go someday / maybe I'll want that view",
+      "narrative_purpose": "Leave future ambition open",
+      "emotion": "curiosity",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "bridge and streets",
+      "framing": "medium rear three-quarter",
+      "lighting_palette": "overcast morning silver and amber",
+      "image_prompt": "Mara in rust T-shirt under an open charcoal coat pauses on the same bridge, looking across the river toward the glass office tower; relaxed posture, open space around her. This is contemplation, not regret or triumph. Location continuity: Same broad river and old stone arched bridge linking office side to Mara's neighborhood; wet pavement and ordinary storefronts. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: medium rear three-quarter. Lighting: overcast morning silver and amber. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow forward track",
+      "start_seconds": 152.48,
+      "end_seconds": 160.0,
+      "duration_seconds": 7.52,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 20,
+      "section": "Bridge",
+      "lyric_anchor": "a good life for somebody / isn't always good for you",
+      "narrative_purpose": "Make the insight personal",
+      "emotion": "self-knowledge",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "bridge and streets",
+      "framing": "close-up profile with layered depth",
+      "lighting_palette": "gentle neutral morning light",
+      "image_prompt": "Profile of Mara on the bridge, beauty mark and dark wavy hair identifiable; office tower soft behind one shoulder, her neighborhood and teal shop door soft behind the other. A tiny private smile, no tears. Location continuity: Same broad river and old stone arched bridge linking office side to Mara's neighborhood; wet pavement and ordinary storefronts. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: close-up profile with layered depth. Lighting: gentle neutral morning light. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "subtle arc",
+      "start_seconds": 160.0,
+      "end_seconds": 169.4,
+      "duration_seconds": 9.4,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 21,
+      "section": "Final Chorus",
+      "lyric_anchor": "I don't think I was foolish / room to choose",
+      "narrative_purpose": "Acknowledge the decision without triumphalism",
+      "emotion": "earned confidence",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rehearsal shop",
+      "framing": "intimate medium three-quarter",
+      "lighting_palette": "warm diffuse daylight",
+      "image_prompt": "Mara in rust T-shirt finishes a guitar phrase while Jo and Ellis remain softly present behind her; she glances toward the shop's open door with a small, unforced smile. Same instruments and clothing, believable fingers. Location continuity: Former repair shop behind the same bridge; teal roller door, dusty front window, scuffed wooden floor, modest drum kit, keyboard, amplifier and cables. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: intimate medium three-quarter. Lighting: warm diffuse daylight. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "gentle push",
+      "start_seconds": 169.4,
+      "end_seconds": 181.3,
+      "duration_seconds": 11.9,
+      "timing_note": "LRC anchor"
+    },
+    {
+      "number": 22,
+      "section": "Final Chorus",
+      "lyric_anchor": "Nothing wrong with the offer / wanted my own days",
+      "narrative_purpose": "Show choice as daily life",
+      "emotion": "contentment",
+      "characters": [
+        "Mara",
+        "Jo",
+        "Ellis"
+      ],
+      "environment": "rehearsal shop",
+      "framing": "high-angle wide from back corner",
+      "lighting_palette": "late afternoon window glow",
+      "image_prompt": "After rehearsal, Mara, Jo and Ellis coil cables and reset chairs in the former repair shop; informal teamwork, ordinary labor, no performance pose. Teal roller door half open to the bridge neighborhood. Location continuity: Former repair shop behind the same bridge; teal roller door, dusty front window, scuffed wooden floor, modest drum kit, keyboard, amplifier and cables. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Two recurring bandmates in their late twenties: Jo, a Black woman with close-cropped hair and a moss-green overshirt at the keyboard, and Ellis, an East Asian man with round glasses and a burgundy sweatshirt at the drums. They are friends and collaborators, never a romance subplot. Camera: high-angle wide from back corner. Lighting: late afternoon window glow. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow crane down",
+      "start_seconds": 181.3,
+      "end_seconds": 195.0,
+      "duration_seconds": 13.7,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 23,
+      "section": "Outro",
+      "lyric_anchor": "guitar motif, first phrase",
+      "narrative_purpose": "Carry the motif outside",
+      "emotion": "possibility",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "bridge and streets",
+      "framing": "very wide from opposite bank",
+      "lighting_palette": "soft blue hour with warm windows",
+      "image_prompt": "Mara, small but identifiable by rust shirt and charcoal coat, walks from the rehearsal shop toward the bridge with guitar case in hand; river reflects scattered home lights. No destination is prescribed. Location continuity: Same broad river and old stone arched bridge linking office side to Mara's neighborhood; wet pavement and ordinary storefronts. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: very wide from opposite bank. Lighting: soft blue hour with warm windows. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "slow panoramic follow",
+      "start_seconds": 195.0,
+      "end_seconds": 211.0,
+      "duration_seconds": 16.0,
+      "timing_note": "director estimate between lyric anchors"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "guitar motif and instrumental tail",
+      "narrative_purpose": "End on room to choose",
+      "emotion": "peaceful openness",
+      "characters": [
+        "Mara"
+      ],
+      "environment": "rental room",
+      "framing": "wide static from behind",
+      "lighting_palette": "fresh morning light, amber lamp switched off",
+      "image_prompt": "Back in the same modest rental room, Mara sets the guitar case beside the open window and looks across the river; dripping sink, blue jacket on chair and bridge all quietly visible. She is neither leaving nor trapped. Uncluttered negative space for a lingering final frame. Location continuity: Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge. Character identity: Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring. Camera: wide static from behind. Lighting: fresh morning light, amber lamp switched off. Contemporary indie-film photorealism, natural anatomy and restrained expression, subtle 35mm grain, lived-in textures, 16:9 horizontal cinematic frame, no collage. Keep faces and wardrobe consistent. No readable text, logos, captions, subtitles or watermarks.",
+      "camera_movement": "locked hold with near-imperceptible push",
+      "start_seconds": 211.0,
+      "end_seconds": 228.8,
+      "duration_seconds": 17.8,
+      "timing_note": "director estimate between lyric anchors"
+    }
+  ]
+}

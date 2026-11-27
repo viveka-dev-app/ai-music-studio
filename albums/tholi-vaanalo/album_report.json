@@ -1,0 +1,19 @@
+{
+  "album": "Tholi Vaanalo",
+  "started_at": "2026-11-14T10:27:08.195286+00:00",
+  "songs": [
+    {
+      "id": "01",
+      "title": "నీ నవ్వే నా లోకం",
+      "state": "completed",
+      "outputs": [
+        "song_01.wav",
+        "song_02.wav"
+      ]
+    }
+  ],
+  "completed_at": "2026-11-14T10:27:33.249835+00:00",
+  "summary": {
+    "completed": 1
+  }
+}

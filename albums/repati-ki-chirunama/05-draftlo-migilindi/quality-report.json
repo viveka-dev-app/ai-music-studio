@@ -1,0 +1,289 @@
+{
+  "checked_at": "2026-11-20T06:54:30.354586+00:00",
+  "scenes": [
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-01.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "5372a287ec4788eee8a4db6a75f7ee5387bb8d76b6f628df19c3cde5bba88f8b",
+      "scene": 1
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-02.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "fceb1b5bc5c7344476d2e5571c0762755539e21288a105548ef88e2d3fe9fb25",
+      "scene": 2
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-03.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "d7b2a5f6f46b99b354bdab76427e33e122726938f37cfa133f36bb1c4ddc85d3",
+      "scene": 3
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-04.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ef9037c675d97ba306b7fd380fb3da70583fc3efad7b8a1a86d970d20dd43753",
+      "scene": 4
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-05.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "842b45de019edefbb96dbcef3ad0b380f88626ac5f72d221c0f83306ab56e973",
+      "scene": 5
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-06.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "577d53ab2178394c54dd784a427802b08b5a3d3bebe52233f072def80ac57dc9",
+      "scene": 6
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-07.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "d2a9cf1ce02a17356ebf7b2801c7653f8d0741ab03e01f5a530cce502ebce256",
+      "scene": 7
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-08.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "9dde759e5939ffc03b3069cb75d8bee166aaa71e0f7fb3f67779ca49a2a0abd1",
+      "scene": 8
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-09.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "eb6871ae3c1b6767a2db8c9621c1e869cea6e10b7d4ce50b76b86f40382fdfaf",
+      "scene": 9
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-10.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "674d1c8390f4c16baea1c70602c6314ca99cc89194c36beb51836d3b6ce41dd4",
+      "scene": 10
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-11.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "4f6278bb9ee9a9aaa979be7d7c022d8be4af38855a57f3afcb0e215e9f028468",
+      "scene": 11
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-12.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "13f956a153561ddb5550b71ab1d9a4971b13d299c019a80834c2cccbaf759111",
+      "scene": 12
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-13.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "79cbb31cebe058eaea7edc236c70cbb648eaed31d9456e573a2a03217b9d47c6",
+      "scene": 13
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-14.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "671e01e54fa01f16ca014cf40456f29e3241242e6ef3a347dfde9d955f77f01f",
+      "scene": 14
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-15.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "b7ad71f42d76147f87136b758b2df571e05a02343a22b51dc382380d66c0f0bb",
+      "scene": 15
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-16.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "0a2a9e3e776acfe132f2d77cd0f84da13812fa64c46f84a51c9cc401b21900bc",
+      "scene": 16
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-17.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "6977bc63c09691169057e3db57beef83ae995b078c570f19ee0367da772ce360",
+      "scene": 17
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-18.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "bd2dc4c0aad10997a30261ac8f1ea78c9c1d2c1af57048e11e2af071aa75a430",
+      "scene": 18
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-19.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "fe981587a80547b16af03ea1872b81350f2e99c1ae18cb77bb1928e2028a9426",
+      "scene": 19
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-20.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "159064f3776a9e13cec5bc67c401d3cf1c1b0f7eff793a42f680eb81956b5eeb",
+      "scene": 20
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-21.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "fbc3c98942788a63ec94349cd9640d808521dd3a38ac57a2b50f3916d82b99aa",
+      "scene": 21
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-22.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "63a3a0e38ddba70b777fd4054829ffb3f75b0b165b77566776df3363c65ab611",
+      "scene": 22
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-23.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "539d1609a3b8f6d29125ef4541f3c8080400871b1546899979d8d8dda29e5826",
+      "scene": 23
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\05-draftlo-migilindi\\images\\scene-24.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "b07e571333aafa367499ea7718322931e13f1586b186c3070ddf846806deca71",
+      "scene": 24
+    }
+  ],
+  "passed": 24,
+  "manual_review_required": [
+    "lyric and emotional fit",
+    "character continuity",
+    "anatomy and artifacts",
+    "unwanted text or watermark",
+    "composition and repetition"
+  ],
+  "status": "24 files passed technical checks; contact sheet visually reviewed",
+  "visual_review": {
+    "scope": "Contact-sheet review for story, framing, character and room continuity, and obvious rendering defects",
+    "findings": [
+      "Scene 13 initial split-frame defect was regenerated; replacement reviewed.",
+      "No obvious unrelated scenes, visible captions, or broken anatomy at contact-sheet scale.",
+      "Phone-screen details and subtle artifacts cannot be conclusively checked at contact-sheet scale."
+    ],
+    "regenerated_scenes": [
+      13
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "provider": "OpenAI built-in image_gen",
+  "model": "not exposed by built-in tool",
+  "parameters": {
+    "transparent_background": false,
+    "aspect_ratio_requested": "16:9",
+    "final_format": "PNG",
+    "reference_images": "scene 14 wardrobe correction used scenes 13 and 14"
+  },
+  "estimated_spend_usd": null,
+  "actual_cost_usd": null,
+  "cost_note": "Built-in image tool did not expose pricing or usage.",
+  "generation_requests": 25,
+  "image_count": 24,
+  "status": "generated and reviewed",
+  "scenes": {
+    "1": {
+      "status": "generated",
+      "file": "images/scene-01.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "48c8b3263dde66170cb4f58d13432a28e679f55a457c0a3641848d24f752ae78",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Empty kitchen glows beyond a dark living room; covered dinner waits on the wooden table. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide from living-room doorway. Lighting: amber bulb against blue darkness. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "2": {
+      "status": "generated",
+      "file": "images/scene-02.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "2b4d2c3e417129b3227a470b4f727fe13ff9f3b46ebd47d2807034a8efdc880f",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator opens the apartment gate at night, work bag low against his side. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide exterior through gate bars. Lighting: cool street light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "3": {
+      "status": "generated",
+      "file": "images/scene-03.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "82c47f1e32273f65ff184e5f5c3636772994ff84834e3b7ba0f5187fe1c62862",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Dark inactive lift beside narrator ascending concrete stairs with one hand on rail. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: low stairwell angle. Lighting: muted green tube light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "4": {
+      "status": "generated",
+      "file": "images/scene-04.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "f0e370f5128fe96789dc5ccef16aa7bed85a7058dcce945c0c367f0333f3acda",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Close detail of worn work shoes placed neatly just inside apartment door; narrator only from knees down. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: floor-level close-up. Lighting: cool hall with warm kitchen spill.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "5": {
+      "status": "generated",
+      "file": "images/scene-05.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "b640118da5f926f863d2ee1c0c12a883851730dffa15cd2ba0c659c6739f26b2",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator pauses at kitchen threshold, shoulders slumped, sees covered steel plate on table. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: medium from behind. Lighting: amber kitchen beyond blue room.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "6": {
+      "status": "generated",
+      "file": "images/scene-06.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1ba5b9999a7244b120d449f4864fd1f646d29d2686759aa580c26b8263666620",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. A small handwritten paper note rests on the steel dinner lid; writing deliberately blurred and unreadable. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: overhead close-up. Lighting: soft bulb reflection on steel. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "7": {
+      "status": "generated",
+      "file": "images/scene-07.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "92cecf232c476c1047dac9241639988c127cce8325f364c02837ffb7149f66cd",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. The lone exposed kitchen bulb glows above the waiting table, narrator a quiet silhouette in the doorway. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: low angle wide. Lighting: warm amber and deep blue.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "8": {
+      "status": "generated",
+      "file": "images/scene-08.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "e57e48e829c57d7cae769aa44ef1bc75813cc8768420bb4465f473323e8aad66",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator lifts the steel lid to reveal simple rice, dal and vegetable curry arranged for him. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: intimate hand and plate close-up. Lighting: warm reflective tungsten.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "9": {
+      "status": "generated",
+      "file": "images/scene-09.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "da77e18065657a39344ccd92cdc96814ffb751a6ca02cf1935a037deae1f4e4b",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator sits at kitchen table, alone in frame, posture softening as he begins dinner. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: side medium. Lighting: warm kitchen island in dark apartment.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "10": {
+      "status": "generated",
+      "file": "images/scene-10.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "116114845cbed8ba30beda4ff6a451b92079145446afa12cd6e77306cbc36deb",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. A closed bedroom door remains dark while kitchen light spills under it; no person shown. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: symmetrical hallway wide. Lighting: thin amber line in blue dark. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "11": {
+      "status": "generated",
+      "file": "images/scene-11.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "5bd17ac5faab384835daee6259a4fb18ee807f05f77a81f2f107a07be143e177",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator at table reads the tiny note while eating, his expression barely smiling; note text unreadable. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: three-quarter medium close. Lighting: warm bulb, deep background.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "12": {
+      "status": "generated",
+      "file": "images/scene-12.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "4de7120b424fcf42d6cbeef87ce6facce884568275a7f6d53a263fc22efc2d09",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Empty chair opposite narrator and two steel tumblers; he eats out of focus behind them. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: foreground detail. Lighting: dim amber.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "13": {
+      "status": "generated",
+      "file": "images/scene-13.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "2e5fc38fc39a98cce058cb07ecbac2487d8f5b394867e7bddc12c586c6451fa0",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator glances toward a simple clock and the dark bedroom door; no readable numerals. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: over-shoulder medium. Lighting: warm kitchen, blue hallway.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "14": {
+      "status": "generated",
+      "file": "images/scene-14.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ca3437d0cf30f2cde192d0f00502705fdd341f470603c4abcf33695f9b02e1e8",
+      "attempts": 2,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. At kitchen sink he fills a small steel vessel with water for morning coffee. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: close side view of hands. Lighting: bulb reflected in water. Keep the recurring kitchen layout and props visually consistent.",
+      "review_note": "Original plaid-shirt frame retained in images/rejected; regenerated to match recurring slate-blue shirt."
+    },
+    "15": {
+      "status": "generated",
+      "file": "images/scene-15.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ad44a9f8ddac3ea6b2f05520bf02a231d37e46bd393ea417832583c2f9fa7f2e",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator writes a short note at wooden table; all marks illegible, focus on hand and gesture. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: overhead hand close-up. Lighting: pool of amber light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "16": {
+      "status": "generated",
+      "file": "images/scene-16.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "51291ce379eab784060392f1d6de31679354860bbcb8c8b195e783ad9b0d967f",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. The bulb shines over both meal remnants and the prepared water vessel; narrator crosses the back of frame. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide from sink corner. Lighting: amber bulb, blue window.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "17": {
+      "status": "generated",
+      "file": "images/scene-17.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "c232ccad76076b2eb443c0aa3771f87dda8798b70b4576d1a9ea17c238fea9d4",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. First note beside his partly eaten dinner, second note in his hand; no legible writing. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: tabletop close-up. Lighting: soft amber.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "18": {
+      "status": "generated",
+      "file": "images/scene-18.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "413d75ed8d085cfccae6b801a6593208a2f8f143c14f786b04756d5889767022",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator rinses his plate quietly, leaving the kitchen tidy. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: medium profile. Lighting: warm practical light.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "19": {
+      "status": "generated",
+      "file": "images/scene-19.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "7b29435e2df7337c7dcc1e68cb61c7ea37880b4d6faeb34fd92b99c8f6e15bd5",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Empty kitchen after dinner; narrator approaches refrigerator holding the second note. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide through doorway. Lighting: warm center, dark edges.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "20": {
+      "status": "generated",
+      "file": "images/scene-20.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "64c20aea868c5ab8bea612c735009461516b3806c95507e157e34580c46a71f0",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Two small plain paper notes now attach side by side to pale blue refrigerator; handwriting blurred. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: straight-on close-up. Lighting: warm raking light. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "21": {
+      "status": "generated",
+      "file": "images/scene-21.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "a9a9e085d89bbfdc7f25c773d3ce14669a805857cde6f120bbcde64959fa1eec",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Refrigerator notes reflected faintly in a steel tumbler; quiet kitchen in background. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: macro symbolic detail. Lighting: soft amber and charcoal. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "22": {
+      "status": "generated",
+      "file": "images/scene-22.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "080248dc99f1a53010c5d2fdefa10ea62b3c77db4f9051116448cc6dd3552a00",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Narrator reaches for the kitchen switch, bulb still lit just before the gesture. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: low rear medium. Lighting: last strong amber pool.  Same narrator: Telugu man in his early thirties, medium brown skin, lean build, oval face, short wavy black hair, neat moustache and light beard; faded slate-blue work shirt, dark trousers, plain wristwatch. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "23": {
+      "status": "generated",
+      "file": "images/scene-23.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "fbb765cd332ff3752ce78ecc609ee802d8bf10e036350ea54d6fdc2f815af045",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. Single clean ceramic coffee cup set beside filled steel water vessel on the table; two notes soft in background. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: table-height close-up. Lighting: faint predawn blue and residual amber. Keep the recurring kitchen layout and props visually consistent."
+    },
+    "24": {
+      "status": "generated",
+      "file": "images/scene-24.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "71bd1a36f27d66e7724eeeda7f1541c9d5b0bc0be574fd7261a18e292c38bf8e",
+      "attempts": 1,
+      "prompt": "Photorealistic natural Telugu domestic drama, cinematic 35mm texture, subtle warm indie-folk mood, restrained acting, realistic anatomy. Landscape 16:9, intended 1920x1080 video frame. No captions, legible writing, logos, watermark, artificial glow, or melodrama. The same kitchen now dark, faint blue dawn at barred window; cup and water wait, two notes remain on refrigerator. Environment: modest contemporary South Indian apartment, compact kitchen with pale sage walls, dark teak cabinets, brushed steel utensils, pale blue refrigerator, wooden table, and one bare warm tungsten kitchen bulb. Framing: wide echo of opening frame. Lighting: cool blue, bulb off. Keep the recurring kitchen layout and props visually consistent."
+    }
+  }
+}

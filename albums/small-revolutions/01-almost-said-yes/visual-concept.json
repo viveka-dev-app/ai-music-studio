@@ -1,0 +1,51 @@
+{
+  "title": "Almost Said Yes",
+  "language": "English",
+  "theme": "Choosing one's own days over an attractive but ill-fitting career move",
+  "song_interpretation": {
+    "story": "A musician is offered a well-paid job in a riverfront office. On the train home she cannot imagine herself in the life it requires. Her leaking rental and Thursday band practice remind her what she would leave. She sends a courteous refusal, then returns to music with room to choose a future.",
+    "narrator": "First-person female lead, portrayed by Mara; the lyrics imply a personal choice, not contempt for the employer.",
+    "central_emotion": "Tender uncertainty becoming self-trust and unforced relief",
+    "relationships": "Mara and her bandmates are close creative friends; the prospective employer remains an impersonal, respectful presence.",
+    "indirect_emotions": "The black train-window reflection expresses alienation; the dripping sink and spare rehearsal room express attachment to an imperfect but self-authored life.",
+    "structure": "Sparkling intro; conversational offer and interview; uneasy train pre-chorus; buoyant but ambivalent first chorus; warm instrumental return home; compressed domestic and band verse; trembling refusal; second chorus broadens into acceptance; bare bridge makes room for future change; final chorus and long guitar outro release the tension."
+  },
+  "central_narrative": "A woman crosses a city between a polished office and her modest music community, then declines a move without closing off her future.",
+  "visual_style": "Observational, cinematic indie drama with poetic object details. Avoid dreamlike spectacle; let camera distance and everyday texture carry emotion.",
+  "art_direction": "Modern unnamed river city; clean glass and precise geometry at the office, tactile plaster, pipes, amps and warm practical lamps at home and rehearsal. No identifiable brands or legible screens.",
+  "palette": "Office: cool slate, river silver, desaturated blue. Home and shop: warm amber, rust, deep teal. Final sequence blends blue and amber in soft daylight.",
+  "lighting": "Overcast daylight at the office, reflected dusk on train, warm practical light in the rental and rehearsal shop, honest early morning at the end.",
+  "motifs": [
+    "blue jacket",
+    "river and bridge",
+    "black train-window reflection",
+    "drip and circular ripple",
+    "open door or window",
+    "hands choosing and playing"
+  ],
+  "characters": {
+    "Mara": {
+      "description": "Mara, a 28-year-old woman with warm olive skin, an oval face, a small beauty mark beside her left eyebrow, dark brown almond eyes, and shoulder-length dark wavy hair tucked behind one ear; understated natural makeup. Her cobalt blue tailored jacket over a cream blouse appears for the interview and train; at home and rehearsal she wears a faded rust T-shirt, charcoal trousers and the same thin silver ring.",
+      "continuity": "Same face, hair, silver ring. Blue jacket for interview and commute; rust T-shirt and charcoal trousers at home and rehearsal."
+    },
+    "Jo": {
+      "description": "Black woman, late twenties, close-cropped hair, moss-green overshirt, keyboard player; confident but quiet friend.",
+      "continuity": "Appears only at rehearsal; same clothes and instrument."
+    },
+    "Ellis": {
+      "description": "East Asian man, late twenties, round glasses, burgundy sweatshirt, drummer; easygoing friend.",
+      "continuity": "Appears only at rehearsal; same clothes and drum kit."
+    }
+  },
+  "environments": {
+    "river office": "Twenty-second-floor modern office with floor-to-ceiling glass, a broad gray river, distant bridge, pale wood desk, slate carpet; no brand signage.",
+    "train": "Older commuter train with dark green seats, brushed steel poles, rain-speckled window; city lights reflected at dusk.",
+    "rental room": "Small lived-in upper-floor rental: off-white cracked plaster, compact kitchenette with dripping chrome tap, narrow table, guitar case, amber lamp and one large window facing the bridge.",
+    "rehearsal shop": "Former repair shop behind the same bridge; teal roller door, dusty front window, scuffed wooden floor, modest drum kit, keyboard, amplifier and cables.",
+    "bridge and streets": "Same broad river and old stone arched bridge linking office side to Mara's neighborhood; wet pavement and ordinary storefronts."
+  },
+  "beginning": "The offer arrives as a plausible opportunity, presented without menace.",
+  "development": "The office's attractive order contrasts with a life she cannot picture; home and band practice restore her sense of self.",
+  "climax": "She sends a respectful refusal with visibly unsteady hands.",
+  "resolution": "The band plays; she sees the bridge and city as possibilities rather than a forced route."
+}

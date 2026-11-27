@@ -1,0 +1,551 @@
+{
+  "checked_at": "2026-11-21T13:12:17.021040+00:00",
+  "scenes": [
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-01.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "978ec0a36a87e552f6137ea17647ba4bb3fd279dc17c00df9f3cd0e658b3cd96",
+      "scene": 1
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-02.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "424209c078cfa6c47905be913d46d5366a3e6afb7e4c274a4394a5ff5da00001",
+      "scene": 2
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-03.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "9de9519949317e7ddb053aeff0e14b66697c43c9c44851d4ea4f1c71ad45b300",
+      "scene": 3
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-04.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "31627abc7575badc8fada01db57da58de37ce921a3af0f11b00ebfbdceca8ad1",
+      "scene": 4
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-05.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "bdc9ccb4cfefb9a20c7e436a985df125e877e5f7c91baf9ad90d0b17e897f719",
+      "scene": 5
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-06.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "2607871ade797a6892e2af6a2d600dc84c92dc86379da41a537095f7a2777f4c",
+      "scene": 6
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-07.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "f151353e21d0b90563bb2d90ae03d31f09998559ff5664996c74c42e6deadf89",
+      "scene": 7
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-08.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "4690f0f79f6c3b17752c1cb6c86fabc296a0ba46b1d5814b565a27b438df08ca",
+      "scene": 8
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-09.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a37f0266008938571dc8304e6ea05f8bae97931bd68af4c12696f68340b7f25b",
+      "scene": 9
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-10.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "3faf83fd5ab8f1c777b67d8b1ce57af9d3f3e9504938d2261c1a887ac6fd5a58",
+      "scene": 10
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-11.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "bbd479cc13164a6cf2dcd07562b426e05845bbb0fdfd805dc396dca07f0958ed",
+      "scene": 11
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-12.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ef7d30744185b52a66603a0ea1965fc5a93183abd670427656244b72ca76a1be",
+      "scene": 12
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-13.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "df3d764bf0eea370ca4ad99b27d564f10d74e33cd72a0490f4d3590facb733cf",
+      "scene": 13
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-14.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "fbeeda71863a23b62eadc558efbf234b582e5a57d84c5751f80289c55938b789",
+      "scene": 14
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-15.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8baaada3fff6a7412e1bbd91388a5be94d6f713c8a2ba735541e6aaab62e7572",
+      "scene": 15
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-16.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "dac06203299698b3409261d564e9a9875ee6a4566eaa3619ab02ae1b8b1b847d",
+      "scene": 16
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-17.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "daaac3913f2a528efd677ba01cfca1ca36b3b1c21ae8c0ffbc03d330593e106e",
+      "scene": 17
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-18.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "24a55b14d17946373662a14cae63e92b9b2dead617840c663b722fa47e57f3a6",
+      "scene": 18
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-19.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "6db14195e66ae063b662074bf6ad18f45e4f0eca4f2480def4cf4f0b1d8d763e",
+      "scene": 19
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-20.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "80712df5dd115969b6e43deaf245a8ce2943d821cd5f81e9b5f75ed189a2eeb8",
+      "scene": 20
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-21.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e46021cd087488b85e9ef3d812aa8498d5ef0dbd1f1d837a5263a753253e0d09",
+      "scene": 21
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-22.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "aa402c37a36a421f45ee212b7dadeca8b81b942abd9e36e3c7a135043eea2c1d",
+      "scene": 22
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-23.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "85e8c2ead011df36688c1d5cb97db1e5b0849849d01bc3e630c130661e975196",
+      "scene": 23
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-24.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "1c0170bba7e4752f77de726e3799e27b83296c37513a98251392b68871c935e0",
+      "scene": 24
+    }
+  ],
+  "passed": 24,
+  "manual_review_required": [
+    "lyric and emotional fit",
+    "character continuity",
+    "anatomy and artifacts",
+    "unwanted text or watermark",
+    "composition and repetition"
+  ],
+  "status": "passed",
+  "expected_scene_count": 24,
+  "generated_scene_count": 24,
+  "approved_scene_count": 24,
+  "validation_results": [
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-01.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "978ec0a36a87e552f6137ea17647ba4bb3fd279dc17c00df9f3cd0e658b3cd96",
+      "scene": 1
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-02.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "424209c078cfa6c47905be913d46d5366a3e6afb7e4c274a4394a5ff5da00001",
+      "scene": 2
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-03.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "9de9519949317e7ddb053aeff0e14b66697c43c9c44851d4ea4f1c71ad45b300",
+      "scene": 3
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-04.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "31627abc7575badc8fada01db57da58de37ce921a3af0f11b00ebfbdceca8ad1",
+      "scene": 4
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-05.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "bdc9ccb4cfefb9a20c7e436a985df125e877e5f7c91baf9ad90d0b17e897f719",
+      "scene": 5
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-06.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "2607871ade797a6892e2af6a2d600dc84c92dc86379da41a537095f7a2777f4c",
+      "scene": 6
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-07.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "f151353e21d0b90563bb2d90ae03d31f09998559ff5664996c74c42e6deadf89",
+      "scene": 7
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-08.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "4690f0f79f6c3b17752c1cb6c86fabc296a0ba46b1d5814b565a27b438df08ca",
+      "scene": 8
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-09.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a37f0266008938571dc8304e6ea05f8bae97931bd68af4c12696f68340b7f25b",
+      "scene": 9
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-10.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "3faf83fd5ab8f1c777b67d8b1ce57af9d3f3e9504938d2261c1a887ac6fd5a58",
+      "scene": 10
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-11.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "bbd479cc13164a6cf2dcd07562b426e05845bbb0fdfd805dc396dca07f0958ed",
+      "scene": 11
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-12.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ef7d30744185b52a66603a0ea1965fc5a93183abd670427656244b72ca76a1be",
+      "scene": 12
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-13.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "df3d764bf0eea370ca4ad99b27d564f10d74e33cd72a0490f4d3590facb733cf",
+      "scene": 13
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-14.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "fbeeda71863a23b62eadc558efbf234b582e5a57d84c5751f80289c55938b789",
+      "scene": 14
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-15.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8baaada3fff6a7412e1bbd91388a5be94d6f713c8a2ba735541e6aaab62e7572",
+      "scene": 15
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-16.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "dac06203299698b3409261d564e9a9875ee6a4566eaa3619ab02ae1b8b1b847d",
+      "scene": 16
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-17.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "daaac3913f2a528efd677ba01cfca1ca36b3b1c21ae8c0ffbc03d330593e106e",
+      "scene": 17
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-18.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "24a55b14d17946373662a14cae63e92b9b2dead617840c663b722fa47e57f3a6",
+      "scene": 18
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-19.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "6db14195e66ae063b662074bf6ad18f45e4f0eca4f2480def4cf4f0b1d8d763e",
+      "scene": 19
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-20.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "80712df5dd115969b6e43deaf245a8ce2943d821cd5f81e9b5f75ed189a2eeb8",
+      "scene": 20
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-21.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e46021cd087488b85e9ef3d812aa8498d5ef0dbd1f1d837a5263a753253e0d09",
+      "scene": 21
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-22.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "aa402c37a36a421f45ee212b7dadeca8b81b942abd9e36e3c7a135043eea2c1d",
+      "scene": 22
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-23.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "85e8c2ead011df36688c1d5cb97db1e5b0849849d01bc3e630c130661e975196",
+      "scene": 23
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\small-revolutions\\02-borrowed-bicycle\\images\\scene-24.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "1c0170bba7e4752f77de726e3799e27b83296c37513a98251392b68871c935e0",
+      "scene": 24
+    }
+  ],
+  "flagged_issues": [],
+  "contact_sheet_status": "created",
+  "visual_review": "Contact sheet reviewed for story progression, recurring characters and locations, composition, visible artifacts and text. Scene 22 regenerated after an unwanted extra rider appeared; replacement approved.",
+  "service_retry_after_utc": null
+}

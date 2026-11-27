@@ -1,0 +1,286 @@
+{
+  "checked_at": "2026-11-20T08:59:06.772305+00:00",
+  "scenes": [
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-01.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "48c8b3263dde66170cb4f58d13432a28e679f55a457c0a3641848d24f752ae78",
+      "scene": 1
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-02.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "2b4d2c3e417129b3227a470b4f727fe13ff9f3b46ebd47d2807034a8efdc880f",
+      "scene": 2
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-03.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "82c47f1e32273f65ff184e5f5c3636772994ff84834e3b7ba0f5187fe1c62862",
+      "scene": 3
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-04.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "f0e370f5128fe96789dc5ccef16aa7bed85a7058dcce945c0c367f0333f3acda",
+      "scene": 4
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-05.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "b640118da5f926f863d2ee1c0c12a883851730dffa15cd2ba0c659c6739f26b2",
+      "scene": 5
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-06.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1ba5b9999a7244b120d449f4864fd1f646d29d2686759aa580c26b8263666620",
+      "scene": 6
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-07.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "92cecf232c476c1047dac9241639988c127cce8325f364c02837ffb7149f66cd",
+      "scene": 7
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-08.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "e57e48e829c57d7cae769aa44ef1bc75813cc8768420bb4465f473323e8aad66",
+      "scene": 8
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-09.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "da77e18065657a39344ccd92cdc96814ffb751a6ca02cf1935a037deae1f4e4b",
+      "scene": 9
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-10.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "116114845cbed8ba30beda4ff6a451b92079145446afa12cd6e77306cbc36deb",
+      "scene": 10
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-11.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "5bd17ac5faab384835daee6259a4fb18ee807f05f77a81f2f107a07be143e177",
+      "scene": 11
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-12.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "4de7120b424fcf42d6cbeef87ce6facce884568275a7f6d53a263fc22efc2d09",
+      "scene": 12
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-13.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "2e5fc38fc39a98cce058cb07ecbac2487d8f5b394867e7bddc12c586c6451fa0",
+      "scene": 13
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-14.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ca3437d0cf30f2cde192d0f00502705fdd341f470603c4abcf33695f9b02e1e8",
+      "scene": 14
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-15.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ad44a9f8ddac3ea6b2f05520bf02a231d37e46bd393ea417832583c2f9fa7f2e",
+      "scene": 15
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-16.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "51291ce379eab784060392f1d6de31679354860bbcb8c8b195e783ad9b0d967f",
+      "scene": 16
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-17.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "c232ccad76076b2eb443c0aa3771f87dda8798b70b4576d1a9ea17c238fea9d4",
+      "scene": 17
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-18.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "413d75ed8d085cfccae6b801a6593208a2f8f143c14f786b04756d5889767022",
+      "scene": 18
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-19.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "7b29435e2df7337c7dcc1e68cb61c7ea37880b4d6faeb34fd92b99c8f6e15bd5",
+      "scene": 19
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-20.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "64c20aea868c5ab8bea612c735009461516b3806c95507e157e34580c46a71f0",
+      "scene": 20
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-21.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "a9a9e085d89bbfdc7f25c773d3ce14669a805857cde6f120bbcde64959fa1eec",
+      "scene": 21
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-22.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "080248dc99f1a53010c5d2fdefa10ea62b3c77db4f9051116448cc6dd3552a00",
+      "scene": 22
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-23.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "fbb765cd332ff3752ce78ecc609ee802d8bf10e036350ea54d6fdc2f815af045",
+      "scene": 23
+    },
+    {
+      "file": "D:\\Viveka\\ai-music-studio\\albums\\repati-ki-chirunama\\09-vantinti-balbu\\images\\scene-24.png",
+      "passed": true,
+      "issues": [],
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "71bd1a36f27d66e7724eeeda7f1541c9d5b0bc0be574fd7261a18e292c38bf8e",
+      "scene": 24
+    }
+  ],
+  "passed": 24,
+  "manual_review_required": [
+    "lyric and emotional fit",
+    "character continuity",
+    "anatomy and artifacts",
+    "unwanted text or watermark",
+    "composition and repetition"
+  ],
+  "visual_review": {
+    "method": "contact-sheet inspection plus detailed review of scene 14 replacement",
+    "result": "24 selected images tell the intended domestic sequence; one clear wardrobe mismatch was corrected",
+    "corrected_scene": 14,
+    "remaining_limitations": [
+      "Visual review at contact-sheet scale cannot guarantee flawless anatomy or perfect facial identity in every frame.",
+      "Native image dimensions are approximately 16:9 and the FFmpeg pipeline scales them for 1920x1080 output."
+    ]
+  }
+}

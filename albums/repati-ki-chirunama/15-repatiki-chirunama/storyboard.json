@@ -1,0 +1,449 @@
+{
+  "audio": "output/రేపటికి చిరునామా.wav",
+  "duration_seconds": 167.92,
+  "timing_source": "Measured PCM WAV; LRC lyric starts; intra-section cuts and instrumental tail estimated",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "instrumental motif",
+      "narrative_purpose": "Establish an unsettled new room",
+      "emotion": "uncertainty",
+      "characters": [
+        "woman"
+      ],
+      "environment": "rental room",
+      "framing": "wide",
+      "lighting_palette": "dawn teal and amber",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Establish an unsettled new room. rental room; wide framing; dawn teal and amber lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 0,
+      "end_seconds": 10.37,
+      "duration_seconds": 10.37,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "మొదటి రెండు గడులు నింపి",
+      "narrative_purpose": "Show the incomplete address",
+      "emotion": "hesitation",
+      "characters": [
+        "woman"
+      ],
+      "environment": "rental room",
+      "framing": "overhead detail",
+      "lighting_palette": "soft morning",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Show the incomplete address with only two simple non-text pencil strokes in the first boxes. rental room; overhead detail framing; soft morning lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 10.37,
+      "end_seconds": 18.19,
+      "duration_seconds": 7.82,
+      "camera_movement": "gentle tilt"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "పెన్సిల్ పక్కన పెట్టా",
+      "narrative_purpose": "Choose to move despite uncertainty",
+      "emotion": "resolve",
+      "characters": [
+        "woman"
+      ],
+      "environment": "rental room",
+      "framing": "medium profile",
+      "lighting_palette": "morning",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Choose to move despite uncertainty. rental room; medium profile framing; morning lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 18.19,
+      "end_seconds": 25.94,
+      "duration_seconds": 7.75,
+      "camera_movement": "slow lateral"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "పని మాత్రం మొదలైంది",
+      "narrative_purpose": "Begin work before finding a home",
+      "emotion": "purpose",
+      "characters": [
+        "woman"
+      ],
+      "environment": "office entrance",
+      "framing": "wide",
+      "lighting_palette": "overcast morning",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Begin work before finding a home. office entrance; wide framing; overcast morning lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 25.94,
+      "end_seconds": 31.41,
+      "duration_seconds": 5.47,
+      "camera_movement": "tracking in"
+    },
+    {
+      "number": 5,
+      "section": "Verse 2",
+      "lyric_anchor": "నా పాత డైరీలో",
+      "narrative_purpose": "Introduce the man's address diary",
+      "emotion": "nostalgia",
+      "characters": [
+        "man"
+      ],
+      "environment": "old home",
+      "framing": "overhead close",
+      "lighting_palette": "warm afternoon",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Introduce the man's address diary. old home; overhead close framing; warm afternoon lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 31.41,
+      "end_seconds": 36.23,
+      "duration_seconds": 4.82,
+      "camera_movement": "slow pan"
+    },
+    {
+      "number": 6,
+      "section": "Verse 2",
+      "lyric_anchor": "కొన్ని ఇళ్లు లేవిప్పుడు",
+      "narrative_purpose": "Let old addresses stand for change",
+      "emotion": "reflection",
+      "characters": [
+        "man"
+      ],
+      "environment": "old home",
+      "framing": "over shoulder",
+      "lighting_palette": "dusty afternoon",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Let old addresses stand for change. old home; over shoulder framing; dusty afternoon lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 36.23,
+      "end_seconds": 43.53,
+      "duration_seconds": 7.3,
+      "camera_movement": "page turn"
+    },
+    {
+      "number": 7,
+      "section": "Verse 2",
+      "lyric_anchor": "ఒక ఫోటో జారింది",
+      "narrative_purpose": "Find an unexpected memory",
+      "emotion": "surprise",
+      "characters": [
+        "man"
+      ],
+      "environment": "old home",
+      "framing": "floor-level close",
+      "lighting_palette": "warm side light",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Find an unexpected memory. old home; floor-level close framing; warm side light lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 43.53,
+      "end_seconds": 46.54,
+      "duration_seconds": 3.01,
+      "camera_movement": "tilt down"
+    },
+    {
+      "number": 8,
+      "section": "Verse 2",
+      "lyric_anchor": "నవ్విన రోజు గుర్తుంది",
+      "narrative_purpose": "Recall a happy day without sentimentality",
+      "emotion": "tenderness",
+      "characters": [
+        "man"
+      ],
+      "environment": "old home",
+      "framing": "medium close",
+      "lighting_palette": "honey afternoon",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Recall a happy day without sentimentality. old home; medium close framing; honey afternoon lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 46.54,
+      "end_seconds": 51.68,
+      "duration_seconds": 5.14,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 9,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "ఎక్కడికి వెళ్తున్నానో",
+      "narrative_purpose": "Hold uncertainty and a possible path together",
+      "emotion": "uncertainty",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "branching street",
+      "framing": "wide",
+      "lighting_palette": "cloudy afternoon",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Hold uncertainty and a possible path together. branching street; wide framing; cloudy afternoon lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 51.68,
+      "end_seconds": 56.2,
+      "duration_seconds": 4.52,
+      "camera_movement": "slow dolly"
+    },
+    {
+      "number": 10,
+      "section": "Pre-Chorus",
+      "lyric_anchor": "మొదటి అడుగు వేస్తే",
+      "narrative_purpose": "Make the first step tangible",
+      "emotion": "courage",
+      "characters": [
+        "woman"
+      ],
+      "environment": "street",
+      "framing": "low detail",
+      "lighting_palette": "late afternoon",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Make the first step tangible. street; low detail framing; late afternoon lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 56.2,
+      "end_seconds": 62.01,
+      "duration_seconds": 5.81,
+      "camera_movement": "low tracking"
+    },
+    {
+      "number": 11,
+      "section": "Chorus",
+      "lyric_anchor": "నడుస్తూ వెళ్తుంటే",
+      "narrative_purpose": "Give both lives different routes",
+      "emotion": "possibility",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "crossing streets",
+      "framing": "street-level wide",
+      "lighting_palette": "golden dusk",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Give both lives different routes. crossing streets; street-level wide framing; golden dusk lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 62.01,
+      "end_seconds": 71.73,
+      "duration_seconds": 9.72,
+      "camera_movement": "lateral tracking"
+    },
+    {
+      "number": 12,
+      "section": "Chorus",
+      "lyric_anchor": "దారులు మార్చుకున్నాం",
+      "narrative_purpose": "Reveal routes that continue",
+      "emotion": "hope",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "town rooftops",
+      "framing": "high wide",
+      "lighting_palette": "soft dusk",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Reveal routes that continue. town rooftops; high wide framing; soft dusk lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 71.73,
+      "end_seconds": 82.9,
+      "duration_seconds": 11.17,
+      "camera_movement": "crane drift"
+    },
+    {
+      "number": 13,
+      "section": "Verse 3",
+      "lyric_anchor": "సాయంత్రం బస్సు దిగి",
+      "narrative_purpose": "Arrive by bus as the man's route crosses hers",
+      "emotion": "apprehension",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "bus stop",
+      "framing": "wide low",
+      "lighting_palette": "blue twilight",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Arrive at a new neighborhood. bus stop; wide low framing; blue twilight lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 82.9,
+      "end_seconds": 87.88,
+      "duration_seconds": 4.98,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 14,
+      "section": "Verse 3",
+      "lyric_anchor": "కొత్త వీధిలో నడిచా",
+      "narrative_purpose": "Explore the unfamiliar street",
+      "emotion": "curiosity",
+      "characters": [
+        "woman"
+      ],
+      "environment": "new street",
+      "framing": "over shoulder",
+      "lighting_palette": "blue dusk",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Explore the unfamiliar street. new street; over shoulder framing; blue dusk lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 87.88,
+      "end_seconds": 93.03,
+      "duration_seconds": 5.15,
+      "camera_movement": "tracking behind"
+    },
+    {
+      "number": 15,
+      "section": "Verse 3",
+      "lyric_anchor": "వీధిదీపం వెలిగింది",
+      "narrative_purpose": "A warm streetlamp and familiar presence ease her fear",
+      "emotion": "relief",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "new street",
+      "framing": "low medium",
+      "lighting_palette": "amber lamp in blue dusk",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Let a streetlamp ease her fear. new street; low medium framing; amber lamp in blue dusk lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 93.03,
+      "end_seconds": 95.66,
+      "duration_seconds": 2.63,
+      "camera_movement": "tilt up"
+    },
+    {
+      "number": 16,
+      "section": "Verse 4",
+      "lyric_anchor": "ఇంకో కప్పు పెట్టాను",
+      "narrative_purpose": "He offers a second cup and she accepts a seat",
+      "emotion": "generosity",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "veranda",
+      "framing": "medium side",
+      "lighting_palette": "warm interior and dusk",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Offer another cup. veranda; medium side framing; warm interior and dusk lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 95.66,
+      "end_seconds": 98.23,
+      "duration_seconds": 2.57,
+      "camera_movement": "slow pan"
+    },
+    {
+      "number": 17,
+      "section": "Verse 4",
+      "lyric_anchor": "కాసేపు కూర్చోవచ్చు",
+      "narrative_purpose": "Show the invitation through empty space",
+      "emotion": "welcome",
+      "characters": [
+        "man"
+      ],
+      "environment": "veranda",
+      "framing": "tabletop detail",
+      "lighting_palette": "warm practical light",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Show the invitation through empty space. veranda; tabletop detail framing; warm practical light lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 98.23,
+      "end_seconds": 103.43,
+      "duration_seconds": 5.2,
+      "camera_movement": "subtle push"
+    },
+    {
+      "number": 18,
+      "section": "Chorus",
+      "lyric_anchor": "రేపటికి చిరునామా",
+      "narrative_purpose": "Keep the gate open to an unknown future",
+      "emotion": "acceptance",
+      "characters": [
+        "man"
+      ],
+      "environment": "veranda",
+      "framing": "wide frontal",
+      "lighting_palette": "amber and blue",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Keep the gate open to an unknown future. veranda; wide frontal framing; amber and blue lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 103.43,
+      "end_seconds": 108.21,
+      "duration_seconds": 4.78,
+      "camera_movement": "slow pull back"
+    },
+    {
+      "number": 19,
+      "section": "Chorus",
+      "lyric_anchor": "నడుస్తూ వెళ్తుంటే",
+      "narrative_purpose": "Walk the new street together for a moment",
+      "emotion": "confidence",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "new street",
+      "framing": "medium wide side",
+      "lighting_palette": "evening amber",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Continue on the newly known street. new street; medium wide side framing; evening amber lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 108.21,
+      "end_seconds": 113.14,
+      "duration_seconds": 4.93,
+      "camera_movement": "side tracking"
+    },
+    {
+      "number": 20,
+      "section": "Chorus",
+      "lyric_anchor": "దారులు మార్చుకున్నాం",
+      "narrative_purpose": "Accept that the route may change",
+      "emotion": "flexibility",
+      "characters": [
+        "woman"
+      ],
+      "environment": "street",
+      "framing": "single overhead map detail",
+      "lighting_palette": "streetlamp glow",
+      "image_prompt": "Single continuous photorealistic 16:9 overhead frame of the woman's hands tracing one unmarked route on a plain folded paper map under warm light; teal sleeve and cream dupatta visible; no letters, split frame, duplicated subject, captions or watermark.",
+      "start_seconds": 113.14,
+      "end_seconds": 124.04,
+      "duration_seconds": 10.9,
+      "camera_movement": "gentle overhead drift"
+    },
+    {
+      "number": 21,
+      "section": "Bridge",
+      "lyric_anchor": "కొత్త ఇల్లు దొరికాక",
+      "narrative_purpose": "Imagine sharing a future address during a quiet visit",
+      "emotion": "hope",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "new room",
+      "framing": "medium profile",
+      "lighting_palette": "quiet night lamp",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Imagine sharing a future address. new room; medium profile framing; quiet night lamp lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 124.04,
+      "end_seconds": 129.2,
+      "duration_seconds": 5.16,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 22,
+      "section": "Bridge",
+      "lyric_anchor": "మాట మాత్రం పంపు",
+      "narrative_purpose": "Prize staying in touch over knowing a fixed address",
+      "emotion": "affection",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "veranda",
+      "framing": "intimate close",
+      "lighting_palette": "warm night light",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Prize contact over a fixed address. veranda; intimate close framing; warm night light lighting. 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 129.2,
+      "end_seconds": 134.35,
+      "duration_seconds": 5.15,
+      "camera_movement": "slow push"
+    },
+    {
+      "number": 23,
+      "section": "Final Chorus",
+      "lyric_anchor": "ఈ రోజు నడిచిన దారి",
+      "narrative_purpose": "Remember the route by walking it",
+      "emotion": "assurance",
+      "characters": [
+        "woman"
+      ],
+      "environment": "new street",
+      "framing": "elevated wide",
+      "lighting_palette": "blue to gold dawn",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Remember the route by walking it. new street; elevated wide framing; blue to gold dawn lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 134.35,
+      "end_seconds": 146.62,
+      "duration_seconds": 12.27,
+      "camera_movement": "slow rise"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "instrumental motif and silence",
+      "narrative_purpose": "Leave the future open",
+      "emotion": "quiet hope",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "environment": "veranda and lane",
+      "framing": "very wide",
+      "lighting_palette": "new dawn",
+      "image_prompt": "Photorealistic contemporary Telugu dream-pop music-video still, cinematic poetic realism, 16:9 horizontal, muted teal and warm amber, natural anatomy and restrained emotion. Leave the future open. veranda and lane; very wide framing; new dawn lighting. 27-year-old Telugu woman, medium-brown skin, oval face, dark eyes, long black hair in low braid, teal cotton kurta, cream dupatta; 32-year-old Telugu man, medium-brown skin, angular oval face, short wavy black hair, neat moustache and beard, faded indigo shirt over off-white T-shirt. No readable text, captions, logos or watermarks.",
+      "start_seconds": 146.62,
+      "end_seconds": 167.92,
+      "duration_seconds": 21.3,
+      "camera_movement": "locked hold"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Leave the Group Chat",
+  "language": "English",
+  "source_audio": "output/Leave the Group Chat.wav",
+  "genre_and_atmosphere": "Sparse electronic dream pop with a hushed female voice; 94 BPM is a production target, not a measured beat. Soft rhythmic phone-like sounds give way to a near-silent bridge and ambient room-tone outro.",
+  "song_interpretation": {
+    "story": "At 1:06 a woman sees a group photo from which someone has been excluded. Her objection is ignored under a sticker and routine chatter. She waits for acknowledgement, remembers sincere good times in the same circle, saves one meaningful photograph, then chooses quiet domestic time over a final argument.",
+    "narrator": "Mara is the first-person woman. The imagery stays close to her perception; the person cropped from the shared picture is never identified.",
+    "central_emotion": "Hurt at casual exclusion, complicated by genuine affection, gradually becoming a calm boundary.",
+    "relationships": "Mara and Nina shared real friendship. Other group members remain indistinct. The song does not establish who made or sent the cropped image, or whether Nina was involved.",
+    "indirect_emotions": "The empty edge of a photograph, an unused place at a remembered table, the phone's small pool of light, and the space reclaimed around a cup express social absence and relief without tears.",
+    "cultural_context": "Contemporary urban social life is specified; no country or ethnic custom is. The apartment, clothing and gathering remain ordinary and unspecific.",
+    "emotional_arc": "Startled unease in verse one; suspended expectation in the first refrain; warm, painful recognition in verse two; a more conscious wait in the second refrain; decisive quiet in the near-silent bridge; gentle permission and open air in the final refrain and outro."
+  },
+  "central_narrative": "One evening in Mara's apartment is interrupted by a group chat. Brief memories reveal why leaving costs something. The camera and light gradually withdraw attention from the phone and give the room and balcony back to her.",
+  "characters": {
+    "Mara": {
+      "role": "narrator",
+      "reference_description": "Mara, the first-person female narrator, around 30, medium brown skin, slim build, softly angular face, dark almond eyes, straight brows, shoulder-length dark wavy hair tucked behind her left ear; loose charcoal T-shirt, faded blue jeans, small brass hoop earrings. Restrained, observant expression; no visible tears."
+    },
+    "Nina": {
+      "role": "friend in memory",
+      "reference_description": "Nina, a longtime friend only in warm memory and the saved photograph, around 30, warm olive skin, round face, short dark curly hair, small gap between front teeth; rust-colored linen shirt and dark trousers. Their friendship is affectionate and ordinary; no claim that Nina sent the cruel joke."
+    }
+  },
+  "environments": {
+    "apartment": "Mara's modest upper-floor apartment: narrow kitchen opening into a small living room, pale plaster walls, dark green sofa, low oak table, unglazed cobalt-blue ceramic mug, brushed-steel kettle on a two-burner stove, balcony door at frame right. Keep this geography consistent. No visible writing or branding.",
+    "balcony": "The same apartment's small balcony beyond the frame-right door: weathered concrete floor, waist-high black metal rail, two potted herbs, anonymous neighboring windows and a quiet urban courtyard. Never a scenic overlook.",
+    "summer_memory": "A remembered, ordinary summer gathering: a borrowed picnic table under leafy shade in a neighborhood courtyard, mismatched plain cups, late afternoon light, a few friends in casual clothes. No party spectacle or identifiable city.",
+    "birthday_memory": "A remembered birthday in Mara's same apartment before the current evening: modest homemade cake on the low oak table, small unmarked candles, friends sitting close on the dark green sofa; the same kitchen and balcony door remain in place."
+  },
+  "visual_style": "Observational indie-film photography with quiet metaphor in framing, negative space and recurring objects. Present-tense apartment images alternate with softer, handheld-feeling memories.",
+  "art_direction": "No visible app UI text. A legible group chat is unnecessary: phone glow, tiny abstract typing dots and reactions establish the digital event. Memories are physically ordinary, not dreamy fantasy.",
+  "palette_and_lighting": "Present: cool blue-violet phone spill against practical tungsten kitchen light. Memories: muted green and honey daylight, slightly softer grain. Final: natural blue-hour courtyard light and warm apartment glow, with no golden-hour spectacle.",
+  "motifs": [
+    "three unfocused points of phone light",
+    "cropped edge and empty space",
+    "blue ceramic mug",
+    "the balcony threshold",
+    "phone glow shrinking as the room expands"
+  ],
+  "narrative_structure": {
+    "beginning": "The group photo arrives and the objection vanishes in chatter",
+    "development": "Waiting and real memories make separation difficult",
+    "climax": "Mara saves a good memory and declines a goodbye performance as the kettle clicks",
+    "resolution": "She carries tea outside and lets the ordinary evening continue"
+  },
+  "continuity_method": "Use the same identity and location descriptions in each relevant prompt. Establish a visually reviewed Mara reference in the first generation and reuse it if the chosen provider supports image references. Without reference conditioning, identity can be guided but not guaranteed."
+}

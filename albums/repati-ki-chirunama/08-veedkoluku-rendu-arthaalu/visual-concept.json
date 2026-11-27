@@ -1,0 +1,51 @@
+{
+  "title": "వీడ్కోలుకు రెండు అర్థాలు",
+  "language": "Telugu",
+  "theme": "A shared apartment farewell carries a new beginning for the woman and a loss for the man; their friendship continues across homes.",
+  "central_narrative": "On moving day, two Telugu roommates pack her belongings, recognize their different feelings about the same departure, and make an ordinary promise to meet for Sunday coffee. The final image holds both homes in the same emotional world without inventing a reunion.",
+  "narrator": "Alternating female and male first-person voices, joined in the shared lines. Neither perspective is privileged.",
+  "central_emotion": "Tender ambivalence, practical care, and quiet hope.",
+  "emotion_arc": [
+    "anticipatory motion",
+    "her gratitude and readiness",
+    "his recognition of the changed room",
+    "mutual acceptance",
+    "gentle humor and a specific Sunday promise",
+    "farewell without rupture"
+  ],
+  "relationships": "Longtime adult friends and roommates. No romantic implication, parent-child relationship, or permanent severance.",
+  "cultural_context": "Contemporary Telugu urban apartment life shown through ordinary furnishings, a barred window, steel kitchen vessels, cloth shopping bag, and a balcony plant; no ornamental stereotypes.",
+  "visual_style": "Poetic naturalism, observational domestic short film, understated performance, tactile still-life images and varied physical camera distance.",
+  "palette": "Late-afternoon muted sage, warm plaster, worn terracotta and cotton blue in the old flat; clear pale morning light imagined for her new home; twilight blue and warm kitchen tungsten at the goodbye.",
+  "lighting": "One moving-day afternoon into evening. The new-home glimpse is a future-facing visual thought, not a confirmed later event.",
+  "motifs": [
+    "one brass key",
+    "white circular clock mark",
+    "small potted plant",
+    "two plain ceramic coffee cups",
+    "doorway and windows"
+  ],
+  "beginning": "The lived-in home and half-packed boxes establish a departure already underway.",
+  "development": "The two singers' points of view alternate, then come together around the shared key and practical promises.",
+  "climax": "A brief dialogue at the threshold carries the emotional weight without tears.",
+  "resolution": "She leaves; he keeps the plant and two cups; the final paired windows imply continuity and a new day.",
+  "characters": {
+    "woman": {
+      "identity": "Telugu woman about 29, medium-brown skin, oval face, dark expressive eyes, shoulder-length wavy black hair tucked behind one ear, average build",
+      "wardrobe": "muted teal cotton kurta, off-white straight trousers, simple silver stud earrings, flat tan sandals; same moving-day outfit throughout",
+      "performance": "purposeful and warmly candid, small half-smile; no theatrical crying"
+    },
+    "man": {
+      "identity": "Telugu man about 30, medium-brown skin, lean build, long oval face, dark eyes, short curly black hair, neat moustache and light stubble",
+      "wardrobe": "washed rust cotton shirt with sleeves rolled, charcoal trousers, dark sandals, plain black thread bracelet; unchanged during moving day",
+      "performance": "quietly attentive, measured gestures; subdued sadness without melodrama"
+    }
+  },
+  "environments": {
+    "old_flat": "Same modest contemporary Telugu shared apartment: sage plaster living-room wall, cream-tile floor, barred west-facing window with faded cream curtain, dark wood low table, small kitchen with steel vessels; boxes and furniture progressively diminish. A white circular clock mark remains above the low table after the wall clock is removed.",
+    "new_flat": "An unfurnished modest apartment imagined across town: pale walls, clean floor, one large east-facing window; no added resident or luxury decor.",
+    "landing": "The same narrow apartment landing with cream paint, iron stair railing and a warm wall bulb; old-flat door opens inward."
+  },
+  "continuity_rule": "Repeat identity, wardrobe and environment descriptions in prompts. If the generator offers reference conditioning, establish a two-person reference first; otherwise assess face consistency manually and make no guarantee.",
+  "image_constraints": "Exactly 24 final 16:9 landscape PNGs for 1920x1080 output, no readable text, captions, logos or watermarks."
+}

@@ -1,0 +1,459 @@
+{
+  "audio": "output/One Day Offline.wav",
+  "duration_seconds": 194.0,
+  "timing_source": "194-second WAV duration and existing LRC vocal anchors; intermediate and outro cuts are director estimates, not measured beat/transient detections",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "broken beat",
+      "narrative_purpose": "Establish the walk as a practiced route",
+      "emotion": "contained restlessness",
+      "characters": [],
+      "environment": "street",
+      "framing": "high wide through rain-specked upstairs glass",
+      "lighting_palette": "cool overcast noon",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: A modest mixed-use street continues its routines beneath damp awnings; the florist, corner shop and bakery are all geographically legible, with a lone blue-clad walker small in the frame. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Camera: high wide through rain-specked upstairs glass. Light and grade: cool overcast noon. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow downward tilt",
+      "start_seconds": 0,
+      "end_seconds": 9,
+      "duration_seconds": 9,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 2,
+      "section": "Intro",
+      "lyric_anchor": "instrumental lead-in",
+      "narrative_purpose": "Introduce the private rhythm of checking",
+      "emotion": "automatic preoccupation",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "florist",
+      "framing": "intimate waist-level tracking detail",
+      "lighting_palette": "cool daylight, faint flower color",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The narrator walks past flower buckets, one hand already near the phone in his pocket while the other holds his tote strap; flowers and people pass in soft peripheral blur. Environment continuity: The florist on the same neighborhood street, with buckets of seasonal flowers under a plain canvas awning; wet pavement and the corner shop visible farther down the block. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: intimate waist-level tracking detail. Light and grade: cool daylight, faint flower color. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "gentle side tracking",
+      "start_seconds": 9,
+      "end_seconds": 18,
+      "duration_seconds": 9,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "My phone died by the florist / With a map still on the screen",
+      "narrative_purpose": "Make the interruption concrete",
+      "emotion": "momentary inconvenience",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "florist",
+      "framing": "over-shoulder close-up with face edge visible",
+      "lighting_palette": "flat daylight and muted petals",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: He holds a phone whose map is only an unrecognizable blur before the screen goes black; flower buckets and the shop down the block anchor the location. No readable interface. Environment continuity: The florist on the same neighborhood street, with buckets of seasonal flowers under a plain canvas awning; wet pavement and the corner shop visible farther down the block. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: over-shoulder close-up with face edge visible. Light and grade: flat daylight and muted petals. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "small push toward black screen",
+      "start_seconds": 18,
+      "end_seconds": 25,
+      "duration_seconds": 7,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "I knew the way back home / But checked the road out of habit",
+      "narrative_purpose": "Show familiarity and reflex together",
+      "emotion": "self-aware uncertainty",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "street",
+      "framing": "long frontal street view",
+      "lighting_palette": "cool gray with distant tungsten",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: At a familiar fork in the same block, his feet already follow the right route while his gaze drops to the inert phone; homeward street geometry leads beyond him. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: long frontal street view. Light and grade: cool gray with distant tungsten. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow lateral drift",
+      "start_seconds": 25,
+      "end_seconds": 33.66,
+      "duration_seconds": 8.66,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "I reached for it at noon / I reached for it again",
+      "narrative_purpose": "Repeat the gesture without repeating a composition",
+      "emotion": "mild embarrassment",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "street",
+      "framing": "tight profile reflection in dark shop glass",
+      "lighting_palette": "overcast blue reflected against interior amber",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: His hand reaches toward an empty-feeling pocket; a second reflection of the same gesture appears in the shop window while actual street life stays beyond the glass. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: tight profile reflection in dark shop glass. Light and grade: overcast blue reflected against interior amber. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "locked hold",
+      "start_seconds": 33.66,
+      "end_seconds": 39.9,
+      "duration_seconds": 6.24,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 6,
+      "section": "Verse 1",
+      "lyric_anchor": "Then I heard a little radio / Playing from the corner shop",
+      "narrative_purpose": "Transfer attention from screen to sound",
+      "emotion": "first curiosity",
+      "characters": [
+        "narrator",
+        "counter_woman"
+      ],
+      "environment": "shop",
+      "framing": "low close-up on radio with deep background",
+      "lighting_palette": "warm interior against cool doorway",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: An old cream tabletop radio sits on the counter; in the open doorway the narrator turns his head toward it, while the counter woman works quietly behind. No readable dial marks. Environment continuity: The same narrow corner shop on the neighborhood street: worn green-painted doorframe, small wooden counter, old cream tabletop radio, shelves of ordinary goods; bakery is next door. No readable packaging or signs. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. The same corner-shop counter woman, about 55, medium-brown skin, silver-streaked dark hair in a low braid, olive cardigan and plain tan apron. Camera: low close-up on radio with deep background. Light and grade: warm interior against cool doorway. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "rack focus radio to listener",
+      "start_seconds": 39.9,
+      "end_seconds": 48.72,
+      "duration_seconds": 8.82,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 7,
+      "section": "Refrain 1",
+      "lyric_anchor": "The day went on",
+      "narrative_purpose": "Widen into the uninterrupted neighborhood",
+      "emotion": "light release",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "street",
+      "framing": "wide at pedestrian height",
+      "lighting_palette": "soft cool daylight with small amber pockets",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The street moves around the paused narrator: ordinary customers pass between the florist, shop and bakery; he lets them pass and listens. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: wide at pedestrian height. Light and grade: soft cool daylight with small amber pockets. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "measured dolly backward",
+      "start_seconds": 48.72,
+      "end_seconds": 53.76,
+      "duration_seconds": 5.04,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 8,
+      "section": "Refrain 1",
+      "lyric_anchor": "The baker burnt the toast / And laughed before I could",
+      "narrative_purpose": "Give the first human comic beat",
+      "emotion": "surprised amusement",
+      "characters": [
+        "baker",
+        "narrator"
+      ],
+      "environment": "bakery",
+      "framing": "medium interior seen through fogged glass",
+      "lighting_palette": "practical bakery gold",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: A single overdone slice of toast lies by the toaster; the flour-dusted baker laughs at his own mistake, with the narrator at the doorway sharing the moment in a restrained half-smile. No smoke spectacle. Environment continuity: The bakery next to the corner shop: fogged front glass, warm work lights, a steel toaster and flour-marked counter. No readable signage. Character continuity: The same baker, a stocky man in his late 50s with warm brown skin, close-cropped salt-and-pepper hair, a neat moustache, flour-dusted cream apron over a rust-colored shirt. The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: medium interior seen through fogged glass. Light and grade: practical bakery gold. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "gentle push through glass",
+      "start_seconds": 53.76,
+      "end_seconds": 61.28,
+      "duration_seconds": 7.52,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 9,
+      "section": "Refrain 1",
+      "lyric_anchor": "Without a little light / I'd walked this road for years",
+      "narrative_purpose": "Reframe a known route as newly textured",
+      "emotion": "recognition",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "street",
+      "framing": "rear wide with strong foreground texture",
+      "lighting_palette": "late-afternoon gray, warm shop glows",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The narrator continues along the same block without looking at the phone; puddle reflections, a bicycle wheel and the radio shop doorway now hold equal visual weight. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: rear wide with strong foreground texture. Light and grade: late-afternoon gray, warm shop glows. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "unhurried follow",
+      "start_seconds": 61.28,
+      "end_seconds": 73.99,
+      "duration_seconds": 12.71,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 10,
+      "section": "Verse 2",
+      "lyric_anchor": "The woman at the counter / Knew the old song word for word",
+      "narrative_purpose": "Reveal another person carrying the melody",
+      "emotion": "shared ease",
+      "characters": [
+        "counter_woman"
+      ],
+      "environment": "shop",
+      "framing": "close three-quarter portrait behind counter",
+      "lighting_palette": "soft amber on face, green doorframe",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The counter woman mouths along to the radio while arranging ordinary goods; her pleasure is private and matter-of-fact, with the old radio visible behind her. Environment continuity: The same narrow corner shop on the neighborhood street: worn green-painted doorframe, small wooden counter, old cream tabletop radio, shelves of ordinary goods; bakery is next door. No readable packaging or signs. Character continuity: The same corner-shop counter woman, about 55, medium-brown skin, silver-streaked dark hair in a low braid, olive cardigan and plain tan apron. Camera: close three-quarter portrait behind counter. Light and grade: soft amber on face, green doorframe. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "subtle handheld sway",
+      "start_seconds": 73.99,
+      "end_seconds": 80.14,
+      "duration_seconds": 6.15,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "A kid in a yellow raincoat / Kept conducting at the curb",
+      "narrative_purpose": "Give the music an unplanned street conductor",
+      "emotion": "playful wonder",
+      "characters": [
+        "child",
+        "narrator"
+      ],
+      "environment": "crossing",
+      "framing": "low wide from across the curb",
+      "lighting_palette": "yellow against damp teal street",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The child in a yellow raincoat casually marks the radio rhythm with one hand while waiting safely on the curb; the narrator notices from several steps back. No theatrical performance. Environment continuity: The striped crossing on the same block, with the corner shop and bakery receding behind it; wet asphalt and modest apartment windows. Character continuity: The same child, about eight, short dark hair, bright mustard-yellow raincoat and navy rain boots; shown at a respectful observational distance. The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: low wide from across the curb. Light and grade: yellow against damp teal street. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "small pan with conducting hand",
+      "start_seconds": 80.14,
+      "end_seconds": 88.93,
+      "duration_seconds": 8.79,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "I waited for the crossing / Without counting down the time / A stranger asked the hour / I had to look at the sky",
+      "narrative_purpose": "Let patience replace the countdown",
+      "emotion": "open, slightly comic awareness",
+      "characters": [
+        "narrator",
+        "stranger"
+      ],
+      "environment": "crossing",
+      "framing": "side-on medium two-shot with ample street",
+      "lighting_palette": "cool evening approach",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: At the crossing, a passerby asks the narrator something; he glances up toward the changing sky rather than at a device. The crossing signal remains out of frame; no readable clock or sign. Environment continuity: The striped crossing on the same block, with the corner shop and bakery receding behind it; wet asphalt and modest apartment windows. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. An unremarkable passerby in a dark green coat, glimpsed once without implying a relationship. Camera: side-on medium two-shot with ample street. Light and grade: cool evening approach. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow tilt from hands to sky",
+      "start_seconds": 88.93,
+      "end_seconds": 101.51,
+      "duration_seconds": 12.58,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 13,
+      "section": "Refrain 2",
+      "lyric_anchor": "The day went on / The baker burnt the toast",
+      "narrative_purpose": "Revisit the shared joke as a memory trace",
+      "emotion": "warm recognition",
+      "characters": [
+        "baker"
+      ],
+      "environment": "bakery",
+      "framing": "still-life close-up from counter level",
+      "lighting_palette": "bakery amber deepening",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: A charred toast corner, crumbs and the baker's flour-marked hand clearing the counter; a hint of his smile sits soft beyond focus. A changed viewpoint makes this a remembered detail, not a replay. Environment continuity: The bakery next to the corner shop: fogged front glass, warm work lights, a steel toaster and flour-marked counter. No readable signage. Character continuity: The same baker, a stocky man in his late 50s with warm brown skin, close-cropped salt-and-pepper hair, a neat moustache, flour-dusted cream apron over a rust-colored shirt. Camera: still-life close-up from counter level. Light and grade: bakery amber deepening. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow micro push",
+      "start_seconds": 101.51,
+      "end_seconds": 108,
+      "duration_seconds": 6.49,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 14,
+      "section": "Refrain 2",
+      "lyric_anchor": "And laughed before I could",
+      "narrative_purpose": "Let the narrator answer that laugh",
+      "emotion": "unforced joy",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "street",
+      "framing": "medium side profile with bakery behind",
+      "lighting_palette": "amber spill into blue dusk",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: Outside the bakery, the narrator smiles to himself while walking, not posing for camera; the bakery window recedes behind him. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: medium side profile with bakery behind. Light and grade: amber spill into blue dusk. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "tracking parallel",
+      "start_seconds": 108,
+      "end_seconds": 114,
+      "duration_seconds": 6,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 15,
+      "section": "Refrain 2",
+      "lyric_anchor": "Without a little light / I'd walked this road for years",
+      "narrative_purpose": "Make the familiar place quietly strange",
+      "emotion": "attentive calm",
+      "characters": [],
+      "environment": "street",
+      "framing": "architectural wide from inside shop doorway",
+      "lighting_palette": "blue dusk and interior green-amber",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The same florist, crossing, shop and bakery line up across a wet street, now heard and observed through small gestures of passersby; the narrator is a tiny figure heading home. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Camera: architectural wide from inside shop doorway. Light and grade: blue dusk and interior green-amber. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "locked frame with passing foreground",
+      "start_seconds": 114,
+      "end_seconds": 120,
+      "duration_seconds": 6,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 16,
+      "section": "Refrain 2",
+      "lyric_anchor": "And never heard it like tonight",
+      "narrative_purpose": "Hold a listening portrait before home",
+      "emotion": "full attention",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "street",
+      "framing": "intimate rear three-quarter close-up",
+      "lighting_palette": "dusk teal and practical street lamps",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: At the edge of the block, the narrator pauses with the phone resting inert in his loose hand; he faces back toward the shop radio's direction, relaxed shoulders and no grand epiphany. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: intimate rear three-quarter close-up. Light and grade: dusk teal and practical street lamps. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow orbit a few degrees",
+      "start_seconds": 120,
+      "end_seconds": 129.14,
+      "duration_seconds": 9.14,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 17,
+      "section": "Bridge",
+      "lyric_anchor": "When I got home the charger / Was exactly where I'd left it",
+      "narrative_purpose": "Present the ordinary choice",
+      "emotion": "quiet pause",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "high-angle tabletop view",
+      "lighting_palette": "single subdued apartment lamp",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: A black charging cable waits exactly where it usually sits on the small wooden table; the narrator has just entered and sets his tote on the chair. No dramatic symbolism or written labels. Environment continuity: The narrator's compact second-floor apartment: small wooden table by a window with narrow cream blinds, a single black charging cable, simple chair, muted walls and a view onto the same street. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: high-angle tabletop view. Light and grade: single subdued apartment lamp. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow downward settle",
+      "start_seconds": 129.14,
+      "end_seconds": 136.07,
+      "duration_seconds": 6.93,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 18,
+      "section": "Bridge",
+      "lyric_anchor": "I plugged the cable in / Then let the phone sit on the table",
+      "narrative_purpose": "Show action without compulsive follow-through",
+      "emotion": "deliberate ease",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "close side view across table toward window",
+      "lighting_palette": "soft interior tungsten, deep blue outside",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: His hand plugs in the phone, then leaves it face down on the table; the blinds and a thin seam of street light hold the background. Natural hands and cable anatomy. Environment continuity: The narrator's compact second-floor apartment: small wooden table by a window with narrow cream blinds, a single black charging cable, simple chair, muted walls and a view onto the same street. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: close side view across table toward window. Light and grade: soft interior tungsten, deep blue outside. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "pull focus hand to blinds",
+      "start_seconds": 136.07,
+      "end_seconds": 144.23,
+      "duration_seconds": 8.16,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 19,
+      "section": "Final Refrain",
+      "lyric_anchor": "The day went on / The shop had closed its shutters",
+      "narrative_purpose": "Show the neighborhood after its music stops",
+      "emotion": "gentle absence",
+      "characters": [],
+      "environment": "street",
+      "framing": "street-level wide at night",
+      "lighting_palette": "cool blue-black, isolated amber windows",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The same corner shop has its plain metal shutter down; the bakery and florist are dark, and damp pavement retains the day's reflections. No legible signage or graffiti. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Camera: street-level wide at night. Light and grade: cool blue-black, isolated amber windows. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow forward glide",
+      "start_seconds": 144.23,
+      "end_seconds": 151.52,
+      "duration_seconds": 7.29,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 20,
+      "section": "Final Refrain",
+      "lyric_anchor": "But the song was in my head / The day went on / And so did I",
+      "narrative_purpose": "Carry the melody home internally",
+      "emotion": "quiet continuity",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "medium portrait in window reflection",
+      "lighting_palette": "subdued lamp and reflected street points",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: Inside the apartment, the narrator almost unconsciously taps two fingers on the window frame to the remembered tune; the phone stays on the table behind him. Environment continuity: The narrator's compact second-floor apartment: small wooden table by a window with narrow cream blinds, a single black charging cable, simple chair, muted walls and a view onto the same street. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: medium portrait in window reflection. Light and grade: subdued lamp and reflected street points. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "barely perceptible side slide",
+      "start_seconds": 151.52,
+      "end_seconds": 159.34,
+      "duration_seconds": 7.82,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 21,
+      "section": "Final Refrain",
+      "lyric_anchor": "I left the screen beside me",
+      "narrative_purpose": "Make the phone peripheral",
+      "emotion": "settled choice",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "low table detail with narrator beyond",
+      "lighting_palette": "warm dim table, cool window seam",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The charging phone lies face down and out of focus in the near foreground; beyond it the narrator stands at the cream blinds, hand nearing the cord. Environment continuity: The narrator's compact second-floor apartment: small wooden table by a window with narrow cream blinds, a single black charging cable, simple chair, muted walls and a view onto the same street. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: low table detail with narrator beyond. Light and grade: warm dim table, cool window seam. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "rack focus table to figure",
+      "start_seconds": 159.34,
+      "end_seconds": 163.73,
+      "duration_seconds": 4.39,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 22,
+      "section": "Final Refrain to outro",
+      "lyric_anchor": "And opened up the blinds",
+      "narrative_purpose": "Resolve the window motif through a physical action",
+      "emotion": "release",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "rear medium-wide facing window",
+      "lighting_palette": "street lights entering a dim room",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: From behind, the narrator opens the narrow cream blinds; the same block appears below, ordinary apartment windows and wet street, as light spreads across the wall. Phone stays unseen on the table. Environment continuity: The narrator's compact second-floor apartment: small wooden table by a window with narrow cream blinds, a single black charging cable, simple chair, muted walls and a view onto the same street. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: rear medium-wide facing window. Light and grade: street lights entering a dim room. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "slow push toward opening",
+      "start_seconds": 163.73,
+      "end_seconds": 174,
+      "duration_seconds": 10.27,
+      "timing_note": "LRC vocal anchor; cut position refined by director"
+    },
+    {
+      "number": 23,
+      "section": "Outro",
+      "lyric_anchor": "radio fragment",
+      "narrative_purpose": "Let the exterior echo the small melody",
+      "emotion": "afterglow",
+      "characters": [],
+      "environment": "street",
+      "framing": "high wide from apartment window",
+      "lighting_palette": "night teal with warm household rectangles",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: From the now-open apartment window, the same shop shutter, florist awning, bakery and crossing sit in one quiet geography; a late pedestrian crosses naturally. No spectacle. Environment continuity: One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage. Camera: high wide from apartment window. Light and grade: night teal with warm household rectangles. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "nearly still hold",
+      "start_seconds": 174,
+      "end_seconds": 183,
+      "duration_seconds": 9,
+      "timing_note": "director estimate between LRC anchors"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "radio fragment fades",
+      "narrative_purpose": "Finish on ongoing life and open attention",
+      "emotion": "peaceful continuation",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "home",
+      "framing": "wide from the room's back corner",
+      "lighting_palette": "low tungsten and soft street spill",
+      "image_prompt": "Use case: photorealistic-natural. Asset: one 16:9 film still for a 1920x1080 music video. Scene: The narrator sits beside the open blinds, looking out at the same street rather than toward camera; the plugged-in phone rests small and face down on the wooden table. Room and city share the last frame. Environment continuity: The narrator's compact second-floor apartment: small wooden table by a window with narrow cream blinds, a single black charging cable, simple chair, muted walls and a view onto the same street. Character continuity: The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression. Camera: wide from the room's back corner. Light and grade: low tungsten and soft street spill. Observational indie-film photography, tactile 35 mm style grain, credible human anatomy, lived-in surfaces, restrained expressions and compositional depth. One coherent single frame; no collage, readable text or numbers, captions, subtitles, logos, watermarks, generic sunset or theatrical melodrama.",
+      "camera_movement": "very slow pull back",
+      "start_seconds": 183,
+      "end_seconds": 194,
+      "duration_seconds": 11,
+      "timing_note": "director estimate between LRC anchors"
+    }
+  ]
+}

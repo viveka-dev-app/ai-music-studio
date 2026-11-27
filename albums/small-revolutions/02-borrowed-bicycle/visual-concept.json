@@ -1,0 +1,53 @@
+{
+  "title": "Borrowed Bicycle",
+  "language": "English",
+  "theme": "Learning to be a beginner at thirty-five",
+  "song_interpretation": {
+    "story": "A man admits to his young niece that he never learned to ride. On an empty lane behind a market she steadies her too-small bicycle, quietly lets go, and makes him try again after a wobble. He discovers that being seen trying is less frightening than trusting his own balance.",
+    "narrator": "First-person adult male, embodied by Eli; the niece is his guide, not a romantic interest.",
+    "central_emotion": "Self-consciousness becoming earned, playful confidence.",
+    "relationships": "The niece leads with affectionate candor and practical courage. The bakery bystander is a tiny comic pressure, never a bully.",
+    "implied_emotions": "The too-low saddle makes his discomfort visible; a foot hovering over the asphalt shows fear; the widening space between her hand and the saddle reveals trust.",
+    "structure": "Bell and guitar intro; shy setup in verse one; repeated plea in first chorus, followed by a surprised release; comic setback and the niece’s scraped knees in verse two; second chorus tests the same action; the drum-light bridge turns inward; brighter final chorus changes the plea to permission; bell-and-bass outro lets the ride continue.",
+    "cultural_context": "English lyrics name a market, bakery, dustbin and shopfronts but no country. Use an ordinary unnamed lived-in neighborhood and avoid assigning a specific national identity or decorative stereotypes."
+  },
+  "central_narrative": "One afternoon, one borrowed bicycle, and a short stretch of road become an initiation into adult vulnerability.",
+  "visual_style": "Warm observational indie-film realism with small comic beats and tactile object close-ups; motion is suggested by framing and background, not exaggerated blur.",
+  "art_direction": "An unglamorous but inviting market service lane; bike remains slightly too small. No picturesque tourist landmarks, no stylized fantasy.",
+  "lighting": "Late-afternoon natural daylight gradually warms; the bridge is briefly softer and quieter; final riding sequence opens into clear, brighter light.",
+  "palette": "Faded sage, sky blue bicycle, mustard shirt, ochre bakery awning, weathered cream walls, restrained warm amber highlights.",
+  "motifs": [
+    "the low saddle",
+    "silver bell",
+    "Eli’s hovering foot",
+    "Mina’s hand leaving the saddle",
+    "the corner as a modest horizon",
+    "paired shadows becoming separate"
+  ],
+  "characters": {
+    "Eli": {
+      "description": "Eli, a 35-year-old man with medium-brown skin, an oval face, dark eyes, short slightly wavy black hair, a close-trimmed beard, average build; faded sage-green short-sleeved shirt, dark indigo trousers, worn tan shoes, simple black wristwatch throughout the same afternoon",
+      "continuity": "Same shirt, trousers, shoes, watch, hair and beard all afternoon; progress shown through posture, not costume change."
+    },
+    "Mina": {
+      "description": "Mina, his 11-year-old niece with medium-brown skin, a round face, lively dark eyes, black hair in one low braid, slim build; mustard-yellow cotton T-shirt, navy shorts, scuffed white sneakers, small old scrapes on both knees; energetic and matter-of-fact, never posed as an adult",
+      "continuity": "Same braid and clothes; pre-existing small knee scrapes, never a fresh dramatic injury."
+    },
+    "bakery_man": {
+      "description": "Middle-aged bakery worker with short graying hair and pale apron; a minor background presence.",
+      "continuity": "Only outside or just inside the same bakery corner."
+    }
+  },
+  "objects": {
+    "bicycle": "small well-used sky-blue step-through bicycle, visibly low saddle for Eli, cream grips, black tires, silver bell on the right handlebar, no basket, no logos"
+  },
+  "environments": {
+    "practice_lane": "one continuous quiet lane behind an ordinary neighborhood market after four in the afternoon: patched asphalt, low plaster market wall on the left, closed produce shutters, a single green metal dustbin, bakery at the far corner with an ochre awning, no legible signs",
+    "bakery_corner": "same corner bakery with ochre awning, broad window, flour-dusted counter and a man in a pale apron; its position at the far end of the practice lane stays fixed",
+    "market_exit": "Same lane opening onto a slightly wider row of modest shopfronts beyond the bakery corner; no readable signs."
+  },
+  "beginning": "The niece brings the bike into an empty lane; he has to admit his secret.",
+  "development": "She coaches him through a first unsupported glide, a wobble, embarrassment, and a second attempt.",
+  "climax": "At the brighter final chorus, he asks her to let go and rounds the corner under his own power.",
+  "resolution": "A quiet, unshowy ride continues while she keeps pace on foot; the bell and empty lane linger."
+}

@@ -1,0 +1,398 @@
+{
+    "checked_at_utc":  "2026-11-21T15:53:51.417901+00:00",
+    "method":  "Pillow file, dimensions, aspect and storyboard checks; contact-sheet visual review is separate",
+    "scene_count":  24,
+    "technical_pass_count":  24,
+    "scenes":  [
+                   {
+                       "scene":  1,
+                       "file":  "images/scene-01.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3267216,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  2,
+                       "file":  "images/scene-02.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2920671,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review",
+                       "correction":  "Removed bus outside its narrative timing; reviewed replacement"
+                   },
+                   {
+                       "scene":  3,
+                       "file":  "images/scene-03.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3316584,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  4,
+                       "file":  "images/scene-04.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3265004,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  5,
+                       "file":  "images/scene-05.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2849200,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review",
+                       "correction":  "Restored recurring child drummer outfit and bare-hand bucket playing; reviewed replacement"
+                   },
+                   {
+                       "scene":  6,
+                       "file":  "images/scene-06.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3079249,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  7,
+                       "file":  "images/scene-07.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3329486,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review",
+                       "correction":  "Removed bus outside its narrative timing; reviewed replacement"
+                   },
+                   {
+                       "scene":  8,
+                       "file":  "images/scene-08.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2914220,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review",
+                       "correction":  "Removed bus outside its narrative timing; reviewed replacement"
+                   },
+                   {
+                       "scene":  9,
+                       "file":  "images/scene-09.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3075217,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review",
+                       "correction":  "Removed bus outside its narrative timing; reviewed replacement"
+                   },
+                   {
+                       "scene":  10,
+                       "file":  "images/scene-10.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3240725,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  11,
+                       "file":  "images/scene-11.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3399268,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  12,
+                       "file":  "images/scene-12.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3175195,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  13,
+                       "file":  "images/scene-13.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3323642,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  14,
+                       "file":  "images/scene-14.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3166549,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  15,
+                       "file":  "images/scene-15.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3315067,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  16,
+                       "file":  "images/scene-16.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3101811,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  17,
+                       "file":  "images/scene-17.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  2904729,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  18,
+                       "file":  "images/scene-18.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3177439,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  19,
+                       "file":  "images/scene-19.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3472749,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  20,
+                       "file":  "images/scene-20.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3492324,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  21,
+                       "file":  "images/scene-21.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3188863,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review",
+                       "correction":  "Removed bus outside its narrative timing; reviewed replacement"
+                   },
+                   {
+                       "scene":  22,
+                       "file":  "images/scene-22.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3105406,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  23,
+                       "file":  "images/scene-23.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3235391,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   },
+                   {
+                       "scene":  24,
+                       "file":  "images/scene-24.png",
+                       "issues":  [
+
+                                  ],
+                       "dimensions":  [
+                                          1920,
+                                          1080
+                                      ],
+                       "aspect_ratio":  1.77778,
+                       "bytes":  3350345,
+                       "technical_status":  "pass",
+                       "visual_status":  "passed_manual_contact_sheet_review"
+                   }
+               ],
+    "visual_review":  {
+                          "reviewed_at_utc":  "2026-11-21T15:54:05.9978463Z",
+                          "scene_count":  24,
+                          "passed_count":  24,
+                          "corrected_scenes":  [
+                                                   2,
+                                                   5,
+                                                   7,
+                                                   8,
+                                                   9,
+                                                   21
+                                               ],
+                          "criteria":  [
+                                           "lyric and emotional fit",
+                                           "character and location continuity",
+                                           "anatomy and visible rendering artifacts",
+                                           "composition and repetition",
+                                           "unwanted readable text or watermark"
+                                       ],
+                          "limitations":  [
+                                              "Exact face identity cannot be guaranteed without persistent model reference conditioning",
+                                              "Fine details are less certain in contact-sheet review than in full-resolution inspection"
+                                          ]
+                      }
+}

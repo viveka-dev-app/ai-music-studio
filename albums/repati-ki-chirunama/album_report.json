@@ -1,0 +1,101 @@
+{
+  "album": "రేపటికి చిరునామా",
+  "started_at": null,
+  "songs": [
+    {
+      "id": "01",
+      "title": "వీధిదీపం వెలిగేలోపు",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "02",
+      "title": "మిగిలిన చిల్లర",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "03",
+      "title": "ఫోటో వెనక తేదీ",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "04",
+      "title": "డిసెంబరు దాకా",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "05",
+      "title": "డ్రాఫ్ట్‌లో మిగిలింది",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "06",
+      "title": "కుర్చీని తీసేయొద్దు",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "07",
+      "title": "టెర్రస్ మీద రెండో ఆకాశం",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "08",
+      "title": "వీడ్కోలుకు రెండు అర్థాలు",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "09",
+      "title": "వంటింటి బల్బు",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "10",
+      "title": "పక్క సీటు",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "11",
+      "title": "అప్పుగా ఇచ్చిన గొడుగు",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "12",
+      "title": "కిటికీలన్నీ తెరిచి",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "13",
+      "title": "సూట్‌కేసులో చోటు",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "14",
+      "title": "మళ్లీ మొదటిసారి",
+      "state": "pending",
+      "outputs": []
+    },
+    {
+      "id": "15",
+      "title": "రేపటికి చిరునామా",
+      "state": "pending",
+      "outputs": []
+    }
+  ],
+  "completed_at": null,
+  "summary": {
+    "pending": 15,
+    "completed": 0
+  }
+}

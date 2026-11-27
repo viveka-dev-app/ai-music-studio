@@ -1,0 +1,148 @@
+{
+  "status": "complete",
+  "audio": "output/Borrowed Bicycle.wav",
+  "audio_duration_seconds": 158.0,
+  "audio_selection_status": "approved",
+  "provider": "OpenAI built-in image generation tool",
+  "model": "not exposed by built-in tool",
+  "parameters": {
+    "requested_aspect_ratio": "16:9",
+    "delivery_size": [
+      1920,
+      1080
+    ],
+    "transparent_background": false,
+    "prompt_source": "storyboard.json image_prompt",
+    "reference_conditioning": "scene-13.png used for scenes 14-21 and 23-24; scene-01.png used for replacement scene 22",
+    "postprocessing": "aspect-preserving crop and Lanczos resize to 1920x1080"
+  },
+  "generation_attempts": null,
+  "generated_images": 24,
+  "approved_images": 24,
+  "cost_usd": null,
+  "cost_note": "Built-in image generation does not expose billing.",
+  "scenes": {
+    "1": {
+      "file": "images/scene-01.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "2": {
+      "file": "images/scene-02.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "3": {
+      "file": "images/scene-03.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "4": {
+      "file": "images/scene-04.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "5": {
+      "file": "images/scene-05.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "6": {
+      "file": "images/scene-06.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "7": {
+      "file": "images/scene-07.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "8": {
+      "file": "images/scene-08.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "9": {
+      "file": "images/scene-09.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "10": {
+      "file": "images/scene-10.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "11": {
+      "file": "images/scene-11.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "12": {
+      "file": "images/scene-12.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "13": {
+      "file": "images/scene-13.png",
+      "status": "approved",
+      "attempts": null
+    },
+    "14": {
+      "file": "images/scene-14.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "15": {
+      "file": "images/scene-15.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "16": {
+      "file": "images/scene-16.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "17": {
+      "file": "images/scene-17.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "18": {
+      "file": "images/scene-18.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "19": {
+      "file": "images/scene-19.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "20": {
+      "file": "images/scene-20.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "21": {
+      "file": "images/scene-21.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "22": {
+      "file": "images/scene-22.png",
+      "status": "approved",
+      "attempts": 2
+    },
+    "23": {
+      "file": "images/scene-23.png",
+      "status": "approved",
+      "attempts": 1
+    },
+    "24": {
+      "file": "images/scene-24.png",
+      "status": "approved",
+      "attempts": 1
+    }
+  },
+  "service_error": null,
+  "provenance_note": "Scenes 01-13 pre-existed this run; their original generation attempts and model parameters are not documented. Scenes 14-24 generated with the built-in image tool in this run; scene 22 was regenerated once."
+}

@@ -1,0 +1,27 @@
+{
+  "number": 6,
+  "title": "Half of the Speech",
+  "language": "en",
+  "vocal": "Female",
+  "bpm_target": 82,
+  "key_suggestion": "C major / A minor color",
+  "genre": "Chamber pop / indie soul",
+  "suno": {
+    "variant_a": "style_a.txt",
+    "variant_b": "style_b.txt",
+    "candidate_slots": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "selected_candidate": null,
+    "selected_suno_id": null,
+    "downloaded_master": null
+  },
+  "production_status": "video_rendered_review_pending",
+  "youtube": {
+    "selected": true,
+    "published": false
+  }
+}

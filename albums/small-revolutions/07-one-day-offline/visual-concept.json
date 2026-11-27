@@ -1,0 +1,65 @@
+﻿{
+    "song":  "One Day Offline",
+    "language":  "English",
+    "source_audio":  "output/One Day Offline.wav",
+    "source_audio_status":  "single available WAV; user confirmed every song is approved",
+    "duration_seconds":  194.0,
+    "theme":  "Habit loosens its grip; the familiar neighborhood becomes audible again.",
+    "central_narrative":  "A man walks home after his phone dies beside a florist. Repeated reflexes to check it give way to the shop radio, the baker\u0027s laugh, a woman singing along and a child conducting at the curb. At home, he charges the phone but chooses the open blinds and the street beyond them.",
+    "narrator":  "The male first-person walker. The film stays near his changing attention, without implying he has had a life-changing revelation or condemning technology.",
+    "central_emotion":  "Wry disorientation becoming curiosity, then quiet ease.",
+    "indirect_emotions":  {
+                              "repeated_reach":  "mild dependence and embarrassment",
+                              "burnt_toast":  "permission for an imperfect ordinary day",
+                              "charger":  "freedom to choose where attention goes"
+                          },
+    "relationships":  "The baker, counter woman, child and stranger are incidental neighbors, not family or romantic interests. Their small acts briefly share the narrator\u0027s walk.",
+    "emotion_arc":  [
+                        "noisy habitual attention",
+                        "small interruption",
+                        "amused listening",
+                        "shared street rhythm",
+                        "deliberate quiet at home"
+                    ],
+    "structure":  {
+                      "intro":  "broken beat and unsettled city details",
+                      "verse_1":  "phone loss and repeated checking",
+                      "refrain_1":  "baker\u0027s laugh opens the frame",
+                      "verse_2":  "other people become vivid",
+                      "refrain_2":  "the same block is heard differently",
+                      "bridge":  "charger provides a small choice",
+                      "final_refrain":  "the melody persists after the shop shuts",
+                      "outro":  "the street remains visible through open blinds"
+                  },
+    "visual_style":  "Observational indie cinema with trip-hop rhythm: tactile 35 mm style grain, natural skin and weathered surfaces, occasional shallow focus, off-center compositions and patient environmental frames. A radio-led sound perspective is suggested visually through listening and shared rhythm, never literal sound waves.",
+    "art_direction":  "Ordinary contemporary street and apartment, imperfect flowers, fogged bakery glass, wet road and practical clutter. Clothes remain unchanged across the one-day story.",
+    "palette_and_lighting":  "Noon begins with cool concrete blue and green under overcast light. Bakery tungsten and the yellow raincoat introduce small warm notes. Evening grows deep teal and amber; the apartment remains subdued, with street light entering after the blinds open. No generic sunset.",
+    "motifs":  [
+                   "hand reaching toward an unavailable phone",
+                   "old radio as a shared pulse",
+                   "glass and windows changing from reflective barriers to openings",
+                   "yellow raincoat as a fleeting rhythmic accent",
+                   "the same street heard and seen twice"
+               ],
+    "characters":  {
+                       "narrator":  "The same first-person narrator, a man around 32 with medium-brown skin, a lean face, short slightly curly black hair, a small scar through his left eyebrow and light stubble; faded slate-blue overshirt over an off-white T-shirt, charcoal trousers, worn brown shoes, olive canvas tote on his right shoulder. Natural, restrained expression.",
+                       "baker":  "The same baker, a stocky man in his late 50s with warm brown skin, close-cropped salt-and-pepper hair, a neat moustache, flour-dusted cream apron over a rust-colored shirt.",
+                       "counter_woman":  "The same corner-shop counter woman, about 55, medium-brown skin, silver-streaked dark hair in a low braid, olive cardigan and plain tan apron.",
+                       "child":  "The same child, about eight, short dark hair, bright mustard-yellow raincoat and navy rain boots; shown at a respectful observational distance.",
+                       "stranger":  "An unremarkable passerby in a dark green coat, glimpsed once without implying a relationship."
+                   },
+    "environments":  {
+                         "street":  "One compact, lived-in mixed-use neighborhood street: florist at one end, a narrow corner shop with an old tabletop radio, a small bakery next door, rain-dark pavement, a striped pedestrian crossing and low apartment windows. No legible signage.",
+                         "florist":  "The florist on the same neighborhood street, with buckets of seasonal flowers under a plain canvas awning; wet pavement and the corner shop visible farther down the block.",
+                         "shop":  "The same narrow corner shop on the neighborhood street: worn green-painted doorframe, small wooden counter, old cream tabletop radio, shelves of ordinary goods; bakery is next door. No readable packaging or signs.",
+                         "bakery":  "The bakery next to the corner shop: fogged front glass, warm work lights, a steel toaster and flour-marked counter. No readable signage.",
+                         "crossing":  "The striped crossing on the same block, with the corner shop and bakery receding behind it; wet asphalt and modest apartment windows.",
+                         "home":  "The narrator\u0027s compact second-floor apartment: small wooden table by a window with narrow cream blinds, a single black charging cable, simple chair, muted walls and a view onto the same street."
+                     },
+    "beginning":  "A habitual, distracted walk and a dead screen.",
+    "development":  "The radio and accidental bakery humor draw his gaze outward; an ordinary ensemble briefly forms around the song.",
+    "climax":  "The charged phone sits untouched while his attention stays with the song and street.",
+    "resolution":  "He opens the blinds onto the same neighborhood at night.",
+    "continuity_method":  "Repeat identity and place descriptions in every relevant generation prompt. Establish a visually reviewed narrator reference with scene 03 and reuse it where the image service accepts local references. Independent generations cannot guarantee exact facial identity.",
+    "image_rules":  "Exactly 24 final 16:9 PNG stills for 1920x1080 delivery; natural anatomy, no readable text, numbers, captions, logos, subtitles or watermark. Keep phone screens blank or illegible."
+}

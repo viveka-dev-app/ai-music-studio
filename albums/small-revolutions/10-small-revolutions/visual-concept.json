@@ -1,0 +1,61 @@
+{
+  "title": "Small Revolutions",
+  "language": "English",
+  "audio": "output/Small Revolutions.wav",
+  "duration_seconds": 237.76,
+  "master_status": "Approved by user's standing instruction; 237.76-second WAV used",
+  "song_interpretation": {
+    "story": "Two first-person voices look back on changes made through small acts: a quiet refusal, a folded plan, learning a bicycle route, and staying with an unfinished song. They gradually share the same upstairs room and neighborhood, then recognize how those ordinary choices gave them somewhere to belong.",
+    "narrators": "The female and male singers are two distinct adults. Their duet suggests mutual witness and creative friendship; the lyrics do not establish a romance or family tie.",
+    "central_emotion": "Quiet, earned hope with a trace of regret for roads not taken.",
+    "relationships": "The two adults become friends and collaborators through listening. A few indistinct neighbors at the bus stop remain background presences.",
+    "indirect_emotions": "An untouched train platform and unused phone express the imagined dramatic turning point; an open space beside a chair expresses being heard; a folded paper and worn bicycle show plans changing without failure.",
+    "cultural_context": "The English lyrics give no country. Use a consistent unnamed contemporary neighborhood and ordinary mixed-use architecture; avoid assigning an ethnic or ceremonial identity to the narrative.",
+    "visual_anchors": [
+      "kettle before boiling",
+      "quiet no at a table",
+      "folded landmarks list beside a beach ticket",
+      "small bicycle route",
+      "lit room above a shop",
+      "unfinished song offered to a listener",
+      "music at the bus stop",
+      "two people laughing at kept small objects"
+    ],
+    "emotional_arc": "Intro imagines grand change; first two verses reveal private decisions; first chorus opens the street; instrumental gathers the two routes; later verses show creative trust and spoken honesty; bridge accepts imperfect beginnings; final chorus and extended outro settle into shared ordinary life."
+  },
+  "central_narrative": "Over one remembered stretch of months, two people make separate small choices that lead to a common upstairs room, then walk home together after a neighborhood evening.",
+  "visual_style": "Observational poetic realism with tactile 35 mm grain, restrained performances, practical light, and subtle echoes between domestic objects and street geometry. The frames gradually move from isolated thresholds to shared two-shots.",
+  "art_direction": "Plain paper with no readable writing, scuffed metal kettle, chipped cream and blue mugs, old bicycle, folded unprinted ticket, modest shop room. No grand railway departure, stage spectacle, fantasy effects, or sentimental sunset.",
+  "palette_and_lighting": "Early memories in cool grey-blue morning and soft tungsten interiors; the shared room in warm lamp amber and faded sage; evening street in cobalt with modest shop-window warmth. Finale retains the same street lights rather than becoming magically brighter.",
+  "motifs": [
+    "small circles: kettle rim, bicycle wheel, mug, lamp halo",
+    "doors and thresholds",
+    "folded paper",
+    "two chairs gradually occupied",
+    "the same window as a quiet beacon"
+  ],
+  "characters": {
+    "woman": {
+      "description": "Woman narrator, 31, medium-brown skin, oval face, dark almond eyes, small mole below left eye, shoulder-length dark wavy hair tucked behind one ear; faded rust-red cotton shirt, charcoal trousers, thin silver hoop earrings",
+      "continuity": "Same face, mole, hair and clothes across present-day scenes; earlier memories use the same outfit to avoid an unmotivated costume change."
+    },
+    "man": {
+      "description": "Man narrator, 34, medium-brown skin, long oval face, deep-set dark eyes, short black curls, close neat beard; sage-green overshirt over cream T-shirt, dark jeans, worn brown shoes",
+      "continuity": "Same curls, beard, overshirt, trousers and shoes throughout."
+    }
+  },
+  "environments": {
+    "upstairs_room": "A modest upstairs room above an unbranded corner shop: cream plaster, one tall left window, pine table with a scuffed kettle and two mismatched ceramic mugs, small desk lamp, two wooden chairs, stair door at the rear; same layout whenever revisited",
+    "neighborhood": "One lived-in mixed-use neighborhood block: corner shop beneath the upstairs room, bus shelter across the narrow street, side lane toward the waterfront, plain brick and plaster shopfronts, practical street lamps; no readable signage",
+    "woman_kitchen": "Small ground-floor kitchen on the same block, pale blue wall, narrow timber counter, white enamel kettle, cream mug, single window to the lane; this is her earlier private space, distinct from the upstairs room.",
+    "man_flat": "The man's small apartment on the same block: ash-grey wall, narrow drawer under a window, low bed, plain bicycle leaning by the door; the folded plan and beach ticket remain in the same drawer.",
+    "bus_stop": "Plain shelter across from the corner shop, worn concrete bench and street lamp; upstairs room window visible beyond it.",
+    "waterfront_lane": "Quiet lane from the block to a modest waterfront promenade; grey railing and concrete, no tourist landmarks or dramatic beach vista."
+  },
+  "beginning": "Separate adults imagine change as an obvious event.",
+  "development": "Their modest choices and repeated routes bring them to the room above the shop.",
+  "climax": "One offers an unfinished song; both accept imperfect speech and the distance traveled.",
+  "resolution": "They walk the familiar street, return to the lit room, and preserve its ordinary objects as evidence of growth.",
+  "continuity_method": "Use a reviewed first image of each narrator and the upstairs room as references if the generator supports reference conditioning. Otherwise repeat exact identity and location descriptions in prompts; visual identity remains best-effort.",
+  "image_rules": "Exactly 24 landscape PNG frames, 16:9 intent, prepared for 1920x1080 video by aspect-preserving crop or padding. Natural anatomy, believable expression, no readable text, captions, logos or watermarks."
+}

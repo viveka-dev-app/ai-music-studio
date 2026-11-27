@@ -1,0 +1,390 @@
+{
+  "created_at": "2026-11-21T13:53:50.926921+00:00",
+  "provider": "OpenAI built-in image generation tool",
+  "model": "not exposed by built-in tool",
+  "parameters": {
+    "prompt_source": "storyboard.json image_prompt (with targeted revisions for scenes 14 and 21)",
+    "transparent_background": false,
+    "requested_aspect_ratio": "16:9",
+    "native_size": [
+      1672,
+      941
+    ],
+    "delivery_size": [
+      1920,
+      1080
+    ],
+    "normalization": "aspect-preserving center crop and Lanczos resize; no distortion",
+    "reference_conditioning": "none; detailed identity descriptions repeated in prompts"
+  },
+  "costs": {
+    "actual_usd": null,
+    "estimated_usd": null,
+    "reason": "Built-in tool does not expose billing or per-image prices"
+  },
+  "generation_requests": 27,
+  "image_count": 24,
+  "status": "complete; 24 visually approved final images",
+  "scenes": {
+    "1": {
+      "file": "images/scene-01.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "ce302a45dfa63b957a98c7341b04ceb70051cdd006dc1fb96428452ee56ad2b7",
+      "cost_usd": null
+    },
+    "2": {
+      "file": "images/scene-02.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "797afef3e642ec2189928a05dcf4804aa6df9ae6ca0e307816219e05a0cd513f",
+      "cost_usd": null
+    },
+    "3": {
+      "file": "images/scene-03.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "0df79eb3dd110311a9ad1a500c3e970026971731426a6d1b5c8a2ae2a7a5f6b2",
+      "cost_usd": null
+    },
+    "4": {
+      "file": "images/scene-04.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "a064ffdadaad2b6c05b483470865e4d2e5ede48a2551980888d131dc7829a0b1",
+      "cost_usd": null
+    },
+    "5": {
+      "file": "images/scene-05.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "ea603cdca6539c09b82ae54223112e7578fd6e2ca5d9d9b9531206ea0c574063",
+      "cost_usd": null
+    },
+    "6": {
+      "file": "images/scene-06.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "c78de9983ff9d520b629d786bb1402356917fba7b08d1b1e81b05cbb30cbd907",
+      "cost_usd": null
+    },
+    "7": {
+      "file": "images/scene-07.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "db2928c0b507095dba1649ea1c164a5a9cc380ff6c7b22d217277ae2c1da67ad",
+      "cost_usd": null
+    },
+    "8": {
+      "file": "images/scene-08.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "9efb4a1053bafe9c93987b0ab550464d6212efc53d0722a1b497c9ec028e54f7",
+      "cost_usd": null
+    },
+    "9": {
+      "file": "images/scene-09.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "ffdd78276e5299c498d50ed51cd65f7f4ce9ba691502a6bd6dd451393f84e9d4",
+      "cost_usd": null
+    },
+    "10": {
+      "file": "images/scene-10.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "34664459897722b2af6eadc1d90c3b164db76113ea94ab2c931461bee639dff7",
+      "cost_usd": null
+    },
+    "11": {
+      "file": "images/scene-11.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "3af8cca5444042c667d8c1b01b3af117a48cb66caeac35ef84e39c6f75b94791",
+      "cost_usd": null
+    },
+    "12": {
+      "file": "images/scene-12.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "0991726dfa165956562687243794fcc5b5ec26b857465d980fbca24796b27b72",
+      "cost_usd": null
+    },
+    "13": {
+      "file": "images/scene-13.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "75ea1c8c55ef5174e4673cda0deb5bc52c3a51d89a0be468c984cccb4f82136d",
+      "cost_usd": null
+    },
+    "14": {
+      "file": "images/scene-14.png",
+      "status": "approved",
+      "attempts": 3,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "53f9aceb5c446caa8eacd85340406df769ccbd73d22570d4b1d6700dbcef889b",
+      "cost_usd": null
+    },
+    "15": {
+      "file": "images/scene-15.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "034d32769a7505292a841b2174cb492defaf160db62dca4803d4fe0df8215503",
+      "cost_usd": null
+    },
+    "16": {
+      "file": "images/scene-16.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "97d1bf5a0c2fda7bee2681e9a8f3787629fa78c2bcfab4bbabdd5a17b5feebe6",
+      "cost_usd": null
+    },
+    "17": {
+      "file": "images/scene-17.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "51dd50aff0a888920626cee3524c746e651d8eed0a6186dc7ed04ff5c7c3380d",
+      "cost_usd": null
+    },
+    "18": {
+      "file": "images/scene-18.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "35ba3d24c453735b9991b2698a3f1ee309ce17b4e31b06a655143c05f8315ad5",
+      "cost_usd": null
+    },
+    "19": {
+      "file": "images/scene-19.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "5d4cbd6d9c646b69c4e8923fac8e722b435ba4516bc7893e4c80f0bf8c99a67f",
+      "cost_usd": null
+    },
+    "20": {
+      "file": "images/scene-20.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "7d618c51b04880b46716d295d8fff038bb14c277061cc17d8412a9dbb199b620",
+      "cost_usd": null
+    },
+    "21": {
+      "file": "images/scene-21.png",
+      "status": "approved",
+      "attempts": 2,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "c44cde95c1fdf37667c0dfb9ec0b30ebcdefb1e2ae5328f6cbcd1bd45879e8f3",
+      "cost_usd": null
+    },
+    "22": {
+      "file": "images/scene-22.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "24f45d6695b45ea7427b8c56c48051be2f7bfff01a6c37c129e0174bcf2c5572",
+      "cost_usd": null
+    },
+    "23": {
+      "file": "images/scene-23.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "9a87f46a24b8405b6be2339b874c2bad44b7b67aef180906507fd3afd4eadb23",
+      "cost_usd": null
+    },
+    "24": {
+      "file": "images/scene-24.png",
+      "status": "approved",
+      "attempts": 1,
+      "native_size": [
+        1672,
+        941
+      ],
+      "delivered_size": [
+        1920,
+        1080
+      ],
+      "sha256": "a393318e95ad4eddb2d86a288566510d4981ef8c9de7cf0f9e4827a3d992fd9e",
+      "cost_usd": null
+    }
+  }
+}

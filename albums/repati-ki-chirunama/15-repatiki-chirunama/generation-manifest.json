@@ -1,0 +1,236 @@
+{
+  "provider": "OpenAI built-in image_gen",
+  "model": "built-in image model (identifier not exposed)",
+  "parameters": {
+    "aspect_intent": "16:9",
+    "reference_image": "scene 01 identity/style",
+    "final_size": [
+      1920,
+      1080
+    ]
+  },
+  "cost_usd": null,
+  "cost_note": "Built-in tool did not expose per-image billing",
+  "scenes": {
+    "1": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-b44b7914-ec8f-4837-8b3e-0ff5c674992e.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-01.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "2": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-e647219d-471b-44bd-9eb2-c4da3de104f4.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-02.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "revision": "regenerated after visual review"
+    },
+    "3": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-68668ff0-0466-493a-8c88-cd317b533276.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-03.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "4": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-0bf49dac-bc23-42ae-bf2d-bf2dec0e59f7.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-04.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "5": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-09fa077d-b85f-4220-941d-368c0137428b.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-05.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "6": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-ac6dd3b4-350f-4778-b4e9-a20d5a0917dd.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-06.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "7": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-61fd9cb6-4ff4-4a37-b099-50d3d98d840b.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-07.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "8": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-24d23d6c-68e0-40c6-87cd-c0dbf897e340.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-08.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "9": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-63aa5acd-b86b-4c2b-b312-964c31378268.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-09.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "10": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-a5f3288a-a642-4842-91a0-b7d18e5a3842.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-10.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "11": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-5afa81be-70c5-481b-ae01-2c043c977734.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-11.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "12": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-a16901a0-84a7-473a-a3ba-b9390bca21cf.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-12.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "13": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-5d8be2a5-5536-4c15-8ca9-b37fb9445080.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-13.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "14": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-4bf99c1d-2609-4106-afaf-13f5f0e19863.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-14.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "15": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-96975092-0d78-456a-ab7b-23da095c2ecf.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-15.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "16": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-563c93a5-2d74-4aef-8082-4a409d35c755.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-16.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "17": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-7d0a656e-b625-4d0d-9fa4-1b940d6fd919.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-17.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "18": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-b7459e1f-118e-4967-b9ed-75711a021dbb.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-18.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "19": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-e1a60931-e0b9-4c66-8c4a-ed6b187e30be.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-19.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "20": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-9fad534d-27c2-45f8-bc3b-e1c78598d172.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-20.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "revision": "regenerated after visual review"
+    },
+    "21": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-5b4948e4-659a-42de-b736-4823ee7c9785.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-21.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "22": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-25c366ad-f60f-4438-a440-71f033f944c7.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-22.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "23": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-4d1f1444-9471-473e-88eb-e749e239f302.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-23.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    "24": {
+      "status": "generated",
+      "source": "C:\\Users\\pamru\\.codex\\generated_images\\01a1f894-d0b2-70e2-8f0d-2a02698eeac6\\exec-8c19d7fc-78fe-482e-825c-4617a90e5761.png",
+      "output": "albums\\repati-ki-chirunama\\15-repatiki-chirunama\\images\\scene-24.png",
+      "native_size": [
+        1672,
+        941
+      ]
+    }
+  },
+  "image_count": 24,
+  "status": "24 images generated and visually reviewed"
+}

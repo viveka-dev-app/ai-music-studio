@@ -1,0 +1,465 @@
+{
+  "audio": "output/డ్రాఫ్ట్_లో మిగిలింది.wav",
+  "duration_seconds": 187.2,
+  "timing_source": "WAV duration and LRC lyric starts; instrumental and outro cuts estimated",
+  "scenes": [
+    {
+      "number": 1,
+      "section": "Intro",
+      "lyric_anchor": "instrumental",
+      "narrative_purpose": "Establish one private space",
+      "emotion": "hushed",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "wide static doorway view",
+      "lighting_palette": "lamp island in deep blue shadow",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. An ordinary bedroom after dark; the woman sits small at the desk while the phone lies face down. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: wide static doorway view. Lighting and grade: lamp island in deep blue shadow. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 0,
+      "end_seconds": 15.55,
+      "duration_seconds": 15.55,
+      "camera_movement": "very slow push in",
+      "timing_confidence": "estimated"
+    },
+    {
+      "number": 2,
+      "section": "Verse 1",
+      "lyric_anchor": "ఫోన్లో పాత డ్రాఫ్ట్ / ఈ రాత్రి కనిపించింది",
+      "narrative_purpose": "Discover the old draft",
+      "emotion": "surprise held in",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "over-shoulder medium",
+      "lighting_palette": "cool screen glow and brass edge light",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She scrolls an old phone thread, stopping at a draft; screen turned away and illegible. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: over-shoulder medium. Lighting and grade: cool screen glow and brass edge light. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 15.55,
+      "end_seconds": 21.43,
+      "duration_seconds": 5.88,
+      "camera_movement": "subtle shoulder drift",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 3,
+      "section": "Verse 1",
+      "lyric_anchor": "“ఆ రోజు అలా అన్నందుకు…” / అక్కడే ఆగిపోయింది",
+      "narrative_purpose": "Show the unfinished apology",
+      "emotion": "hesitation",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "macro insert",
+      "lighting_palette": "dark indigo with narrow warm highlight",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Thumb hovers over an incomplete draft; cropped phone screen is a soft unreadable glow. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: macro insert. Lighting and grade: dark indigo with narrow warm highlight. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 21.43,
+      "end_seconds": 27.99,
+      "duration_seconds": 6.56,
+      "camera_movement": "locked macro",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 4,
+      "section": "Verse 1",
+      "lyric_anchor": "పైన నీ పేరు ఉంది / కింద ఖాళీగా ఉంది",
+      "narrative_purpose": "Make blank space emotional",
+      "emotion": "absence",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "top-down detail",
+      "lighting_palette": "single lamp pool",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Phone on the desk beside an empty section of paper; her hand rests near it, with no legible words. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: top-down detail. Lighting and grade: single lamp pool. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 27.99,
+      "end_seconds": 33.82,
+      "duration_seconds": 5.83,
+      "camera_movement": "gentle overhead slide",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 5,
+      "section": "Verse 1",
+      "lyric_anchor": "ఏం రాయాలో తెలియక / స్క్రీన్ చూస్తూ ఉన్నా",
+      "narrative_purpose": "Hold the impasse",
+      "emotion": "uncertainty",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "profile close-up",
+      "lighting_palette": "screen blue against muted amber",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Her gaze remains on the phone, jaw relaxed but undecided; no tears. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: profile close-up. Lighting and grade: screen blue against muted amber. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 33.82,
+      "end_seconds": 40.42,
+      "duration_seconds": 6.6,
+      "camera_movement": "slow lateral move",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 6,
+      "section": "Chorus 1",
+      "lyric_anchor": "పంపని మెసేజ్ / అక్కడే ఉండనీ",
+      "narrative_purpose": "Let the message remain",
+      "emotion": "restraint",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "wide from window",
+      "lighting_palette": "blue curtain and warm desk",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She sets the phone on the desk and turns toward the barred window; distance between hand and phone is visible. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: wide from window. Lighting and grade: blue curtain and warm desk. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 40.42,
+      "end_seconds": 46.58,
+      "duration_seconds": 6.16,
+      "camera_movement": "slow pull back",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 7,
+      "section": "Chorus 1",
+      "lyric_anchor": "చెప్పని నిజం / ఇప్పుడైనా రాయనీ",
+      "narrative_purpose": "Move toward honesty",
+      "emotion": "tentative resolve",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "close hands and desk",
+      "lighting_palette": "amber on fingertips",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Her fingers return to the phone; the lamp reflected in its black edge. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: close hands and desk. Lighting and grade: amber on fingertips. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 46.58,
+      "end_seconds": 52.02,
+      "duration_seconds": 5.44,
+      "camera_movement": "short push in",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 8,
+      "section": "Chorus 1",
+      "lyric_anchor": "“నాకు భయం వేసింది” / అంతే రాయనీ",
+      "narrative_purpose": "Introduce the truth without literal text",
+      "emotion": "vulnerability",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "intimate three-quarter close-up",
+      "lighting_palette": "soft mixed blue and amber",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She exhales once, looking down at the screen as if finding the simple sentence. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: intimate three-quarter close-up. Lighting and grade: soft mixed blue and amber. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 52.02,
+      "end_seconds": 60,
+      "duration_seconds": 7.98,
+      "camera_movement": "near-static hold",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 9,
+      "section": "Instrumental",
+      "lyric_anchor": "instrumental after first chorus",
+      "narrative_purpose": "Make room for memory",
+      "emotion": "suspended",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "wide exterior through window",
+      "lighting_palette": "quiet blue night",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. From outside the barred window, her silhouette remains inside; the curtain shifts gently. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: wide exterior through window. Lighting and grade: quiet blue night. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 60,
+      "end_seconds": 77.15,
+      "duration_seconds": 17.15,
+      "camera_movement": "slow sideways track",
+      "timing_confidence": "estimated"
+    },
+    {
+      "number": 10,
+      "section": "Verse 2",
+      "lyric_anchor": "నువ్వు వెళ్తానంటే / “నీ ఇష్టం” అన్నాను",
+      "narrative_purpose": "Recall the departure without defining it",
+      "emotion": "defensiveness",
+      "characters": [
+        "narrator",
+        "addressee"
+      ],
+      "environment": "memory_room",
+      "framing": "wide two-shot",
+      "lighting_palette": "flat cloudy daylight",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. In a restrained memory, the other person stands near the doorway; she sits by the desk, emotional distance between them. Location continuity: the same apartment on the earlier afternoon: teak desk and barred window in the same positions, soft cloudy daylight, curtain open. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes; Telugu person about 30, medium-brown skin, short wavy black hair, narrow face, olive cotton shirt; seen only in a brief memory, never appearing in the present-night room. Framing: wide two-shot. Lighting and grade: flat cloudy daylight. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 77.15,
+      "end_seconds": 83.4,
+      "duration_seconds": 6.25,
+      "camera_movement": "static hold",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 11,
+      "section": "Verse 2",
+      "lyric_anchor": "ఆ మాట అన్న వెంటనే / కిటికీ వైపు చూశాను",
+      "narrative_purpose": "Show her avoidance",
+      "emotion": "avoidance",
+      "characters": [
+        "narrator",
+        "addressee"
+      ],
+      "environment": "memory_room",
+      "framing": "medium rear three-quarter",
+      "lighting_palette": "grey daylight",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. After speaking, she turns toward the same barred window while the other person remains soft in the doorway. Location continuity: the same apartment on the earlier afternoon: teak desk and barred window in the same positions, soft cloudy daylight, curtain open. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes; Telugu person about 30, medium-brown skin, short wavy black hair, narrow face, olive cotton shirt; seen only in a brief memory, never appearing in the present-night room. Framing: medium rear three-quarter. Lighting and grade: grey daylight. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 83.4,
+      "end_seconds": 89.59,
+      "duration_seconds": 6.19,
+      "camera_movement": "gentle pan to window",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 12,
+      "section": "Verse 2",
+      "lyric_anchor": "నువ్వు తప్పు చేశావని / ఎన్నోసార్లు అనుకున్నా",
+      "narrative_purpose": "Show the private blame",
+      "emotion": "resentment",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "reflection close-up",
+      "lighting_palette": "cool reflection, warm lamp behind",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Back in the present, her face is partly reflected in the dark window glass over the empty room. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: reflection close-up. Lighting and grade: cool reflection, warm lamp behind. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 89.59,
+      "end_seconds": 95.74,
+      "duration_seconds": 6.15,
+      "camera_movement": "locked reflection",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 13,
+      "section": "Verse 2",
+      "lyric_anchor": "నేను బాధపడ్డానని / ఒక్కసారి చెప్పలేదు",
+      "narrative_purpose": "Reveal unspoken hurt",
+      "emotion": "recognition",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "medium from desk side",
+      "lighting_palette": "soft amber fading to blue",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She touches the chair back where she sat in the memory, then lets her hand fall. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: medium from desk side. Lighting and grade: soft amber fading to blue. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 95.74,
+      "end_seconds": 102.34,
+      "duration_seconds": 6.6,
+      "camera_movement": "slow tilt down",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 14,
+      "section": "Chorus 2",
+      "lyric_anchor": "పంపని మెసేజ్ / అక్కడే ఉండనీ",
+      "narrative_purpose": "Repeat the motif with changed understanding",
+      "emotion": "acceptance beginning",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "high wide angle",
+      "lighting_palette": "deeper midnight blue",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. The phone stays on the desk while she crosses behind it toward the window, a different relation to the same object. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: high wide angle. Lighting and grade: deeper midnight blue. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 102.34,
+      "end_seconds": 108.49,
+      "duration_seconds": 6.15,
+      "camera_movement": "small overhead drift",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 15,
+      "section": "Chorus 2",
+      "lyric_anchor": "చెప్పని నిజం / ఇప్పుడైనా రాయనీ",
+      "narrative_purpose": "Choose to write",
+      "emotion": "courage",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "over-shoulder close",
+      "lighting_palette": "soft lamp and screen glow",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She opens the draft again; screen stays angled away, focus on her steady hand. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: over-shoulder close. Lighting and grade: soft lamp and screen glow. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 108.49,
+      "end_seconds": 113.94,
+      "duration_seconds": 5.45,
+      "camera_movement": "restrained push in",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 16,
+      "section": "Chorus 2",
+      "lyric_anchor": "“నాకు భయం వేసింది”",
+      "narrative_purpose": "Name fear privately",
+      "emotion": "exposure",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "extreme close face",
+      "lighting_palette": "gentle amber on one cheek",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. A small change in her eyes and breathing as she accepts the truth; no crying or exaggerated expression. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: extreme close face. Lighting and grade: gentle amber on one cheek. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 113.94,
+      "end_seconds": 119.33,
+      "duration_seconds": 5.39,
+      "camera_movement": "locked hold",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 17,
+      "section": "Chorus 2",
+      "lyric_anchor": "అంతే రాయనీ / instrumental",
+      "narrative_purpose": "Let the sentence settle",
+      "emotion": "stillness",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "side medium",
+      "lighting_palette": "blue-green room, brass practical",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She sits fully back in the chair, phone held close but not sent; the curtain moves behind her. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: side medium. Lighting and grade: blue-green room, brass practical. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 119.33,
+      "end_seconds": 127.5,
+      "duration_seconds": 8.17,
+      "camera_movement": "very slow dolly out",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 18,
+      "section": "Bridge",
+      "lyric_anchor": "ఆ ఒక్క వాక్యం రాసి / చాలాసేపు చూసుకున్నా",
+      "narrative_purpose": "Show the written sentence, unreadable",
+      "emotion": "sober clarity",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "macro of hands",
+      "lighting_palette": "small blue pool",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. One short line is on the phone but the display is deliberately out of focus; her thumb rests beside it. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: macro of hands. Lighting and grade: small blue pool. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 127.5,
+      "end_seconds": 133.37,
+      "duration_seconds": 5.87,
+      "camera_movement": "locked macro",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 19,
+      "section": "Bridge",
+      "lyric_anchor": "పంపే బటన్ పక్కనే ఉంది / నొక్కాలని అనిపించలేదు",
+      "narrative_purpose": "Make the unsent choice visible",
+      "emotion": "self-possession",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "tight side view",
+      "lighting_palette": "cool screen edge",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Her thumb withdraws from the lower edge of the phone; no button or text is readable. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: tight side view. Lighting and grade: cool screen edge. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 133.37,
+      "end_seconds": 139.54,
+      "duration_seconds": 6.17,
+      "camera_movement": "gentle pull back",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 20,
+      "section": "Final chorus",
+      "lyric_anchor": "పంపని మెసేజ్ / అక్కడే ఉండనీ",
+      "narrative_purpose": "Honor the choice",
+      "emotion": "relief without triumph",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "wide floor-level composition",
+      "lighting_palette": "night blue with softer lamp",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She leaves the phone face up on the desk and walks only as far as the window. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: wide floor-level composition. Lighting and grade: night blue with softer lamp. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 139.54,
+      "end_seconds": 147.26,
+      "duration_seconds": 7.72,
+      "camera_movement": "slow lateral track",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 21,
+      "section": "Final chorus",
+      "lyric_anchor": "ఈసారి మాత్రం / నిజం దాచలేదు",
+      "narrative_purpose": "Show internal change",
+      "emotion": "clear-eyed",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "frontal medium at window",
+      "lighting_palette": "subtle blue pre-dawn trace",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She faces her own reflection in the glass rather than looking for anyone outside. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: frontal medium at window. Lighting and grade: subtle blue pre-dawn trace. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 147.26,
+      "end_seconds": 151.14,
+      "duration_seconds": 3.88,
+      "camera_movement": "slow push in",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 22,
+      "section": "Final chorus",
+      "lyric_anchor": "“నాకు భయం వేసింది”",
+      "narrative_purpose": "Return to the admission",
+      "emotion": "quiet courage",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "close hand and reflection",
+      "lighting_palette": "cool glass, warm room behind",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Her hand rests open on the window ledge, with the phone distant in soft focus on the desk. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: close hand and reflection. Lighting and grade: cool glass, warm room behind. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 151.14,
+      "end_seconds": 158.84,
+      "duration_seconds": 7.7,
+      "camera_movement": "soft rack focus",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 23,
+      "section": "Final chorus / Outro",
+      "lyric_anchor": "నేను చదివాను",
+      "narrative_purpose": "Resolve through self-reading",
+      "emotion": "self-compassion",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "medium over shoulder from behind",
+      "lighting_palette": "lamp dimming into early blue",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. She returns to the desk and reads the short draft herself; phone screen remains illegible to camera. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: medium over shoulder from behind. Lighting and grade: lamp dimming into early blue. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 158.84,
+      "end_seconds": 171,
+      "duration_seconds": 12.16,
+      "camera_movement": "slow arc",
+      "timing_confidence": "LRC aligned"
+    },
+    {
+      "number": 24,
+      "section": "Outro",
+      "lyric_anchor": "room tone / instrumental tail",
+      "narrative_purpose": "End without sending",
+      "emotion": "peaceful ambiguity",
+      "characters": [
+        "narrator"
+      ],
+      "environment": "present_room",
+      "framing": "wide static echo of opening",
+      "lighting_palette": "restrained blue dawn, no sunrise spectacle",
+      "image_prompt": "Photorealistic restrained Telugu chamber drama. Same doorway view as the opening: she sits quietly, phone untouched on the desk, a little more natural light at the curtain. Location continuity: modest contemporary Telugu apartment bedroom: pale green plaster wall, weathered teak desk, single brass table lamp, blue cotton curtain at a barred window, unmade off-white bed; consistent layout and props. Character continuity: Telugu woman, about 29, medium-brown skin, oval face, dark expressive eyes, black hair in a loose low braid, small silver stud earrings, faded blue cotton kurta; same person and clothes throughout the present-night scenes. Framing: wide static echo of opening. Lighting and grade: restrained blue dawn, no sunrise spectacle. Natural anatomy and subtle emotion, landscape 16:9 composition for 1920x1080 delivery. No readable phone text, captions, logos, watermark, melodramatic tears, or unrelated people.",
+      "start_seconds": 171,
+      "end_seconds": 187.2,
+      "duration_seconds": 16.2,
+      "camera_movement": "locked hold",
+      "timing_confidence": "estimated"
+    }
+  ]
+}
