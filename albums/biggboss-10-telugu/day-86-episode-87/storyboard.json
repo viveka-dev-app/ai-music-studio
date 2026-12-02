@@ -1,0 +1,10 @@
+{
+  "scenes": [
+    {"number": 1, "start_seconds": 0, "end_seconds": 12.5},
+    {"number": 2, "start_seconds": 12.5, "end_seconds": 19.5},
+    {"number": 3, "start_seconds": 19.5, "end_seconds": 31.5},
+    {"number": 4, "start_seconds": 31.5, "end_seconds": 38},
+    {"number": 5, "start_seconds": 38, "end_seconds": 50},
+    {"number": 6, "start_seconds": 50, "end_seconds": 59.52}
+  ]
+}
